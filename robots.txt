@@ -1,4 +1,26 @@
 User-agent: *
 Allow: /
 
+# Answer engines and AI search crawlers are welcome (explicit for clarity)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://jellybeanrowmarketing.com/sitemap.xml
