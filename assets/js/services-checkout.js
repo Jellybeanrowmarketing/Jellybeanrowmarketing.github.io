@@ -8,35 +8,35 @@ window.JRM_CHECKOUT = {
   services: {
     starter: {
       name: "Starter",
-      priceLabel: "$2,500/mo + HST where applicable",
-      amount: 2500,
+      priceLabel: "$1,795/mo + HST where applicable",
+      amount: 1795,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/bJe14pc0C2UC4im2i2d3i0H"
+      paymentLink: "https://buy.stripe.com/bJe4gB9Su3YG5mqcWGd3i0V"
     },
     basic: {
       name: "Basic",
-      priceLabel: "$4,000/mo + HST where applicable",
-      amount: 4000,
+      priceLabel: "$2,495/mo + HST where applicable",
+      amount: 2495,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/bJe14p6Gi66O3eibSCd3i0I"
+      paymentLink: "https://buy.stripe.com/9B6bJ3c0C1QycOSbSCd3i0W"
     },
     growth: {
       name: "Growth",
-      priceLabel: "$7,500/mo + HST where applicable",
-      amount: 7500,
+      priceLabel: "$3,995/mo + HST where applicable",
+      amount: 3995,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/7sY5kF1lYfHo8yC7Cmd3i0J"
+      paymentLink: "https://buy.stripe.com/4gMbJ31lY1QycOS1dYd3i0X"
     },
     enterprise: {
       name: "Enterprise",
-      priceLabel: "$10,000/mo + HST where applicable",
-      amount: 10000,
+      priceLabel: "$5,995/mo + HST where applicable",
+      amount: 5995,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/28EbJ33u60MuaGK8Gqd3i0K"
+      paymentLink: "https://buy.stripe.com/7sYfZje8K0Mu16ae0Kd3i0Y"
     },
     seo: {
       name: "SEO",
