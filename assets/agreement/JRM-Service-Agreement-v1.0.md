@@ -66,7 +66,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 - **Logo design: $500 + HST where applicable, one-time.** Includes discovery, **3 first concepts** (distinct design directions), revisions to your chosen direction (see 5.2), and a full file package (vector and web-ready formats).
 - **Business card design: $500 + HST where applicable, one-time.** Includes a brand-matched custom design, revisions (see 5.2), and print-ready files. Printing is not included.
-- **Digital marketing consultation: $2,500 + HST where applicable, one-time.** Includes a 15–20 page custom audit, a 90-day action plan, ROI projections, and at least one quick win. No retainer is required.
+- **Digital marketing consultation: $750 + HST where applicable, one-time.** Includes a 15–20 page custom audit, a 90-day action plan, ROI projections, and at least one quick win. No retainer is required.
 
 5.2 **Revisions.** For one-time design projects (logo, business card, and graphic design), we will keep revising the work **until you are happy with it, within reason**. To make revisions quick and clear, please send your feedback by email and combine your changes into one message where you can. Revisions mean changes to the design or direction you have chosen. A full redo, a new direction, or a brand-new concept after you have approved a direction is **not included**; we will quote it separately, and we will only start once you have agreed to the price in writing (email is fine). Changes to websites on the monthly or annual website plan are covered by Section 4.6, not by this section.
 
@@ -226,7 +226,7 @@ Date: (date of Client acceptance)
 | Written quote / proposal reference (if any) | {{quote_reference}} |
 | Start Date | {{acceptance_date}} |
 
-## Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-11-27)
+## Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)
 
 All prices are in CAD, **plus HST where applicable** (see Section 3.2). Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
 
@@ -234,10 +234,10 @@ All prices are in CAD, **plus HST where applicable** (see Section 3.2). Any serv
 
 | Package | Price |
 |---|---|
-| Starter | $2,500 / month |
-| Basic | $4,000 / month |
-| Growth | $7,500 / month |
-| Enterprise | $10,000 / month |
+| Starter | $1,795 / month |
+| Basic | $2,495 / month |
+| Growth | $3,995 / month |
+| Enterprise | $5,995 / month |
 
 **Standalone monthly services** (3-month minimum term, then month to month with 30 days' notice)
 
@@ -246,8 +246,6 @@ All prices are in CAD, **plus HST where applicable** (see Section 3.2). Any serv
 | Search Engine Optimization (SEO) | Starting at $1,500 / month |
 | Paid Ads Management, first platform | $1,500 / month |
 | Paid Ads Management, each additional platform | + $700 / month |
-| Social Media Management, Essential | $2,500 / month |
-| Social Media Management, Premium | $5,000 / month |
 | Website Design & Development, monthly plan (hosting, maintenance, updates) | $350 / month (3-month minimum term, then month to month) |
 | Website Design & Development, annual plan | $3,360 / year, paid upfront |
 
@@ -257,5 +255,5 @@ All prices are in CAD, **plus HST where applicable** (see Section 3.2). Any serv
 |---|---|
 | Logo Design | $500 one-time |
 | Business Card Design | $500 one-time |
-| Digital Marketing Consultation | $2,500 one-time |
+| Digital Marketing Consultation | $750 one-time |
 | Website file buyout (Section 8.3) | $2,500 one-time |
