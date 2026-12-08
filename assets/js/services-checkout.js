@@ -54,22 +54,6 @@ window.JRM_CHECKOUT = {
       detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700/mo + HST where applicable and is not part of this checkout. Ad spend is paid by you to the ad platforms.",
       paymentLink: "https://buy.stripe.com/9B64gB4ya52K9CGe0Kd3i0M"
     },
-    "social-essential": {
-      name: "Social media Essential",
-      priceLabel: "$2,500/mo + HST where applicable",
-      amount: 2500,
-      billing: "monthly",
-      detail: "Social Media Management, Essential. 3-month minimum term, then month to month with 30 days' notice.",
-      paymentLink: "https://buy.stripe.com/6oUdRb8Oqan46qu7Cmd3i0N"
-    },
-    "social-premium": {
-      name: "Social media Premium",
-      priceLabel: "$5,000/mo + HST where applicable",
-      amount: 5000,
-      billing: "monthly",
-      detail: "Social Media Management, Premium. 3-month minimum term, then month to month with 30 days' notice.",
-      paymentLink: "https://buy.stripe.com/5kQ28tggS3YG9CG2i2d3i0O"
-    },
     "web-design-monthly": {
       name: "Web design monthly",
       priceLabel: "$350/mo + HST where applicable",
@@ -104,11 +88,11 @@ window.JRM_CHECKOUT = {
     },
     consultation: {
       name: "Consultation",
-      priceLabel: "$2,500 + HST where applicable",
-      amount: 2500,
+      priceLabel: "$750 + HST where applicable",
+      amount: 750,
       billing: "once",
       detail: "Digital marketing consultation, one-time.",
-      paymentLink: "https://buy.stripe.com/00w5kFfcObr83eibSCd3i0T"
+      paymentLink: "https://buy.stripe.com/9B6fZjggScvc7uy4qad3i0Z"
     }
   }
 };
