@@ -5,10 +5,9 @@ window.JRM_CHECKOUT = {
   agreementFile: "assets/agreement/JRM-Service-Agreement.pdf",
   formspree: "https://formspree.io/f/xvzvandr",
   paymentPlaceholder: "STRIPE_PAYMENT_LINK_TODO",
-  /* Empty until a US paid-ads checkout actually applies JRM50.
-     The link checked on 8 Dec 2026 showed $1,500 per month and
-     "This code is invalid.", so it is not used. */
-  usPaidAdsDealLink: "",
+  /* Paid-ads deal checkouts. Used only until paidAdsDealEnds (St. John's date). */
+  canadaPaidAdsDealLink: "https://buy.stripe.com/7sYcN7fcO52K0267Cmd3i0U?prefilled_promo_code=JRM50",
+  usPaidAdsDealLink: "https://buy.stripe.com/5kQ6oJc0C52K8yCf4Od3i10?prefilled_promo_code=JRM50",
   paidAdsDealEnds: "2027-01-01",
   services: {
     starter: {
