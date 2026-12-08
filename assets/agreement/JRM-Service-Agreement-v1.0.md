@@ -25,11 +25,11 @@ You must accept this agreement online before you can pay for a service on our we
 
 2.3 **Who does the work.** JRM is an independent business, not your employee. We decide how the work gets done, and we may use trusted contractors. We stay responsible for their work.
 
-## 3. Fees, HST, and payment
+## 3. Fees and payment
 
 3.1 **Prices.** Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
 
-3.2 **HST.** For clients in Canada, fees are **plus applicable tax (HST in Newfoundland and Labrador, currently 15%)**, or any other sales tax the law requires at the time. We only charge HST if JRM is registered to collect it, and any tax charged is shown separately in Schedule A and on your receipt.
+3.2 **Currency.** Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars.
 
 3.3 **You pay upfront, through Stripe.** You pay online through Stripe, our payment processor, when you check out. We do not start work until payment goes through. JRM never sees or stores your full card number; Stripe handles it.
 
@@ -64,9 +64,9 @@ You must accept this agreement online before you can pay for a service on our we
 
 5.1 **What's included.** One-time projects include what is described on the service page and in your quote. Examples:
 
-- **Logo design: $500 + HST where applicable, one-time.** Includes discovery, **3 first concepts** (distinct design directions), revisions to your chosen direction (see 5.2), and a full file package (vector and web-ready formats).
-- **Business card design: $500 + HST where applicable, one-time.** Includes a brand-matched custom design, revisions (see 5.2), and print-ready files. Printing is not included.
-- **Digital marketing consultation: $750 + HST where applicable, one-time.** Includes a 15–20 page custom audit, a 90-day action plan, ROI projections, and at least one quick win. No retainer is required.
+- **Logo design: $500 CAD, one-time.** Includes discovery, **3 first concepts** (distinct design directions), revisions to your chosen direction (see 5.2), and a full file package (vector and web-ready formats).
+- **Business card design: $500 CAD, one-time.** Includes a brand-matched custom design, revisions (see 5.2), and print-ready files. Printing is not included.
+- **Digital marketing consultation: $750 CAD, one-time.** Includes a 15–20 page custom audit, a 90-day action plan, ROI projections, and at least one quick win. No retainer is required.
 
 5.2 **Revisions.** For one-time design projects (logo, business card, and graphic design), we will keep revising the work **until you are happy with it, within reason**. To make revisions quick and clear, please send your feedback by email and combine your changes into one message where you can. Revisions mean changes to the design or direction you have chosen. A full redo, a new direction, or a brand-new concept after you have approved a direction is **not included**; we will quote it separately, and we will only start once you have agreed to the price in writing (email is fine). Changes to websites on the monthly or annual website plan are covered by Section 4.6, not by this section.
 
@@ -102,7 +102,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 8.2 **What we keep.** We keep ownership of our own tools, templates, code libraries, processes, know-how, and any concepts or drafts you did not choose. Where any of these are part of your final deliverable, you get a permanent licence to use them as part of that deliverable.
 
-8.3 **Websites on the monthly or annual plan.** While your plan is active, you have full use of the site. You always own your domain, your content, and your images. **If you cancel the monthly website plan, the website goes offline at the end of your service** (the end of your final paid period). Before then, you may buy a copy of the website files for a **one-time fee of $2,500 + HST where applicable**. The same applies if an annual website plan ends and is not renewed.
+8.3 **Websites on the monthly or annual plan.** While your plan is active, you have full use of the site. You always own your domain, your content, and your images. **If you cancel the monthly website plan, the website goes offline at the end of your service** (the end of your final paid period). Before then, you may buy a copy of the website files for a **one-time fee of $2,500 CAD**. The same applies if an annual website plan ends and is not renewed.
 
 8.4 **Third-party items.** Stock photos, fonts, plugins, and software from other companies are covered by their own licences. We will tell you if any of them need a paid licence in your name.
 
@@ -215,10 +215,9 @@ Date: (date of Client acceptance)
 | Order / Stripe reference | {{stripe_checkout_id}} |
 | Service selected | {{service_name}} |
 | Type | {{One-time project / Monthly service / Annual plan}} |
-| Fee (before tax) | {{amount}} CAD for a Canadian client, or USD for a US client |
-| HST (where applicable) | {{hst_amount}} where applicable tax applies for a Canadian client (HST in NL) |
+| Fee | {{amount}} CAD for a Canadian client, or USD for a US client |
 | Total charged today | {{total}} in that same currency |
-| Recurring charge (if monthly) | {{amount + any applicable tax}} per month in that same currency, starting {{next_billing_date}} |
+| Recurring charge (if monthly) | {{amount}} per month in that same currency, starting {{next_billing_date}} |
 | Minimum term (if any) | {{3 months (all monthly services) / none (one-time projects and annual plans)}} |
 | Cancellation notice (monthly services) | 30 days' written notice |
 | Revisions (one-time design projects) | Until you are happy, within reason (Section 5.2) |
@@ -228,7 +227,7 @@ Date: (date of Client acceptance)
 
 ## Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)
 
-Prices for clients in Canada are in CAD, **plus applicable tax (HST in Newfoundland and Labrador)** (see Section 3.2). For clients in the United States, paid ads management is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
+Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
 
 **Monthly packages** (3-month minimum term, then month to month with 30 days' notice; ad spend paid separately)
 

@@ -13,7 +13,7 @@ window.JRM_CHECKOUT = {
   services: {
     starter: {
       name: "Starter",
-      priceLabel: "$1,795/mo + HST where applicable",
+      priceLabel: "$1,795 CAD/month",
       amount: 1795,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
@@ -21,7 +21,7 @@ window.JRM_CHECKOUT = {
     },
     basic: {
       name: "Basic",
-      priceLabel: "$2,495/mo + HST where applicable",
+      priceLabel: "$2,495 CAD/month",
       amount: 2495,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
@@ -29,7 +29,7 @@ window.JRM_CHECKOUT = {
     },
     growth: {
       name: "Growth",
-      priceLabel: "$3,995/mo + HST where applicable",
+      priceLabel: "$3,995 CAD/month",
       amount: 3995,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
@@ -37,7 +37,7 @@ window.JRM_CHECKOUT = {
     },
     enterprise: {
       name: "Enterprise",
-      priceLabel: "$5,995/mo + HST where applicable",
+      priceLabel: "$5,995 CAD/month",
       amount: 5995,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
@@ -45,7 +45,7 @@ window.JRM_CHECKOUT = {
     },
     seo: {
       name: "SEO",
-      priceLabel: "$1,500/mo + HST where applicable",
+      priceLabel: "$1,500 CAD/month",
       amount: 1500,
       billing: "monthly",
       detail: "Search Engine Optimization, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
@@ -53,15 +53,15 @@ window.JRM_CHECKOUT = {
     },
     "paid-ads": {
       name: "Paid ads",
-      priceLabel: "$1,500/mo + HST where applicable (first platform)",
+      priceLabel: "$1,500 CAD/month (first platform)",
       amount: 1500,
       billing: "monthly",
-      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700/mo + HST where applicable and is not part of this checkout. Ad spend is paid by you to the ad platforms.",
+      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700 CAD/month and is not part of this checkout. Ad spend is paid by you to the ad platforms.",
       paymentLink: "https://buy.stripe.com/9B64gB4ya52K9CGe0Kd3i0M"
     },
     "web-design-monthly": {
       name: "Web design monthly",
-      priceLabel: "$350/mo + HST where applicable",
+      priceLabel: "$350 CAD/month",
       amount: 350,
       billing: "monthly",
       detail: "Website Design & Development, monthly plan. 3-month minimum term, then month to month with 30 days' notice. Updates are within reason (fair use).",
@@ -69,7 +69,7 @@ window.JRM_CHECKOUT = {
     },
     "web-design-annual": {
       name: "Web design annual",
-      priceLabel: "$3,360/yr + HST where applicable",
+      priceLabel: "$3,360 CAD/year",
       amount: 3360,
       billing: "annual",
       detail: "Website Design & Development, annual plan, paid upfront. It renews each year unless you tell us in writing before the renewal date. We email a reminder 30 days before renewal.",
@@ -77,7 +77,7 @@ window.JRM_CHECKOUT = {
     },
     "logo-design": {
       name: "Logo",
-      priceLabel: "$500 + HST where applicable",
+      priceLabel: "$500 CAD",
       amount: 500,
       billing: "once",
       detail: "Logo design, one-time. Includes 3 initial concepts and revisions until you're happy, within reason.",
@@ -85,7 +85,7 @@ window.JRM_CHECKOUT = {
     },
     "business-cards": {
       name: "Business cards",
-      priceLabel: "$500 + HST where applicable",
+      priceLabel: "$500 CAD",
       amount: 500,
       billing: "once",
       detail: "Business card design, one-time. Printing is not included. Revisions until you're happy, within reason.",
@@ -93,7 +93,7 @@ window.JRM_CHECKOUT = {
     },
     consultation: {
       name: "Consultation",
-      priceLabel: "$750 + HST where applicable",
+      priceLabel: "$750 CAD",
       amount: 750,
       billing: "once",
       detail: "Digital marketing consultation, one-time.",
