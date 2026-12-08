@@ -62,13 +62,13 @@
 
   function fillSchedule(item, tax, total, stamp) {
     var platforms = "Not part of this service.";
-    if (item.billing === "monthly" && /^(starter|basic|growth|enterprise|paid-ads)$/.test(slug)) {
+    if (item.billing === "monthly" && /^(starter|basic|growth|enterprise|paid-ads)$/.test(currentSlug())) {
       platforms = "Not chosen on this page. Ad spend is paid by you directly to the ad platforms.";
     }
     var recurring = "None.";
     var minimum = "None.";
     if (item.billing === "monthly") {
-      recurring = money(total) + " CAD per month, including HST where applicable, starting " + plusOneMonth(new Date()) + ".";
+      recurring = money(total) + " CAD per month, including HST where applicable, starting " + plusOneMonth(startDateObj()) + ".";
       minimum = "3 months, then month to month with 30 days' written notice.";
     } else if (item.billing === "annual") {
       recurring = "Not a monthly charge. Renews at " + money(total) + " CAD, including HST where applicable, on each anniversary unless cancelled in writing before the renewal date.";
@@ -83,7 +83,38 @@
     setScheduleCell("Minimum term (if any)", minimum);
     setScheduleCell("Ad platforms (if paid ads)", platforms);
     setScheduleCell("Written quote / proposal reference (if any)", "None on this page.");
-    setScheduleCell("Start Date", stamp.date);
+    setScheduleCell("Start Date", chosenStartLong());
+  }
+
+  function currentSlug() {
+    var choice = document.getElementById("service-choice");
+    return choice && choice.value ? choice.value : slug;
+  }
+
+  function startDateObj() {
+    var input = document.getElementById("start-date");
+    var iso = input && input.value;
+    if (!iso || iso.split("-").length !== 3) return new Date();
+    var parts = iso.split("-");
+    return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]), 12, 0, 0);
+  }
+
+  function chosenStartLong() {
+    var input = document.getElementById("start-date");
+    var iso = input && input.value;
+    var months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    if (!iso || iso.split("-").length !== 3) return todayStamp().date;
+    var parts = iso.split("-");
+    return months[Number(parts[1]) - 1] + " " + Number(parts[2]) + ", " + parts[0];
+  }
+
+  function stJohnsISODate() {
+    return new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/St_Johns",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).format(new Date());
   }
 
   function billingLabel(kind) {
@@ -98,66 +129,112 @@
     Object.keys(cfg.services).forEach(function (key) {
       var item = cfg.services[key];
       html += '<li><a href="get-started.html?service=' + encodeURIComponent(key) + '">' +
-        item.name + " — " + item.priceLabel + "</a></li>";
+        item.name + " - " + item.priceLabel + "</a></li>";
     });
     list.innerHTML = html;
   }
 
-  fillList();
-
-  if (!service) {
-    if (missing) missing.hidden = false;
-    if (flow) flow.hidden = true;
-    return;
+  function fillServiceSelect() {
+    var choice = document.getElementById("service-choice");
+    if (!choice) return;
+    Object.keys(cfg.services).forEach(function (key) {
+      var item = cfg.services[key];
+      var option = document.createElement("option");
+      option.value = key;
+      option.textContent = item.name + " - " + item.priceLabel;
+      choice.appendChild(option);
+    });
+    if (cfg.services[slug]) choice.value = slug;
   }
 
+  function showService(item) {
+    var stamp = todayStamp();
+    document.getElementById("agree-version").textContent = cfg.agreementVersion;
+    document.getElementById("agree-date").textContent = stamp.date;
+    document.getElementById("agree-version-2").textContent = cfg.agreementVersion;
+    document.getElementById("agree-date-2").textContent = stamp.date;
+    var signed = document.getElementById("signature-date");
+    if (signed) signed.textContent = stamp.date;
+
+    var minimumWrap = document.getElementById("minimum-wrap");
+    var minimumBox = document.getElementById("minimum-term");
+    if (!item) {
+      document.getElementById("svc-name").textContent = "Choose a service";
+      document.getElementById("svc-price").textContent = "";
+      document.getElementById("svc-detail").textContent = "Pick the service and package in the agreement. If you opened this page from a service, it is already filled in.";
+      document.getElementById("svc-billing").textContent = "Service";
+      if (minimumWrap) minimumWrap.hidden = true;
+      if (minimumBox) {
+        minimumBox.required = false;
+        minimumBox.checked = false;
+      }
+      return;
+    }
+
+    document.title = "Sign and pay: " + item.name + " | Jellybean Row Marketing";
+    var tax = hst(item.amount);
+    var total = Math.round((item.amount + tax) * 100) / 100;
+    document.getElementById("svc-name").textContent = item.name;
+    document.getElementById("svc-price").textContent = item.priceLabel;
+    document.getElementById("svc-detail").textContent = item.detail;
+    document.getElementById("svc-billing").textContent = billingLabel(item.billing);
+    document.getElementById("order-service").textContent = item.name;
+    document.getElementById("order-type").textContent = billingLabel(item.billing);
+    document.getElementById("order-fee").textContent = money(item.amount) + " CAD";
+    document.getElementById("order-hst").textContent = money(tax) + " CAD";
+    document.getElementById("order-total").textContent = money(total) + " CAD";
+
+    var recurring = document.getElementById("order-recurring");
+    var minimum = document.getElementById("order-minimum");
+    if (item.billing === "monthly") {
+      recurring.textContent = money(total) + " CAD per month, including HST where applicable, after the first month.";
+      minimum.textContent = "3 months, then month to month with 30 days' written notice.";
+      minimumWrap.hidden = false;
+      minimumBox.required = true;
+    } else if (item.billing === "annual") {
+      recurring.textContent = "Renews yearly at " + money(total) + " CAD, including HST where applicable, unless you cancel the renewal in writing before the renewal date.";
+      minimum.textContent = "None. The year is paid upfront.";
+      minimumWrap.hidden = true;
+      minimumBox.required = false;
+      minimumBox.checked = false;
+    } else {
+      recurring.textContent = "None. This is a one-time fee.";
+      minimum.textContent = "None.";
+      minimumWrap.hidden = true;
+      minimumBox.required = false;
+      minimumBox.checked = false;
+    }
+    document.getElementById("order-start").textContent = chosenStartLong();
+    fillSchedule(item, tax, total, stamp);
+  }
+
+  fillList();
+  fillServiceSelect();
   if (missing) missing.hidden = true;
   if (flow) flow.hidden = false;
 
-  document.title = "Sign and pay: " + service.name + " (test) | Jellybean Row Marketing";
+  var startInput = document.getElementById("start-date");
+  if (startInput && !startInput.value) startInput.value = stJohnsISODate();
+  showService(cfg.services[currentSlug()] || null);
 
-  var stamp = todayStamp();
-  var tax = hst(service.amount);
-  var total = Math.round((service.amount + tax) * 100) / 100;
-
-  document.getElementById("svc-name").textContent = service.name;
-  document.getElementById("svc-price").textContent = service.priceLabel;
-  document.getElementById("svc-detail").textContent = service.detail;
-  document.getElementById("svc-billing").textContent = billingLabel(service.billing);
-  document.getElementById("agree-version").textContent = cfg.agreementVersion;
-  document.getElementById("agree-date").textContent = stamp.date;
-  document.getElementById("agree-version-2").textContent = cfg.agreementVersion;
-  document.getElementById("agree-date-2").textContent = stamp.date;
-  document.getElementById("order-service").textContent = service.name;
-  document.getElementById("order-type").textContent = billingLabel(service.billing);
-  document.getElementById("order-fee").textContent = money(service.amount) + " CAD";
-  document.getElementById("order-hst").textContent = money(tax) + " CAD";
-  document.getElementById("order-total").textContent = money(total) + " CAD";
-
-  var recurring = document.getElementById("order-recurring");
-  var minimum = document.getElementById("order-minimum");
-  if (service.billing === "monthly") {
-    recurring.textContent = money(total) + " CAD per month, including HST where applicable, after the first month.";
-    minimum.textContent = "3 months, then month to month with 30 days' written notice.";
-  } else if (service.billing === "annual") {
-    recurring.textContent = "Renews yearly at " + money(total) + " CAD, including HST where applicable, unless you cancel the renewal in writing before the renewal date.";
-    minimum.textContent = "None. The year is paid upfront.";
-  } else {
-    recurring.textContent = "None. This is a one-time fee.";
-    minimum.textContent = "None.";
+  var choice = document.getElementById("service-choice");
+  if (choice) {
+    choice.addEventListener("change", function () {
+      slug = choice.value;
+      showService(cfg.services[slug] || null);
+    });
   }
-  document.getElementById("order-start").textContent = stamp.date;
-  fillSchedule(service, tax, total, stamp);
+  if (startInput) {
+    startInput.addEventListener("change", function () {
+      showService(cfg.services[currentSlug()] || null);
+    });
+  }
 
-  var minimumWrap = document.getElementById("minimum-wrap");
-  var minimumBox = document.getElementById("minimum-term");
-  if (service.billing === "monthly") {
-    minimumWrap.hidden = false;
-    minimumBox.required = true;
-  } else {
-    minimumWrap.hidden = true;
-    minimumBox.required = false;
-    minimumBox.checked = false;
+  var printButton = document.getElementById("print-agreement");
+  if (printButton) {
+    printButton.addEventListener("click", function () {
+      window.print();
+    });
   }
 
   var form = document.getElementById("sign-form");
@@ -173,6 +250,13 @@
       return;
     }
 
+    service = cfg.services[currentSlug()] || null;
+    if (!service) {
+      status.textContent = "Choose a service and package before you sign.";
+      if (choice) choice.focus();
+      return;
+    }
+
     var name = form.elements.name.value.trim().replace(/\s+/g, " ");
     var signature = form.elements["typed signature"].value.trim().replace(/\s+/g, " ");
     if (name.toLowerCase() !== signature.toLowerCase()) {
@@ -183,21 +267,24 @@
 
     var now = todayStamp();
     var payload = {
-      _subject: "Signed service agreement – " + service.name + " – " + name,
+      _subject: "Signed service agreement: " + service.name + " - " + name,
       _replyto: form.elements.email.value.trim(),
-      service: service.name,
-      price: service.priceLabel,
-      name: name,
-      business: form.elements.business.value.trim(),
+      "contact name": name,
+      "business name": form.elements.business.value.trim(),
       email: form.elements.email.value.trim(),
       phone: form.elements.phone.value.trim(),
-      "typed signature": signature,
+      address: form.elements.address.value.trim(),
+      service: service.name,
+      package: service.priceLabel,
+      "start date": chosenStartLong(),
+      signature: signature,
+      "date signed": now.date,
       "agreement version": cfg.agreementVersion,
-      "date/time": now.dateTime + " (" + now.iso + ")",
-      "user agent": navigator.userAgent,
+      timestamp: now.dateTime + " (" + now.iso + ")",
       title: form.elements.title.value.trim(),
       "portfolio opt-out": form.elements["portfolio opt-out"].checked ? "Yes" : "No",
       "3-month minimum confirmed": service.billing === "monthly" ? "Yes" : "Not a monthly service",
+      accept: "Yes"
     };
 
     var button = form.querySelector("[type='submit']");
@@ -210,7 +297,18 @@
       body: JSON.stringify(payload)
     }).then(function (res) {
       if (!res.ok) throw new Error("Formspree " + res.status);
-      showPay(payload.email);
+      var link = service.paymentLink;
+      if (!link || link === cfg.paymentPlaceholder) {
+        window.location.assign("thank-you-purchase.html");
+        return;
+      }
+      try {
+        var url = new URL(link);
+        url.searchParams.set("prefilled_email", payload.email);
+        window.location.assign(url.toString());
+      } catch (err) {
+        window.location.assign(link);
+      }
     }).catch(function () {
       button.disabled = false;
       button.textContent = "Sign and continue to payment";
