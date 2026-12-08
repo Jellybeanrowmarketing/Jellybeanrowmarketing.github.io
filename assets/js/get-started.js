@@ -216,6 +216,30 @@
     return stJohnsISODate() < (cfg.paidAdsDealEnds || "2027-01-01");
   }
 
+  function checkoutUrl(item, email) {
+    var link = item && item.paymentLink;
+    var countryEl = document.getElementById("client-country");
+    var country = countryEl ? countryEl.value : "";
+    if (item && currentSlug() === "paid-ads" && dealActive()) {
+      if (country === "United States" && cfg.usPaidAdsDealLink) {
+        link = cfg.usPaidAdsDealLink;
+      } else if (country === "Canada" && cfg.canadaPaidAdsDealLink) {
+        link = cfg.canadaPaidAdsDealLink;
+      }
+    }
+    if (!link || link === cfg.paymentPlaceholder) return "";
+    try {
+      var url = new URL(link);
+      if (email) url.searchParams.set("prefilled_email", email);
+      return url.toString();
+    } catch (err) {
+      if (!email) return link;
+      var joiner = link.indexOf("?") === -1 ? "?" : "&";
+      return link + joiner + "prefilled_email=" + encodeURIComponent(email);
+    }
+  }
+  cfg.checkoutUrl = checkoutUrl;
+
   fillList();
   fillServiceSelect();
   if (missing) missing.hidden = true;
@@ -306,18 +330,12 @@
       body: JSON.stringify(payload)
     }).then(function (res) {
       if (!res.ok) throw new Error("Formspree " + res.status);
-      var link = service.paymentLink;
-      if (!link || link === cfg.paymentPlaceholder) {
+      var link = checkoutUrl(service, payload.email);
+      if (!link) {
         window.location.assign("thank-you-purchase.html");
         return;
       }
-      try {
-        var url = new URL(link);
-        url.searchParams.set("prefilled_email", payload.email);
-        window.location.assign(url.toString());
-      } catch (err) {
-        window.location.assign(link);
-      }
+      window.location.assign(link);
     }).catch(function () {
       button.disabled = false;
       button.textContent = "Sign and continue to payment";
@@ -334,8 +352,8 @@
 
     var paySlot = document.getElementById("pay-slot");
     paySlot.replaceChildren();
-    var link = service.paymentLink;
-    if (!link || link === cfg.paymentPlaceholder) {
+    var link = checkoutUrl(service, email);
+    if (!link) {
       var note = document.createElement("p");
       note.className = "test-mode";
       note.setAttribute("role", "status");
@@ -343,13 +361,6 @@
       paySlot.appendChild(note);
     } else {
       var href = link;
-      try {
-        var url = new URL(link);
-        url.searchParams.set("prefilled_email", email);
-        href = url.toString();
-      } catch (err) {
-        href = link;
-      }
       var payLink = document.createElement("a");
       payLink.className = "pay-btn";
       payLink.id = "pay-link";
