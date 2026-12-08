@@ -34,7 +34,7 @@ You must accept this agreement online before you can pay for a service on our we
 3.3 **You pay upfront, through Stripe.** You pay online through Stripe, our payment processor, when you check out. We do not start work until payment goes through. JRM never sees or stores your full card number; Stripe handles it.
 
 - **One-time projects** (for example, logo design or a consultation): the full fee is paid at checkout, unless your written quote sets out a different payment schedule.
-- **Monthly services** (for example, monthly packages, SEO, social media management, paid ads management, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.
+- **Monthly services** (for example, monthly packages, SEO, paid advertising, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.
 - **Annual plans** (for example, the annual website plan): the full year is paid upfront at checkout. **The annual plan renews automatically** for another year at the end of each year, and Stripe charges the same card for the next year on the renewal date. We will email you a reminder **30 days before** each renewal. If you do not want it to renew, tell us in writing (email is fine) before the renewal date. By accepting this agreement, you authorize these annual renewal charges.
 
 3.4 **Failed or late payments.** If a payment fails, we will let you know. If it is not fixed within **14 days**, we may pause the work until it is paid. Pausing does not extend any deadline we owe you. Overdue amounts bear interest at **2% per month (26.82% per year)**, calculated and compounded monthly, from the due date until paid.
@@ -43,7 +43,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 ## 4. Monthly services: term and cancellation
 
-4.1 **Getting started (3-month minimum term).** **All of our monthly services** start with a **3-month minimum term** (the "**onboarding period**"). This includes the monthly packages (Starter, Basic, Growth, and Enterprise), the monthly website plan, Search Engine Optimization (SEO), Social Media Management, Paid Ads Management, and any other service billed monthly. During this time we build campaigns or your site, gather real data, and tune things.
+4.1 **Getting started (3-month minimum term).** **All of our monthly services** start with a **3-month minimum term** (the "**onboarding period**"). This includes the monthly packages (Starter, Basic, Growth, and Enterprise), the monthly website plan, Search Engine Optimization (SEO), Paid Ads Management, and any other service billed monthly. During this time we build campaigns or your site, gather real data, and tune things.
 
 4.2 **After that, it's month to month.** Once the onboarding period ends, the service continues month to month until you or we cancel it.
 
