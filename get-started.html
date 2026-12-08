@@ -56,6 +56,10 @@ h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(42px,7vw,
 .agreement table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14.5px;}
 .agreement th,.agreement td{border:1px solid rgba(176,190,216,.28);padding:8px 10px;text-align:left;vertical-align:top;color:var(--grey-light);}
 .agreement th{color:var(--white);background:rgba(41,184,224,.08);}
+.agreement input,.agreement select{width:100%;max-width:100%;font:400 16px/1.4 'Barlow',sans-serif;color:var(--white);background:var(--bg);border:1px solid rgba(176,190,216,.45);border-radius:2px;padding:10px 12px;min-height:44px;}
+.sign-table td:first-child{width:34%;font-weight:600;color:var(--white);}
+.check-line{display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.check-line input{width:22px;height:22px;margin-top:3px;flex:0 0 auto;accent-color:var(--cyan);}
 .download{font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:14px;}
 form{display:flex;flex-direction:column;gap:14px;margin-top:8px;}
 .field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--grey-light);}
@@ -79,7 +83,18 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
   .top{align-items:flex-start;}
   .top-note{display:none;}
   .agreement{padding:16px 12px;}
-  .agreement table{display:block;overflow-x:auto;}
+  .agreement table:not(.sign-table){display:block;overflow-x:auto;}
+  .sign-table,.sign-table tbody,.sign-table tr,.sign-table td{display:block;width:100%;}
+  .sign-table td{border-left:0;border-right:0;}
+  .sign-table td:first-child{width:100%;padding-bottom:2px;}
+}
+@media print{
+  #jrm-promo,header,footer,.skip,.steps,button,#form-status,#step-pay{display:none !important;}
+  body,.wrap,.agreement,.agreement p,.agreement li,.agreement td,.agreement th,h1,.lede{background:#fff !important;color:#000 !important;}
+  .agreement{max-height:none !important;overflow:visible !important;border:0 !important;padding:0 !important;}
+  .agreement h2,.agreement h3,.agreement strong,.sign-table td:first-child{color:#000 !important;}
+  .agreement input,.agreement select{border:0 !important;background:transparent !important;color:#000 !important;padding:0 !important;min-height:0 !important;}
+  a{color:#000 !important;}
 }
 </style>
 </head>
@@ -95,7 +110,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <main class="wrap">
   <p class="kicker">Step 1 of 2</p>
   <h1>Sign, then pay.</h1>
-  <p class="lede">Work starts once the agreement is signed and the payment goes through. Prices are in Canadian dollars, plus HST where applicable.</p>
+  <p class="lede">Fill in the agreement on this page. Type your full legal name as your signature. You can print or save a copy. Work starts once the agreement is signed and the payment goes through. Prices are in Canadian dollars, plus HST where applicable.</p>
   <noscript><p class="banner">JavaScript is required to load the service price and send your signature.</p></noscript>
 
   <section id="service-missing" hidden>
@@ -104,7 +119,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
     <ul class="chooser" id="service-list"></ul>
   </section>
 
-  <div id="checkout-flow" hidden>
+  <div id="checkout-flow">
     <article class="card" aria-labelledby="svc-name">
       <p class="kicker" id="svc-billing">Service</p>
       <h2 id="svc-name">Service</h2>
@@ -218,10 +233,22 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <hr>
 <h3>Signature</h3>
 <p><strong>CLIENT</strong></p>
-<table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Full name (typed)</td><td>______________________</td></tr><tr><td>Title / role</td><td>______________________</td></tr><tr><td>Business name</td><td>______________________</td></tr><tr><td>Email</td><td>______________________</td></tr><tr><td>Phone</td><td>______________________</td></tr><tr><td>Date</td><td>______________________ (filled in automatically)</td></tr></tbody></table>
-<p class="check-line">☐ <strong>I agree.</strong> I have read and agree to this Client Service Agreement, including Schedule A. I am authorized to sign for the business named above, and I consent to signing electronically.</p>
-<p class="check-line">☐ I authorize Jellybean Row Marketing Inc. to charge my payment method through Stripe for the fees in Schedule A, including recurring monthly charges for monthly services, until they are cancelled under Section 4.</p>
-<p class="check-line">☐ <em>(Optional)</em> <strong>Portfolio opt-out:</strong> Please do <strong>not</strong> show my work in JRM's portfolio or case studies.</p>
+<table class="sign-table"><tbody>
+<tr><td>Full legal name</td><td><input form="sign-form" name="name" type="text" autocomplete="name" required></td></tr>
+<tr><td>Title / role (optional)</td><td><input form="sign-form" name="title" type="text" autocomplete="organization-title"></td></tr>
+<tr><td>Business name</td><td><input form="sign-form" name="business" type="text" autocomplete="organization" required></td></tr>
+<tr><td>Email</td><td><input form="sign-form" name="email" type="email" autocomplete="email" required></td></tr>
+<tr><td>Phone</td><td><input form="sign-form" name="phone" type="tel" autocomplete="tel" required></td></tr>
+<tr><td>Address</td><td><input form="sign-form" name="address" type="text" autocomplete="street-address" required></td></tr>
+<tr><td>Service and package</td><td><select form="sign-form" id="service-choice" name="service choice" required><option value="">Choose a service</option></select></td></tr>
+<tr><td>Start date</td><td><input form="sign-form" id="start-date" name="start date" type="date" required></td></tr>
+<tr><td>Date signed</td><td><span id="signature-date"></span> (filled in automatically)</td></tr>
+<tr><td>Signature</td><td><input form="sign-form" name="typed signature" type="text" autocomplete="name" required aria-describedby="sign-hint"></td></tr>
+</tbody></table>
+<p class="meta" id="sign-hint">Type your full legal name. It has to match the full legal name above. That is your electronic signature.</p>
+<label class="check-line"><input form="sign-form" name="agree" type="checkbox" required><span><strong>I agree.</strong> I have read and agree to this Client Service Agreement, including Schedule A. I am authorized to sign for the business named above, and I consent to signing electronically.</span></label>
+<label class="check-line" id="minimum-wrap" hidden><input form="sign-form" id="minimum-term" name="minimum-term" type="checkbox"><span>I confirm this monthly service has a 3-month minimum term, then continues month to month with 30 days' notice to cancel.</span></label>
+<label class="check-line"><input form="sign-form" name="portfolio opt-out" type="checkbox"><span><em>(Optional)</em> <strong>Portfolio opt-out:</strong> Please do not show my work in JRM's portfolio or case studies.</span></label>
 <p><strong>JELLYBEAN ROW MARKETING INC.</strong></p>
 <p>Tyler York, CEO<br>Signature (typed): Tyler York<br>Date: (date of Client acceptance)</p>
 <hr>
@@ -238,41 +265,8 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
       </div>
 
       <form id="sign-form" method="post" novalidate>
-        <div class="row2">
-          <label class="field">Full legal name
-            <input name="name" type="text" autocomplete="name" required>
-          </label>
-          <label class="field">Business name
-            <input name="business" type="text" autocomplete="organization" required>
-          </label>
-        </div>
-        <label class="field">Title / role <span style="font-weight:400">(optional)</span>
-          <input name="title" type="text" autocomplete="organization-title">
-        </label>
-        <div class="row2">
-          <label class="field">Email
-            <input name="email" type="email" autocomplete="email" required>
-          </label>
-          <label class="field">Phone
-            <input name="phone" type="tel" autocomplete="tel" required>
-          </label>
-        </div>
-        <label class="check">
-          <input name="agree" type="checkbox" required>
-          <span>I have read and agree to the JRM Service Agreement</span>
-        </label>
-        <label class="check" id="minimum-wrap" hidden>
-          <input id="minimum-term" name="minimum-term" type="checkbox">
-          <span>I confirm this monthly service has a 3-month minimum term, then continues month to month with 30 days' notice to cancel.</span>
-        </label>
-        <label class="check">
-          <input name="portfolio opt-out" type="checkbox">
-          <span>Optional: do not show my work in JRM's portfolio or case studies.</span>
-        </label>
-        <label class="field">Typed signature (your full legal name)
-          <input name="typed signature" type="text" autocomplete="name" required aria-describedby="sign-hint">
-        </label>
-        <p class="meta" id="sign-hint">Typing your full legal name is your electronic signature. It has to match the full legal name above. Date: <span id="agree-date-2"></span>. Version: <span id="agree-version-2"></span>.</p>
+        <p class="meta">Agreement version: <span id="agree-version-2"></span>. Date signed: <span id="agree-date-2"></span>.</p>
+        <button type="button" id="print-agreement">Print or save a copy</button>
         <button type="submit">Sign and continue to payment</button>
         <p class="status" id="form-status" role="alert"></p>
       </form>
