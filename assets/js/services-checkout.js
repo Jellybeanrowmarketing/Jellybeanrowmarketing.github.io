@@ -5,6 +5,11 @@ window.JRM_CHECKOUT = {
   agreementFile: "assets/agreement/JRM-Service-Agreement.pdf",
   formspree: "https://formspree.io/f/xvzvandr",
   paymentPlaceholder: "STRIPE_PAYMENT_LINK_TODO",
+  /* Empty until a US paid-ads checkout actually applies JRM50.
+     The link checked on 8 Dec 2026 showed $1,500 per month and
+     "This code is invalid.", so it is not used. */
+  usPaidAdsDealLink: "",
+  paidAdsDealEnds: "2027-01-01",
   services: {
     starter: {
       name: "Starter",

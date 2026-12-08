@@ -68,17 +68,23 @@
     var recurring = "None.";
     var minimum = "None.";
     if (item.billing === "monthly") {
-      recurring = money(total) + " CAD per month, including HST where applicable, starting " + plusOneMonth(startDateObj()) + ".";
+      recurring = money(total) + " CAD per month for a Canadian client, including applicable tax (HST in Newfoundland and Labrador), starting " + plusOneMonth(startDateObj()) + ".";
       minimum = "3 months, then month to month with 30 days' written notice.";
     } else if (item.billing === "annual") {
-      recurring = "Not a monthly charge. Renews at " + money(total) + " CAD, including HST where applicable, on each anniversary unless cancelled in writing before the renewal date.";
+      recurring = "Not a monthly charge. Renews at " + money(total) + " CAD for a Canadian client, including applicable tax (HST in Newfoundland and Labrador), on each anniversary unless cancelled in writing before the renewal date.";
     }
     setScheduleCell("Order / Stripe reference", "Shown on your Stripe receipt after payment.");
     setScheduleCell("Service selected", item.name);
     setScheduleCell("Type", billingLabel(item.billing));
-    setScheduleCell("Fee (before tax)", money(item.amount) + " CAD");
-    setScheduleCell("HST (where applicable)", money(tax) + " CAD (15% in Newfoundland and Labrador, where it applies)");
-    setScheduleCell("Total charged today", money(total) + " CAD");
+    var feeLine = money(item.amount) + " CAD for a Canadian client";
+    if (currentSlug() === "paid-ads") {
+      feeLine += ". A US client pays $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered.";
+    } else {
+      feeLine += ". A US client is charged in US dollars.";
+    }
+    setScheduleCell("Fee (before tax)", feeLine);
+    setScheduleCell("HST (where applicable)", money(tax) + " where applicable tax applies for a Canadian client (HST in Newfoundland and Labrador, currently 15%)");
+    setScheduleCell("Total charged today", money(total) + " CAD for a Canadian client, in the same currency as the fee");
     setScheduleCell("Recurring charge (if monthly)", recurring);
     setScheduleCell("Minimum term (if any)", minimum);
     setScheduleCell("Ad platforms (if paid ads)", platforms);
@@ -168,6 +174,8 @@
         minimumBox.required = false;
         minimumBox.checked = false;
       }
+      var emptyDeal = document.getElementById("deal-note");
+      if (emptyDeal) emptyDeal.hidden = true;
       return;
     }
 
@@ -180,19 +188,19 @@
     document.getElementById("svc-billing").textContent = billingLabel(item.billing);
     document.getElementById("order-service").textContent = item.name;
     document.getElementById("order-type").textContent = billingLabel(item.billing);
-    document.getElementById("order-fee").textContent = money(item.amount) + " CAD";
-    document.getElementById("order-hst").textContent = money(tax) + " CAD";
+    document.getElementById("order-fee").textContent = money(item.amount) + " CAD for a Canadian client";
+    document.getElementById("order-hst").textContent = money(tax) + " where applicable tax applies for a Canadian client (HST in Newfoundland and Labrador)";
     document.getElementById("order-total").textContent = money(total) + " CAD";
 
     var recurring = document.getElementById("order-recurring");
     var minimum = document.getElementById("order-minimum");
     if (item.billing === "monthly") {
-      recurring.textContent = money(total) + " CAD per month, including HST where applicable, after the first month.";
+      recurring.textContent = money(total) + " CAD per month for a Canadian client, including applicable tax (HST in Newfoundland and Labrador), after the first month.";
       minimum.textContent = "3 months, then month to month with 30 days' written notice.";
       minimumWrap.hidden = false;
       minimumBox.required = true;
     } else if (item.billing === "annual") {
-      recurring.textContent = "Renews yearly at " + money(total) + " CAD, including HST where applicable, unless you cancel the renewal in writing before the renewal date.";
+      recurring.textContent = "Renews yearly at " + money(total) + " CAD for a Canadian client, including applicable tax (HST in Newfoundland and Labrador), unless you cancel the renewal in writing before the renewal date.";
       minimum.textContent = "None. The year is paid upfront.";
       minimumWrap.hidden = true;
       minimumBox.required = false;
@@ -206,6 +214,14 @@
     }
     document.getElementById("order-start").textContent = chosenStartLong();
     fillSchedule(item, tax, total, stamp);
+    var dealNote = document.getElementById("deal-note");
+    if (dealNote) {
+      dealNote.hidden = !(currentSlug() === "paid-ads" && dealActive());
+    }
+  }
+
+  function dealActive() {
+    return stJohnsISODate() < (cfg.paidAdsDealEnds || "2027-01-01");
   }
 
   fillList();
@@ -274,6 +290,7 @@
       email: form.elements.email.value.trim(),
       phone: form.elements.phone.value.trim(),
       address: form.elements.address.value.trim(),
+      country: form.elements.country.value,
       service: service.name,
       package: service.priceLabel,
       "start date": chosenStartLong(),
@@ -330,7 +347,7 @@
       var note = document.createElement("p");
       note.className = "test-mode";
       note.setAttribute("role", "status");
-      note.textContent = "Test mode – payment not connected yet";
+      note.textContent = "Payment is not connected for this service yet.";
       paySlot.appendChild(note);
     } else {
       var href = link;
