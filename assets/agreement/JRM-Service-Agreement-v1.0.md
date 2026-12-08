@@ -27,9 +27,9 @@ You must accept this agreement online before you can pay for a service on our we
 
 ## 3. Fees, HST, and payment
 
-3.1 **Prices.** Fees are the prices shown in Schedule A, in Canadian dollars. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
+3.1 **Prices.** Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
 
-3.2 **HST.** All fees are **plus HST where applicable** (currently 15% in Newfoundland and Labrador), or any other sales tax the law requires at the time. We only charge HST if JRM is registered to collect it, and any HST charged is shown separately in Schedule A and on your receipt.
+3.2 **HST.** For clients in Canada, fees are **plus applicable tax (HST in Newfoundland and Labrador, currently 15%)**, or any other sales tax the law requires at the time. We only charge HST if JRM is registered to collect it, and any tax charged is shown separately in Schedule A and on your receipt.
 
 3.3 **You pay upfront, through Stripe.** You pay online through Stripe, our payment processor, when you check out. We do not start work until payment goes through. JRM never sees or stores your full card number; Stripe handles it.
 
@@ -215,10 +215,10 @@ Date: (date of Client acceptance)
 | Order / Stripe reference | {{stripe_checkout_id}} |
 | Service selected | {{service_name}} |
 | Type | {{One-time project / Monthly service / Annual plan}} |
-| Fee (before tax) | {{amount}} CAD |
-| HST (where applicable) | {{hst_amount}} CAD |
-| Total charged today | {{total}} CAD |
-| Recurring charge (if monthly) | {{amount + any applicable HST}} CAD per month, starting {{next_billing_date}} |
+| Fee (before tax) | {{amount}} CAD for a Canadian client, or USD for a US client |
+| HST (where applicable) | {{hst_amount}} where applicable tax applies for a Canadian client (HST in NL) |
+| Total charged today | {{total}} in that same currency |
+| Recurring charge (if monthly) | {{amount + any applicable tax}} per month in that same currency, starting {{next_billing_date}} |
 | Minimum term (if any) | {{3 months (all monthly services) / none (one-time projects and annual plans)}} |
 | Cancellation notice (monthly services) | 30 days' written notice |
 | Revisions (one-time design projects) | Until you are happy, within reason (Section 5.2) |
@@ -228,7 +228,7 @@ Date: (date of Client acceptance)
 
 ## Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)
 
-All prices are in CAD, **plus HST where applicable** (see Section 3.2). Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
+Prices for clients in Canada are in CAD, **plus applicable tax (HST in Newfoundland and Labrador)** (see Section 3.2). For clients in the United States, paid ads management is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
 
 **Monthly packages** (3-month minimum term, then month to month with 30 days' notice; ad spend paid separately)
 
@@ -244,7 +244,7 @@ All prices are in CAD, **plus HST where applicable** (see Section 3.2). Any serv
 | Service | Price |
 |---|---|
 | Search Engine Optimization (SEO) | Starting at $1,500 / month |
-| Paid Ads Management, first platform | $1,500 / month |
+| Paid Ads Management, first platform | $1,500 CAD / month for Canadian clients. $1,500 USD / month for US clients, or $750 USD / month for the first 3 months while that deal is offered. |
 | Paid Ads Management, each additional platform | + $700 / month |
 | Website Design & Development, monthly plan (hosting, maintenance, updates) | $350 / month (3-month minimum term, then month to month) |
 | Website Design & Development, annual plan | $3,360 / year, paid upfront |
