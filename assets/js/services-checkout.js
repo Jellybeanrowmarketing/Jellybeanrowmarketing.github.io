@@ -92,7 +92,7 @@ window.JRM_CHECKOUT = {
       amount: 750,
       billing: "once",
       detail: "Digital marketing consultation, one-time.",
-      paymentLink: "https://buy.stripe.com/00w5kFfcObr83eibSCd3i0T"
+      paymentLink: "https://buy.stripe.com/9B6fZjggScvc7uy4qad3i0Z"
     }
   }
 };
