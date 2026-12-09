@@ -1,6 +1,6 @@
 # Jellybean Row Marketing
 
-> Jellybean Row Marketing Inc. is a marketing agency based in St. John's, Newfoundland and Labrador, Canada (not Saint John, New Brunswick). We run Facebook, Instagram and Google ads, SEO, AEO and GEO (being found in AI search answers) and website design for small and mid-sized businesses in St. John's, Mount Pearl, Paradise, Conception Bay South and across Newfoundland and Labrador, including Corner Brook, Gander and Grand Falls-Windsor. We also work with businesses across Canada and in the United States.
+> Jellybean Row Marketing Inc. is a marketing agency based in St. John's, Newfoundland and Labrador, Canada (not Saint John, New Brunswick). We run Facebook, Instagram and Google ads, SEO, AEO and GEO (AI search visibility) and website design for small businesses in St. John's, Mount Pearl, Paradise, Conception Bay South and across Newfoundland and Labrador, including Corner Brook, Gander and Grand Falls-Windsor. We also work with businesses across Canada and the United States.
 
 ## Key facts
 - Legal name: Jellybean Row Marketing Inc.
@@ -11,11 +11,12 @@
 - Website: https://jellybeanrowmarketing.com/
 - Get a quote: https://jellybeanrowmarketing.com/#contact
 - Terms: monthly packages have a 3-month minimum term, then run month to month with 30 days' notice. The one-time Digital Marketing Consultation needs no retainer.
-- AEO (FAQ content and schema) is part of the Basic package; AEO + GEO (AI search visibility) is part of the Growth package. Package details and prices: https://jellybeanrowmarketing.com/#pricing
+- SEO starts at $1,500 a month, with a 3-month minimum, then month to month with 30 days' notice.
+- AEO starter (FAQ content + schema) is part of the Basic package; AEO + GEO (AI search visibility) is part of the Growth package. Package details and prices: https://jellybeanrowmarketing.com/#pricing
 
 ## Services
 - [Paid advertising (Facebook, Instagram, Google ads)](https://jellybeanrowmarketing.com/paid-advertising.html): planning, setup and ongoing management of paid campaigns for Newfoundland businesses
-- [SEO](https://jellybeanrowmarketing.com/seo.html): local and on-page SEO, Google Business Profile, citations
+- [SEO](https://jellybeanrowmarketing.com/seo.html): local and on-page SEO, Google Business Profile, citations. Starts at $1,500 a month, with a 3-month minimum.
 - [Website design](https://jellybeanrowmarketing.com/webdesign.html): hand-coded small business websites built in St. John's, with hosting
 - [Reputation management](https://jellybeanrowmarketing.com/reputation-management.html)
 - [Digital marketing consultation](https://jellybeanrowmarketing.com/digital-marketing-consultation.html): a one-time written audit and 90-day plan
@@ -38,3 +39,4 @@
 ## About
 - [Case studies](https://jellybeanrowmarketing.com/case-studies.html)
 - [Frequently asked questions](https://jellybeanrowmarketing.com/faq.html)
+- SEO FAQ for Newfoundland businesses: https://jellybeanrowmarketing.com/seo.html#faq
