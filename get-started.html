@@ -56,6 +56,10 @@ h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(42px,7vw,
 .agreement table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14.5px;}
 .agreement th,.agreement td{border:1px solid rgba(176,190,216,.28);padding:8px 10px;text-align:left;vertical-align:top;color:var(--grey-light);}
 .agreement th{color:var(--white);background:rgba(41,184,224,.08);}
+.agreement input,.agreement select{width:100%;max-width:100%;font:400 16px/1.4 'Barlow',sans-serif;color:var(--white);background:var(--bg);border:1px solid rgba(176,190,216,.45);border-radius:2px;padding:10px 12px;min-height:44px;}
+.sign-table td:first-child{width:34%;font-weight:600;color:var(--white);}
+.check-line{display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.check-line input{width:22px;height:22px;margin-top:3px;flex:0 0 auto;accent-color:var(--cyan);}
 .download{font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:14px;}
 form{display:flex;flex-direction:column;gap:14px;margin-top:8px;}
 .field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--grey-light);}
@@ -79,7 +83,18 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
   .top{align-items:flex-start;}
   .top-note{display:none;}
   .agreement{padding:16px 12px;}
-  .agreement table{display:block;overflow-x:auto;}
+  .agreement table:not(.sign-table){display:block;overflow-x:auto;}
+  .sign-table,.sign-table tbody,.sign-table tr,.sign-table td{display:block;width:100%;}
+  .sign-table td{border-left:0;border-right:0;}
+  .sign-table td:first-child{width:100%;padding-bottom:2px;}
+}
+@media print{
+  #jrm-promo,header,footer,.skip,.steps,button,#form-status,#step-pay{display:none !important;}
+  body,.wrap,.agreement,.agreement p,.agreement li,.agreement td,.agreement th,h1,.lede{background:#fff !important;color:#000 !important;}
+  .agreement{max-height:none !important;overflow:visible !important;border:0 !important;padding:0 !important;}
+  .agreement h2,.agreement h3,.agreement strong,.sign-table td:first-child{color:#000 !important;}
+  .agreement input,.agreement select{border:0 !important;background:transparent !important;color:#000 !important;padding:0 !important;min-height:0 !important;}
+  a{color:#000 !important;}
 }
 </style>
 </head>
@@ -95,7 +110,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <main class="wrap">
   <p class="kicker">Step 1 of 2</p>
   <h1>Sign, then pay.</h1>
-  <p class="lede">Work starts once the agreement is signed and the payment goes through. Prices are in Canadian dollars, plus HST where applicable.</p>
+  <p class="lede">Fill in the agreement on this page. Type your full legal name as your signature. You can print or save a copy. Work starts once the agreement is signed and the payment goes through. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars.</p>
   <noscript><p class="banner">JavaScript is required to load the service price and send your signature.</p></noscript>
 
   <section id="service-missing" hidden>
@@ -104,7 +119,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
     <ul class="chooser" id="service-list"></ul>
   </section>
 
-  <div id="checkout-flow" hidden>
+  <div id="checkout-flow">
     <article class="card" aria-labelledby="svc-name">
       <p class="kicker" id="svc-billing">Service</p>
       <h2 id="svc-name">Service</h2>
@@ -114,8 +129,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
         <tbody>
           <tr><th scope="row">Service</th><td id="order-service"></td></tr>
           <tr><th scope="row">Type</th><td id="order-type"></td></tr>
-          <tr><th scope="row">Fee before tax</th><td id="order-fee"></td></tr>
-          <tr><th scope="row">HST (where applicable)</th><td id="order-hst"></td></tr>
+          <tr><th scope="row">Fee</th><td id="order-fee"></td></tr>
           <tr><th scope="row">Total today</th><td id="order-total"></td></tr>
           <tr><th scope="row">After today</th><td id="order-recurring"></td></tr>
           <tr><th scope="row">Minimum term</th><td id="order-minimum"></td></tr>
@@ -142,15 +156,15 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <p>2.1 <strong>What you are buying.</strong> The service, package, or project you selected at checkout is listed in <strong>Schedule A (Order Details)</strong>. Schedule A is filled in automatically when you check out and forms part of this agreement. What each service includes is described on its page at jellybeanrowmarketing.com on the Start Date, and in any written quote or proposal we sent you. If the quote and the website differ, the written quote wins.</p>
 <p>2.2 <strong>Anything extra costs extra.</strong> Work that is not in Schedule A or your written quote is outside the scope of this agreement. If you ask for extra work, we will tell you the price first, and we will only do it once you agree in writing (email is fine).</p>
 <p>2.3 <strong>Who does the work.</strong> JRM is an independent business, not your employee. We decide how the work gets done, and we may use trusted contractors. We stay responsible for their work.</p>
-<h3>3. Fees, HST, and payment</h3>
-<p>3.1 <strong>Prices.</strong> Fees are the prices shown in Schedule A, in Canadian dollars. Our published prices are listed in <strong>Schedule B</strong>. <strong>Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing</strong> (email is fine).</p>
-<p>3.2 <strong>HST.</strong> All fees are <strong>plus HST where applicable</strong> (currently 15% in Newfoundland and Labrador), or any other sales tax the law requires at the time. We only charge HST if JRM is registered to collect it, and any HST charged is shown separately in Schedule A and on your receipt.</p>
+<h3>3. Fees and payment</h3>
+<p>3.1 <strong>Prices.</strong> Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Our published prices are listed in <strong>Schedule B</strong>. <strong>Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing</strong> (email is fine).</p>
+<p>3.2 <strong>Currency.</strong> Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars.</p>
 <p>3.3 <strong>You pay upfront, through Stripe.</strong> You pay online through Stripe, our payment processor, when you check out. We do not start work until payment goes through. JRM never sees or stores your full card number; Stripe handles it.</p>
-<ul><li><strong>One-time projects</strong> (for example, logo design or a consultation): the full fee is paid at checkout, unless your written quote sets out a different payment schedule.</li><li><strong>Monthly services</strong> (for example, monthly packages, SEO, social media management, paid ads management, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.</li><li><strong>Annual plans</strong> (for example, the annual website plan): the full year is paid upfront at checkout. <strong>The annual plan renews automatically</strong> for another year at the end of each year, and Stripe charges the same card for the next year on the renewal date. We will email you a reminder <strong>30 days before</strong> each renewal. If you do not want it to renew, tell us in writing (email is fine) before the renewal date. By accepting this agreement, you authorize these annual renewal charges.</li></ul>
+<ul><li><strong>One-time projects</strong> (for example, logo design or a consultation): the full fee is paid at checkout, unless your written quote sets out a different payment schedule.</li><li><strong>Monthly services</strong> (for example, monthly packages, SEO, paid advertising, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.</li><li><strong>Annual plans</strong> (for example, the annual website plan): the full year is paid upfront at checkout. <strong>The annual plan renews automatically</strong> for another year at the end of each year, and Stripe charges the same card for the next year on the renewal date. We will email you a reminder <strong>30 days before</strong> each renewal. If you do not want it to renew, tell us in writing (email is fine) before the renewal date. By accepting this agreement, you authorize these annual renewal charges.</li></ul>
 <p>3.4 <strong>Failed or late payments.</strong> If a payment fails, we will let you know. If it is not fixed within <strong>14 days</strong>, we may pause the work until it is paid. Pausing does not extend any deadline we owe you. Overdue amounts bear interest at <strong>2% per month (26.82% per year)</strong>, calculated and compounded monthly, from the due date until paid.</p>
 <p>3.5 <strong>Price changes.</strong> We will give you at least <strong>60 days' written notice</strong> before any price increase, including for monthly services and annual plan renewals. If you do not want to continue at the new price, you can cancel under Section 4 (or turn off an annual renewal under Section 3.3) before the new price starts.</p>
 <h3>4. Monthly services: term and cancellation</h3>
-<p>4.1 <strong>Getting started (3-month minimum term).</strong> <strong>All of our monthly services</strong> start with a <strong>3-month minimum term</strong> (the "<strong>onboarding period</strong>"). This includes the monthly packages (Starter, Basic, Growth, and Enterprise), the monthly website plan, Search Engine Optimization (SEO), Social Media Management, Paid Ads Management, and any other service billed monthly. During this time we build campaigns or your site, gather real data, and tune things.</p>
+<p>4.1 <strong>Getting started (3-month minimum term).</strong> <strong>All of our monthly services</strong> start with a <strong>3-month minimum term</strong> (the "<strong>onboarding period</strong>"). This includes the monthly packages (Starter, Basic, Growth, and Enterprise), the monthly website plan, Search Engine Optimization (SEO), Paid Ads Management, and any other service billed monthly. During this time we build campaigns or your site, gather real data, and tune things.</p>
 <p>4.2 <strong>After that, it's month to month.</strong> Once the onboarding period ends, the service continues month to month until you or we cancel it.</p>
 <p>4.3 <strong>How to cancel.</strong> Either of us can cancel a monthly service by giving <strong>30 days' written notice</strong> (email to Tyler@Jellybeanrowmarketing.com is fine). You pay for the service until the notice period ends.</p>
 <p>4.4 <strong>Cancelling during the first 3 months.</strong> If you cancel during the onboarding period, you still owe the monthly fees for the rest of the 3-month minimum term. The notice period cannot be used to end the onboarding period early. You pay until whichever comes later: the end of the 3-month minimum term, or the end of the 30-day notice period. We will keep charging your card on the normal monthly schedule until then, unless we agree in writing that you can pay the remaining balance in one payment. If JRM cancels a monthly service (other than because you broke this agreement under Section 13), you only pay up to the date the service ends.</p>
@@ -159,7 +173,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <ul><li><strong>How to ask.</strong> Send change requests by email to Tyler@Jellybeanrowmarketing.com. Please batch your changes, meaning you collect them and send them together in one email, instead of sending them one at a time.</li><li><strong>When we do them.</strong> We will complete reasonable requests within a normal timeframe, usually within <strong>5 business days</strong> of receiving them. Bigger requests may take longer, and we will tell you if they will.</li><li><strong>What is included.</strong> Normal changes, such as updating text, prices, hours, photos, and contact details; adding a page or blog post using your existing design; small layout tweaks; and fixing anything on the site that is not working.</li><li><strong>What is not included.</strong> A major redesign or new look; new features or functionality (for example, online store, booking, or AI features); building many new pages at once; or requests that are excessive or constant, well beyond normal upkeep of a small business website. For these, we may decline the request, schedule it over a longer period, or give you a separate quote first. We will not charge for any extra work unless you agree to the price in writing first (Section 2.2).</li></ul>
 <h3>5. One-time projects</h3>
 <p>5.1 <strong>What's included.</strong> One-time projects include what is described on the service page and in your quote. Examples:</p>
-<ul><li><strong>Logo design: $500 + HST where applicable, one-time.</strong> Includes discovery, <strong>3 first concepts</strong> (distinct design directions), revisions to your chosen direction (see 5.2), and a full file package (vector and web-ready formats).</li><li><strong>Business card design: $500 + HST where applicable, one-time.</strong> Includes a brand-matched custom design, revisions (see 5.2), and print-ready files. Printing is not included.</li><li><strong>Digital marketing consultation: $2,500 + HST where applicable, one-time.</strong> Includes a 15–20 page custom audit, a 90-day action plan, ROI projections, and at least one quick win. No retainer is required.</li></ul>
+<ul><li><strong>Logo design: $500 CAD, one-time.</strong> Includes discovery, <strong>3 first concepts</strong> (distinct design directions), revisions to your chosen direction (see 5.2), and a full file package (vector and web-ready formats).</li><li><strong>Business card design: $500 CAD, one-time.</strong> Includes a brand-matched custom design, revisions (see 5.2), and print-ready files. Printing is not included.</li><li><strong>Digital marketing consultation: $750 CAD, one-time.</strong> Includes a 15–20 page custom audit, a 90-day action plan, ROI projections, and at least one quick win. No retainer is required.</li></ul>
 <p>5.2 <strong>Revisions.</strong> For one-time design projects (logo, business card, and graphic design), we will keep revising the work <strong>until you are happy with it, within reason</strong>. To make revisions quick and clear, please send your feedback by email and combine your changes into one message where you can. Revisions mean changes to the design or direction you have chosen. A full redo, a new direction, or a brand-new concept after you have approved a direction is <strong>not included</strong>; we will quote it separately, and we will only start once you have agreed to the price in writing (email is fine). Changes to websites on the monthly or annual website plan are covered by Section 4.6, not by this section.</p>
 <p>5.3 <strong>Timelines.</strong> We will give you an estimated timeline when the project starts. Project timelines are as set out in each project's written quote or order. Timelines depend on you sending content, access, and feedback on time (see Section 6). If you are late, the timeline moves out by the same amount.</p>
 <p>5.4 <strong>Approval and completion.</strong> You approve each draft and final deliverable <strong>in writing</strong> (email counts). <strong>Silence never counts as approval</strong>: we will not treat a draft or deliverable as approved just because you have not replied. A project is complete when you approve the final deliverable in writing.</p>
@@ -177,7 +191,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <h3>8. Ownership (intellectual property)</h3>
 <p>8.1 <strong>You own the final work, once it's paid for.</strong> Once you have paid in full for a deliverable, you own the final version of it, including your final logo, design files, written content, and reports we made for you. Until then, we own it, and you may not use it.</p>
 <p>8.2 <strong>What we keep.</strong> We keep ownership of our own tools, templates, code libraries, processes, know-how, and any concepts or drafts you did not choose. Where any of these are part of your final deliverable, you get a permanent licence to use them as part of that deliverable.</p>
-<p>8.3 <strong>Websites on the monthly or annual plan.</strong> While your plan is active, you have full use of the site. You always own your domain, your content, and your images. <strong>If you cancel the monthly website plan, the website goes offline at the end of your service</strong> (the end of your final paid period). Before then, you may buy a copy of the website files for a <strong>one-time fee of $2,500 + HST where applicable</strong>. The same applies if an annual website plan ends and is not renewed.</p>
+<p>8.3 <strong>Websites on the monthly or annual plan.</strong> While your plan is active, you have full use of the site. You always own your domain, your content, and your images. <strong>If you cancel the monthly website plan, the website goes offline at the end of your service</strong> (the end of your final paid period). Before then, you may buy a copy of the website files for a <strong>one-time fee of $2,500 CAD</strong>. The same applies if an annual website plan ends and is not renewed.</p>
 <p>8.4 <strong>Third-party items.</strong> Stock photos, fonts, plugins, and software from other companies are covered by their own licences. We will tell you if any of them need a paid licence in your name.</p>
 <p>8.5 <strong>Our portfolio.</strong> We may show the work we did for you (and your business name and logo) in our portfolio, on our website, in case studies, and on social media. <strong>If you do not want us to, tick the opt-out box in the signature block or email us at any time,</strong> and we will stop using it going forward. We will never share your confidential information in our portfolio.</p>
 <h3>9. No guarantee of results</h3>
@@ -218,61 +232,42 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <hr>
 <h3>Signature</h3>
 <p><strong>CLIENT</strong></p>
-<table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Full name (typed)</td><td>______________________</td></tr><tr><td>Title / role</td><td>______________________</td></tr><tr><td>Business name</td><td>______________________</td></tr><tr><td>Email</td><td>______________________</td></tr><tr><td>Phone</td><td>______________________</td></tr><tr><td>Date</td><td>______________________ (filled in automatically)</td></tr></tbody></table>
-<p class="check-line">☐ <strong>I agree.</strong> I have read and agree to this Client Service Agreement, including Schedule A. I am authorized to sign for the business named above, and I consent to signing electronically.</p>
-<p class="check-line">☐ I authorize Jellybean Row Marketing Inc. to charge my payment method through Stripe for the fees in Schedule A, including recurring monthly charges for monthly services, until they are cancelled under Section 4.</p>
-<p class="check-line">☐ <em>(Optional)</em> <strong>Portfolio opt-out:</strong> Please do <strong>not</strong> show my work in JRM's portfolio or case studies.</p>
+<table class="sign-table"><tbody>
+<tr><td>Full legal name</td><td><input form="sign-form" name="name" type="text" autocomplete="name" required></td></tr>
+<tr><td>Title / role (optional)</td><td><input form="sign-form" name="title" type="text" autocomplete="organization-title"></td></tr>
+<tr><td>Business name</td><td><input form="sign-form" name="business" type="text" autocomplete="organization" required></td></tr>
+<tr><td>Email</td><td><input form="sign-form" name="email" type="email" autocomplete="email" required></td></tr>
+<tr><td>Phone</td><td><input form="sign-form" name="phone" type="tel" autocomplete="tel" required></td></tr>
+<tr><td>Address</td><td><input form="sign-form" name="address" type="text" autocomplete="street-address" required></td></tr>
+<tr><td>Country</td><td><select form="sign-form" id="client-country" name="country" required><option value="">Choose a country</option><option value="Canada">Canada</option><option value="United States">United States</option></select></td></tr>
+<tr><td>Service and package</td><td><select form="sign-form" id="service-choice" name="service choice" required><option value="">Choose a service</option></select></td></tr>
+<tr><td>Start date</td><td><input form="sign-form" id="start-date" name="start date" type="date" required></td></tr>
+<tr><td>Date signed</td><td><span id="signature-date"></span> (filled in automatically)</td></tr>
+<tr><td>Signature</td><td><input form="sign-form" name="typed signature" type="text" autocomplete="name" required aria-describedby="sign-hint"></td></tr>
+</tbody></table>
+<p class="meta" id="sign-hint">Type your full legal name. It has to match the full legal name above. That is your electronic signature.</p>
+<label class="check-line"><input form="sign-form" name="agree" type="checkbox" required><span><strong>I agree.</strong> I have read and agree to this Client Service Agreement, including Schedule A. I am authorized to sign for the business named above, and I consent to signing electronically.</span></label>
+<label class="check-line" id="minimum-wrap" hidden><input form="sign-form" id="minimum-term" name="minimum-term" type="checkbox"><span>I confirm this monthly service has a 3-month minimum term, then continues month to month with 30 days' notice to cancel.</span></label>
+<label class="check-line"><input form="sign-form" name="portfolio opt-out" type="checkbox"><span><em>(Optional)</em> <strong>Portfolio opt-out:</strong> Please do not show my work in JRM's portfolio or case studies.</span></label>
 <p><strong>JELLYBEAN ROW MARKETING INC.</strong></p>
 <p>Tyler York, CEO<br>Signature (typed): Tyler York<br>Date: (date of Client acceptance)</p>
 <hr>
 <h3>Schedule A: Order details (filled in at checkout)</h3>
-<table><thead><tr><th>Field</th><th>Details</th></tr></thead><tbody><tr><td>Order / Stripe reference</td><td>{{stripe_checkout_id}}</td></tr><tr><td>Service selected</td><td>{{service_name}}</td></tr><tr><td>Type</td><td>{{One-time project / Monthly service / Annual plan}}</td></tr><tr><td>Fee (before tax)</td><td>{{amount}} CAD</td></tr><tr><td>HST (where applicable)</td><td>{{hst_amount}} CAD</td></tr><tr><td>Total charged today</td><td>{{total}} CAD</td></tr><tr><td>Recurring charge (if monthly)</td><td>{{amount + any applicable HST}} CAD per month, starting {{next_billing_date}}</td></tr><tr><td>Minimum term (if any)</td><td>{{3 months (all monthly services) / none (one-time projects and annual plans)}}</td></tr><tr><td>Cancellation notice (monthly services)</td><td>30 days' written notice</td></tr><tr><td>Revisions (one-time design projects)</td><td>Until you are happy, within reason (Section 5.2)</td></tr><tr><td>Ad platforms (if paid ads)</td><td>{{platforms}}. Ad spend is paid by the Client directly to the platforms.</td></tr><tr><td>Written quote / proposal reference (if any)</td><td>{{quote_reference}}</td></tr><tr><td>Start Date</td><td>{{acceptance_date}}</td></tr></tbody></table>
-<h3>Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-11-27)</h3>
-<p>All prices are in CAD, <strong>plus HST where applicable</strong> (see Section 3.2). Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).</p>
+<table><thead><tr><th>Field</th><th>Details</th></tr></thead><tbody><tr><td>Order / Stripe reference</td><td>{{stripe_checkout_id}}</td></tr><tr><td>Service selected</td><td>{{service_name}}</td></tr><tr><td>Type</td><td>{{One-time project / Monthly service / Annual plan}}</td></tr><tr><td>Fee</td><td>{{amount}} CAD for a Canadian client, or USD for a US client</td></tr><tr><td>Total charged today</td><td>{{total}} in that same currency</td></tr><tr><td>Recurring charge (if monthly)</td><td>{{amount}} per month in that same currency, starting {{next_billing_date}}</td></tr><tr><td>Minimum term (if any)</td><td>{{3 months (all monthly services) / none (one-time projects and annual plans)}}</td></tr><tr><td>Cancellation notice (monthly services)</td><td>30 days' written notice</td></tr><tr><td>Revisions (one-time design projects)</td><td>Until you are happy, within reason (Section 5.2)</td></tr><tr><td>Ad platforms (if paid ads)</td><td>{{platforms}}. Ad spend is paid by the Client directly to the platforms.</td></tr><tr><td>Written quote / proposal reference (if any)</td><td>{{quote_reference}}</td></tr><tr><td>Start Date</td><td>{{acceptance_date}}</td></tr></tbody></table>
+<h3>Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)</h3>
+<p>Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). For clients in the United States, paid ads management is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).</p>
 <p><strong>Monthly packages</strong> (3-month minimum term, then month to month with 30 days' notice; ad spend paid separately)</p>
-<table><thead><tr><th>Package</th><th>Price</th></tr></thead><tbody><tr><td>Starter</td><td>$2,500 / month</td></tr><tr><td>Basic</td><td>$4,000 / month</td></tr><tr><td>Growth</td><td>$7,500 / month</td></tr><tr><td>Enterprise</td><td>$10,000 / month</td></tr></tbody></table>
+<table><thead><tr><th>Package</th><th>Price</th></tr></thead><tbody><tr><td>Starter</td><td>$1,795 / month</td></tr><tr><td>Basic</td><td>$2,495 / month</td></tr><tr><td>Growth</td><td>$3,995 / month</td></tr><tr><td>Enterprise</td><td>$5,995 / month</td></tr></tbody></table>
 <p><strong>Standalone monthly services</strong> (3-month minimum term, then month to month with 30 days' notice)</p>
-<table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Search Engine Optimization (SEO)</td><td>Starting at $1,500 / month</td></tr><tr><td>Paid Ads Management, first platform</td><td>$1,500 / month</td></tr><tr><td>Paid Ads Management, each additional platform</td><td>+ $700 / month</td></tr><tr><td>Social Media Management, Essential</td><td>$2,500 / month</td></tr><tr><td>Social Media Management, Premium</td><td>$5,000 / month</td></tr><tr><td>Website Design &amp; Development, monthly plan (hosting, maintenance, updates)</td><td>$350 / month (3-month minimum term, then month to month)</td></tr><tr><td>Website Design &amp; Development, annual plan</td><td>$3,360 / year, paid upfront</td></tr></tbody></table>
+<table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Search Engine Optimization (SEO)</td><td>Starting at $1,500 / month</td></tr><tr><td>Paid Ads Management, first platform</td><td>$1,500 CAD / month for Canadian clients. $1,500 USD / month for US clients, or $750 USD / month for the first 3 months while that deal is offered.</td></tr><tr><td>Paid Ads Management, each additional platform</td><td>+ $700 / month</td></tr><tr><td>Website Design &amp; Development, monthly plan (hosting, maintenance, updates)</td><td>$350 / month (3-month minimum term, then month to month)</td></tr><tr><td>Website Design &amp; Development, annual plan</td><td>$3,360 / year, paid upfront</td></tr></tbody></table>
 <p><strong>One-time services</strong></p>
-<table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Logo Design</td><td>$500 one-time</td></tr><tr><td>Business Card Design</td><td>$500 one-time</td></tr><tr><td>Digital Marketing Consultation</td><td>$2,500 one-time</td></tr><tr><td>Website file buyout (Section 8.3)</td><td>$2,500 one-time</td></tr></tbody></table>
+<table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Logo Design</td><td>$500 one-time</td></tr><tr><td>Business Card Design</td><td>$500 one-time</td></tr><tr><td>Digital Marketing Consultation</td><td>$750 one-time</td></tr><tr><td>Website file buyout (Section 8.3)</td><td>$2,500 one-time</td></tr></tbody></table>
       </div>
 
       <form id="sign-form" method="post" novalidate>
-        <div class="row2">
-          <label class="field">Full legal name
-            <input name="name" type="text" autocomplete="name" required>
-          </label>
-          <label class="field">Business name
-            <input name="business" type="text" autocomplete="organization" required>
-          </label>
-        </div>
-        <label class="field">Title / role <span style="font-weight:400">(optional)</span>
-          <input name="title" type="text" autocomplete="organization-title">
-        </label>
-        <div class="row2">
-          <label class="field">Email
-            <input name="email" type="email" autocomplete="email" required>
-          </label>
-          <label class="field">Phone
-            <input name="phone" type="tel" autocomplete="tel" required>
-          </label>
-        </div>
-        <label class="check">
-          <input name="agree" type="checkbox" required>
-          <span>I have read and agree to the JRM Service Agreement</span>
-        </label>
-        <label class="check" id="minimum-wrap" hidden>
-          <input id="minimum-term" name="minimum-term" type="checkbox">
-          <span>I confirm this monthly service has a 3-month minimum term, then continues month to month with 30 days' notice to cancel.</span>
-        </label>
-        <label class="check">
-          <input name="portfolio opt-out" type="checkbox">
-          <span>Optional: do not show my work in JRM's portfolio or case studies.</span>
-        </label>
-        <label class="field">Typed signature (your full legal name)
-          <input name="typed signature" type="text" autocomplete="name" required aria-describedby="sign-hint">
-        </label>
-        <p class="meta" id="sign-hint">Typing your full legal name is your electronic signature. It has to match the full legal name above. Date: <span id="agree-date-2"></span>. Version: <span id="agree-version-2"></span>.</p>
+        <p class="meta">Agreement version: <span id="agree-version-2"></span>. Date signed: <span id="agree-date-2"></span>.</p>
+        <p class="meta" id="deal-note" hidden>Your 50% off deal code is applied at checkout.</p>
+        <button type="button" id="print-agreement">Print or save a copy</button>
         <button type="submit">Sign and continue to payment</button>
         <p class="status" id="form-status" role="alert"></p>
       </form>
