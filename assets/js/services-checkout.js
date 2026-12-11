@@ -5,42 +5,46 @@ window.JRM_CHECKOUT = {
   agreementFile: "assets/agreement/JRM-Service-Agreement.pdf",
   formspree: "https://formspree.io/f/xvzvandr",
   paymentPlaceholder: "STRIPE_PAYMENT_LINK_TODO",
+  /* Paid-ads deal checkouts. Used only until paidAdsDealEnds (St. John's date). */
+  canadaPaidAdsDealLink: "https://buy.stripe.com/7sYcN7fcO52K0267Cmd3i0U?prefilled_promo_code=JRM50",
+  usPaidAdsDealLink: "https://buy.stripe.com/5kQ6oJc0C52K8yCf4Od3i10?prefilled_promo_code=JRM50",
+  paidAdsDealEnds: "2027-01-01",
   services: {
     starter: {
       name: "Starter",
-      priceLabel: "$2,500/mo + HST where applicable",
-      amount: 2500,
+      priceLabel: "$1,795 CAD/month",
+      amount: 1795,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/bJe14pc0C2UC4im2i2d3i0H"
+      paymentLink: "https://buy.stripe.com/bJe4gB9Su3YG5mqcWGd3i0V"
     },
     basic: {
       name: "Basic",
-      priceLabel: "$4,000/mo + HST where applicable",
-      amount: 4000,
+      priceLabel: "$2,495 CAD/month",
+      amount: 2495,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/bJe14p6Gi66O3eibSCd3i0I"
+      paymentLink: "https://buy.stripe.com/9B6bJ3c0C1QycOSbSCd3i0W"
     },
     growth: {
       name: "Growth",
-      priceLabel: "$7,500/mo + HST where applicable",
-      amount: 7500,
+      priceLabel: "$3,995 CAD/month",
+      amount: 3995,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/7sY5kF1lYfHo8yC7Cmd3i0J"
+      paymentLink: "https://buy.stripe.com/4gMbJ31lY1QycOS1dYd3i0X"
     },
     enterprise: {
       name: "Enterprise",
-      priceLabel: "$10,000/mo + HST where applicable",
-      amount: 10000,
+      priceLabel: "$5,995 CAD/month",
+      amount: 5995,
       billing: "monthly",
       detail: "Monthly package. 3-month minimum term, then month to month with 30 days' notice. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/28EbJ33u60MuaGK8Gqd3i0K"
+      paymentLink: "https://buy.stripe.com/7sYfZje8K0Mu16ae0Kd3i0Y"
     },
     seo: {
       name: "SEO",
-      priceLabel: "$1,500/mo + HST where applicable",
+      priceLabel: "$1,500 CAD/month",
       amount: 1500,
       billing: "monthly",
       detail: "Search Engine Optimization, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
@@ -48,31 +52,15 @@ window.JRM_CHECKOUT = {
     },
     "paid-ads": {
       name: "Paid ads",
-      priceLabel: "$1,500/mo + HST where applicable (first platform)",
+      priceLabel: "$1,500 CAD/month (first platform)",
       amount: 1500,
       billing: "monthly",
-      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700/mo + HST where applicable and is not part of this checkout. Ad spend is paid by you to the ad platforms.",
+      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700 CAD/month and is not part of this checkout. Ad spend is paid by you to the ad platforms.",
       paymentLink: "https://buy.stripe.com/9B64gB4ya52K9CGe0Kd3i0M"
-    },
-    "social-essential": {
-      name: "Social media Essential",
-      priceLabel: "$2,500/mo + HST where applicable",
-      amount: 2500,
-      billing: "monthly",
-      detail: "Social Media Management, Essential. 3-month minimum term, then month to month with 30 days' notice.",
-      paymentLink: "https://buy.stripe.com/6oUdRb8Oqan46qu7Cmd3i0N"
-    },
-    "social-premium": {
-      name: "Social media Premium",
-      priceLabel: "$5,000/mo + HST where applicable",
-      amount: 5000,
-      billing: "monthly",
-      detail: "Social Media Management, Premium. 3-month minimum term, then month to month with 30 days' notice.",
-      paymentLink: "https://buy.stripe.com/5kQ28tggS3YG9CG2i2d3i0O"
     },
     "web-design-monthly": {
       name: "Web design monthly",
-      priceLabel: "$350/mo + HST where applicable",
+      priceLabel: "$350 CAD/month",
       amount: 350,
       billing: "monthly",
       detail: "Website Design & Development, monthly plan. 3-month minimum term, then month to month with 30 days' notice. Updates are within reason (fair use).",
@@ -80,7 +68,7 @@ window.JRM_CHECKOUT = {
     },
     "web-design-annual": {
       name: "Web design annual",
-      priceLabel: "$3,360/yr + HST where applicable",
+      priceLabel: "$3,360 CAD/year",
       amount: 3360,
       billing: "annual",
       detail: "Website Design & Development, annual plan, paid upfront. It renews each year unless you tell us in writing before the renewal date. We email a reminder 30 days before renewal.",
@@ -88,7 +76,7 @@ window.JRM_CHECKOUT = {
     },
     "logo-design": {
       name: "Logo",
-      priceLabel: "$500 + HST where applicable",
+      priceLabel: "$500 CAD",
       amount: 500,
       billing: "once",
       detail: "Logo design, one-time. Includes 3 initial concepts and revisions until you're happy, within reason.",
@@ -96,7 +84,7 @@ window.JRM_CHECKOUT = {
     },
     "business-cards": {
       name: "Business cards",
-      priceLabel: "$500 + HST where applicable",
+      priceLabel: "$500 CAD",
       amount: 500,
       billing: "once",
       detail: "Business card design, one-time. Printing is not included. Revisions until you're happy, within reason.",
@@ -104,11 +92,11 @@ window.JRM_CHECKOUT = {
     },
     consultation: {
       name: "Consultation",
-      priceLabel: "$2,500 + HST where applicable",
-      amount: 2500,
+      priceLabel: "$750 CAD",
+      amount: 750,
       billing: "once",
       detail: "Digital marketing consultation, one-time.",
-      paymentLink: "https://buy.stripe.com/00w5kFfcObr83eibSCd3i0T"
+      paymentLink: "https://buy.stripe.com/9B6fZjggScvc7uy4qad3i0Z"
     }
   }
 };
