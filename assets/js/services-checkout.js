@@ -48,7 +48,7 @@ window.JRM_CHECKOUT = {
       amount: 750,
       billing: "monthly",
       detail: "SEO, answer-engine optimization (AEO), and generative-engine optimization (GEO) together, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
-      paymentLink: "https://buy.stripe.com/cNicN76Gi8eW6qucWGd3i0L"
+      paymentLink: "STRIPE_PAYMENT_LINK_TODO"
     },
     "paid-ads": {
       name: "Paid ads",

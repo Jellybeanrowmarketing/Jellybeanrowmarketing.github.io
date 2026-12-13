@@ -332,7 +332,7 @@
       if (!res.ok) throw new Error("Formspree " + res.status);
       var link = checkoutUrl(service, payload.email);
       if (!link) {
-        window.location.assign("thank-you-purchase.html");
+        showPay(payload.email);
         return;
       }
       window.location.assign(link);
@@ -355,9 +355,9 @@
     var link = checkoutUrl(service, email);
     if (!link) {
       var note = document.createElement("p");
-      note.className = "test-mode";
+      note.className = "lede";
       note.setAttribute("role", "status");
-      note.textContent = "Payment is not connected for this service yet.";
+      note.textContent = "Thanks, your signed agreement is in. Tyler will email you a secure payment link within one business day.";
       paySlot.appendChild(note);
     } else {
       var href = link;
