@@ -43,11 +43,11 @@ window.JRM_CHECKOUT = {
       paymentLink: "https://buy.stripe.com/7sYfZje8K0Mu16ae0Kd3i0Y"
     },
     seo: {
-      name: "SEO",
-      priceLabel: "$1,500 CAD/month",
-      amount: 1500,
+      name: "Search Visibility Package",
+      priceLabel: "$750 CAD/month",
+      amount: 750,
       billing: "monthly",
-      detail: "Search Engine Optimization, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
+      detail: "SEO, answer-engine optimization (AEO), and generative-engine optimization (GEO) together, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
       paymentLink: "https://buy.stripe.com/cNicN76Gi8eW6qucWGd3i0L"
     },
     "paid-ads": {
