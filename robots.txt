@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# Answer engines and AI search crawlers are welcome (explicit for clarity)
+# Answer-engine crawlers are welcome (explicit for clarity)
 User-agent: OAI-SearchBot
 Allow: /
 

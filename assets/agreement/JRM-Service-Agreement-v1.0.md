@@ -58,7 +58,7 @@ You must accept this agreement online before you can pay for a service on our we
 - **How to ask.** Send change requests by email to Tyler@Jellybeanrowmarketing.com. Please batch your changes, meaning you collect them and send them together in one email, instead of sending them one at a time.
 - **When we do them.** We will complete reasonable requests within a normal timeframe, usually within **5 business days** of receiving them. Bigger requests may take longer, and we will tell you if they will.
 - **What is included.** Normal changes, such as updating text, prices, hours, photos, and contact details; adding a page or blog post using your existing design; small layout tweaks; and fixing anything on the site that is not working.
-- **What is not included.** A major redesign or new look; new features or functionality (for example, online store, booking, or AI features); building many new pages at once; or requests that are excessive or constant, well beyond normal upkeep of a small business website. For these, we may decline the request, schedule it over a longer period, or give you a separate quote first. We will not charge for any extra work unless you agree to the price in writing first (Section 2.2).
+- **What is not included.** A major redesign or new look; new features or functionality (for example, online store or booking); building many new pages at once; or requests that are excessive or constant, well beyond normal upkeep of a small business website. For these, we may decline the request, schedule it over a longer period, or give you a separate quote first. We will not charge for any extra work unless you agree to the price in writing first (Section 2.2).
 
 ## 5. One-time projects
 
@@ -82,7 +82,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 6.2 **Content and information.** You will send us the content we ask for (logos, photos, product details, offers, brand guidelines, and so on) and confirm it is accurate.
 
-6.3 **Approvals and feedback.** You will review drafts and reply within 5 business days. Nothing goes live without your approval, except where you have told us in writing that we can publish without asking, for example routine scheduled posts.
+6.3 **Approvals and feedback.** You will review drafts and reply within 5 business days. Nothing goes live without your approval, except where you have told us in writing that we can publish without asking, for example a routine hours update.
 
 6.4 **Your materials.** You confirm that you own, or have permission to use, everything you give us (images, text, logos, customer lists, and so on). You also confirm that your products, offers, and claims are lawful. You are responsible for following the law on your customer data and on sending commercial email, including Canada's Anti-Spam Legislation (CASL) and privacy law, for any lists you give us.
 
