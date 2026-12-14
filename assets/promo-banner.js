@@ -11,7 +11,7 @@
   var HREF = "https://jellybeanrowmarketing.com/paid-advertising";
   var PRICE_LINE =
     "50% off paid ads management: $750/month + HST for your first 3 months (normally $1,500).";
-  var TERMS_LINE = "First 10 new clients, ends January 1, 2027.";
+  var TERMS_LINE = "First 10 new clients, ends January 6, 2027.";
 
   if (!SPOTS_LEFT || SPOTS_LEFT < 1) return;
   if (document.getElementById("jrm-promo")) return;
