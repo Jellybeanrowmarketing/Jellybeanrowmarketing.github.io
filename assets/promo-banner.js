@@ -13,7 +13,7 @@
     "50% off paid ads management: $750 CAD/month for your first 3 months (normally $1,500).";
   var OUTSIDE_LINE =
     "Outside NL: $750 CAD/month in the rest of Canada, or $750 USD/month (normally $1,500 USD) for US clients.";
-  var TERMS_LINE = "First 10 new clients, ends January 1, 2027.";
+  var TERMS_LINE = "First 10 new clients, ends January 6, 2027.";
 
   if (!SPOTS_LEFT || SPOTS_LEFT < 1) return;
   if (document.getElementById("jrm-promo")) return;

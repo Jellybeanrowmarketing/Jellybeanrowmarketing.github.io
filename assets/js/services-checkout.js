@@ -8,7 +8,7 @@ window.JRM_CHECKOUT = {
   /* Paid-ads deal checkouts. Used only until paidAdsDealEnds (St. John's date). */
   canadaPaidAdsDealLink: "https://buy.stripe.com/7sYcN7fcO52K0267Cmd3i0U?prefilled_promo_code=JRM50",
   usPaidAdsDealLink: "https://buy.stripe.com/5kQ6oJc0C52K8yCf4Od3i10?prefilled_promo_code=JRM50",
-  paidAdsDealEnds: "2027-01-01",
+  paidAdsDealEnds: "2027-01-07",
   services: {
     starter: {
       name: "Starter",

@@ -213,7 +213,7 @@
   }
 
   function dealActive() {
-    return stJohnsISODate() < (cfg.paidAdsDealEnds || "2027-01-01");
+    return stJohnsISODate() < (cfg.paidAdsDealEnds || "2027-01-07");
   }
 
   function checkoutUrl(item, email) {
