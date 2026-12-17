@@ -74,7 +74,7 @@
     setScheduleCell("Type", billingLabel(item.billing));
     var feeLine = money(item.amount) + " CAD for a Canadian client";
     if (currentSlug() === "paid-ads") {
-      feeLine += ". A US client pays $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered.";
+      feeLine += ". A US client pays $750 USD per month.";
     } else {
       feeLine += ". A US client is charged in US dollars.";
     }
@@ -169,8 +169,6 @@
         minimumBox.required = false;
         minimumBox.checked = false;
       }
-      var emptyDeal = document.getElementById("deal-note");
-      if (emptyDeal) emptyDeal.hidden = true;
       return;
     }
 
@@ -206,27 +204,10 @@
     }
     document.getElementById("order-start").textContent = chosenStartLong();
     fillSchedule(item, stamp);
-    var dealNote = document.getElementById("deal-note");
-    if (dealNote) {
-      dealNote.hidden = !(currentSlug() === "paid-ads" && dealActive());
-    }
-  }
-
-  function dealActive() {
-    return stJohnsISODate() < (cfg.paidAdsDealEnds || "2027-01-07");
   }
 
   function checkoutUrl(item, email) {
     var link = item && item.paymentLink;
-    var countryEl = document.getElementById("client-country");
-    var country = countryEl ? countryEl.value : "";
-    if (item && currentSlug() === "paid-ads" && dealActive()) {
-      if (country === "United States" && cfg.usPaidAdsDealLink) {
-        link = cfg.usPaidAdsDealLink;
-      } else if (country === "Canada" && cfg.canadaPaidAdsDealLink) {
-        link = cfg.canadaPaidAdsDealLink;
-      }
-    }
     if (!link || link === cfg.paymentPlaceholder) return "";
     try {
       var url = new URL(link);
@@ -339,7 +320,7 @@
     }).catch(function () {
       button.disabled = false;
       button.textContent = "Sign and continue to payment";
-      status.textContent = "That did not send. Nothing is signed yet. Call 709-315-6483 or email Tyler@Jellybeanrowmarketing.com.";
+      status.textContent = "That did not send. Nothing is signed yet. Email Tyler@Jellybeanrowmarketing.com.";
     });
   });
 
