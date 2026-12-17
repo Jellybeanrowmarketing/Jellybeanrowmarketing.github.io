@@ -2,7 +2,7 @@
 
 **Jellybean Row Marketing Inc.**
 495 Water Street, St. John's, Newfoundland and Labrador A1E 6B5, Canada
-Tyler@Jellybeanrowmarketing.com · 709-315-6483 · jellybeanrowmarketing.com
+Tyler@Jellybeanrowmarketing.com · jellybeanrowmarketing.com
 
 Agreement version: 1.0 · Effective November 28, 2026
 
@@ -27,7 +27,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 ## 3. Fees and payment
 
-3.1 **Prices.** Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
+3.1 **Prices.** Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $750 USD per month. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
 
 3.2 **Currency.** Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars.
 
@@ -227,7 +227,7 @@ Date: (date of Client acceptance)
 
 ## Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)
 
-Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
+Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). Paid ads management for a US client is $750 USD per month. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
 
 **Monthly packages** (3-month minimum term, then month to month with 30 days' notice; ad spend paid separately)
 
@@ -243,7 +243,7 @@ Prices for clients in Canada are in CAD. Clients in the United States are charge
 | Service | Price |
 |---|---|
 | Search Visibility Package | $750 CAD / month |
-| Paid Ads Management, first platform | $1,500 CAD / month for Canadian clients. $1,500 USD / month for US clients, or $750 USD / month for the first 3 months while that deal is offered. |
+| Paid Ads Management, first platform | $750 CAD / month for Canadian clients. $750 USD / month for US clients. |
 | Paid Ads Management, each additional platform | + $700 / month |
 | Website Design & Development, monthly plan (hosting, maintenance, updates) | $350 / month (3-month minimum term, then month to month) |
 | Website Design & Development, annual plan | $3,360 / year, paid upfront |

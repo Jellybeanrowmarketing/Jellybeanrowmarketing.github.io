@@ -59,7 +59,7 @@
           btn.style.background = "";
         }
         if (note) {
-          note.textContent = "That did not send. Call 709-315-6483 or email tyler@jellybeanrowmarketing.com.";
+          note.textContent = "That did not send. Email tyler@jellybeanrowmarketing.com.";
         }
       });
     });

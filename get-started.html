@@ -102,10 +102,9 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <a class="skip" href="#sign-form">Skip to the signature form</a>
 <header class="top">
   <a class="brand" href="index.html">
-    <img src="assets/logo.png" alt="Jellybean Row Marketing" width="408" height="409">
+    <img src="assets/logo.svg" alt="Jellybean Row Marketing" width="408" height="409">
     <span><span class="brand-name">JELLYBEAN ROW</span><br><span class="brand-sub">MARKETING</span></span>
   </a>
-  <p class="top-note">709-315-6483</p>
 </header>
 <main class="wrap">
   <p class="kicker">Step 1 of 2</p>
@@ -145,7 +144,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
       <p><a class="download" href="assets/agreement/JRM-Service-Agreement.pdf" download="JRM-Service-Agreement.pdf">Download the agreement (PDF)</a></p>
       <div class="agreement" id="agreement" tabindex="0" role="region" aria-label="JRM service agreement">
 <h2>Client Service Agreement</h2>
-<p><strong>Jellybean Row Marketing Inc.</strong><br>495 Water Street, St. John's, Newfoundland and Labrador A1E 6B5, Canada<br>Tyler@Jellybeanrowmarketing.com · 709-315-6483 · jellybeanrowmarketing.com</p>
+<p><strong>Jellybean Row Marketing Inc.</strong><br>495 Water Street, St. John's, Newfoundland and Labrador A1E 6B5, Canada<br>Tyler@Jellybeanrowmarketing.com · jellybeanrowmarketing.com</p>
 <p>Agreement version: 1.0 · Effective November 28, 2026</p>
 <hr>
 <h3>1. Who this agreement is between</h3>
@@ -157,7 +156,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <p>2.2 <strong>Anything extra costs extra.</strong> Work that is not in Schedule A or your written quote is outside the scope of this agreement. If you ask for extra work, we will tell you the price first, and we will only do it once you agree in writing (email is fine).</p>
 <p>2.3 <strong>Who does the work.</strong> JRM is an independent business, not your employee. We decide how the work gets done, and we may use trusted contractors. We stay responsible for their work.</p>
 <h3>3. Fees and payment</h3>
-<p>3.1 <strong>Prices.</strong> Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Our published prices are listed in <strong>Schedule B</strong>. <strong>Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing</strong> (email is fine).</p>
+<p>3.1 <strong>Prices.</strong> Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $750 USD per month. Our published prices are listed in <strong>Schedule B</strong>. <strong>Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing</strong> (email is fine).</p>
 <p>3.2 <strong>Currency.</strong> Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars.</p>
 <p>3.3 <strong>You pay upfront, through Stripe.</strong> You pay online through Stripe, our payment processor, when you check out. We do not start work until payment goes through. JRM never sees or stores your full card number; Stripe handles it.</p>
 <ul><li><strong>One-time projects</strong> (for example, logo design or a consultation): the full fee is paid at checkout, unless your written quote sets out a different payment schedule.</li><li><strong>Monthly services</strong> (for example, monthly packages, the Search Visibility Package, paid advertising, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.</li><li><strong>Annual plans</strong> (for example, the annual website plan): the full year is paid upfront at checkout. <strong>The annual plan renews automatically</strong> for another year at the end of each year, and Stripe charges the same card for the next year on the renewal date. We will email you a reminder <strong>30 days before</strong> each renewal. If you do not want it to renew, tell us in writing (email is fine) before the renewal date. By accepting this agreement, you authorize these annual renewal charges.</li></ul>
@@ -255,18 +254,17 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
 <h3>Schedule A: Order details (filled in at checkout)</h3>
 <table><thead><tr><th>Field</th><th>Details</th></tr></thead><tbody><tr><td>Order / Stripe reference</td><td>{{stripe_checkout_id}}</td></tr><tr><td>Service selected</td><td>{{service_name}}</td></tr><tr><td>Type</td><td>{{One-time project / Monthly service / Annual plan}}</td></tr><tr><td>Fee</td><td>{{amount}} CAD for a Canadian client, or USD for a US client</td></tr><tr><td>Total charged today</td><td>{{total}} in that same currency</td></tr><tr><td>Recurring charge (if monthly)</td><td>{{amount}} per month in that same currency, starting {{next_billing_date}}</td></tr><tr><td>Minimum term (if any)</td><td>{{3 months (all monthly services) / none (one-time projects and annual plans)}}</td></tr><tr><td>Cancellation notice (monthly services)</td><td>30 days' written notice</td></tr><tr><td>Revisions (one-time design projects)</td><td>Until you are happy, within reason (Section 5.2)</td></tr><tr><td>Ad platforms (if paid ads)</td><td>{{platforms}}. Ad spend is paid by the Client directly to the platforms.</td></tr><tr><td>Written quote / proposal reference (if any)</td><td>{{quote_reference}}</td></tr><tr><td>Start Date</td><td>{{acceptance_date}}</td></tr></tbody></table>
 <h3>Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)</h3>
-<p>Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). For clients in the United States, paid ads management is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).</p>
+<p>Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). For clients in the United States, paid ads management is $750 USD per month. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).</p>
 <p><strong>Monthly packages</strong> (3-month minimum term, then month to month with 30 days' notice; ad spend paid separately)</p>
 <table><thead><tr><th>Package</th><th>Price</th></tr></thead><tbody><tr><td>Starter</td><td>$1,795 / month</td></tr><tr><td>Basic</td><td>$2,495 / month</td></tr><tr><td>Growth</td><td>$3,995 / month</td></tr><tr><td>Enterprise</td><td>$5,995 / month</td></tr></tbody></table>
 <p><strong>Standalone monthly services</strong> (3-month minimum term, then month to month with 30 days' notice)</p>
-<table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Search Visibility Package</td><td>$750 CAD / month</td></tr><tr><td>Paid Ads Management, first platform</td><td>$1,500 CAD / month for Canadian clients. $1,500 USD / month for US clients, or $750 USD / month for the first 3 months while that deal is offered.</td></tr><tr><td>Paid Ads Management, each additional platform</td><td>+ $700 / month</td></tr><tr><td>Website Design &amp; Development, monthly plan (hosting, maintenance, updates)</td><td>$350 / month (3-month minimum term, then month to month)</td></tr><tr><td>Website Design &amp; Development, annual plan</td><td>$3,360 / year, paid upfront</td></tr></tbody></table>
+<table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Search Visibility Package</td><td>$750 CAD / month</td></tr><tr><td>Paid Ads Management, first platform</td><td>$750 CAD / month for Canadian clients. $750 USD / month for US clients.</td></tr><tr><td>Paid Ads Management, each additional platform</td><td>+ $700 / month</td></tr><tr><td>Website Design &amp; Development, monthly plan (hosting, maintenance, updates)</td><td>$350 / month (3-month minimum term, then month to month)</td></tr><tr><td>Website Design &amp; Development, annual plan</td><td>$3,360 / year, paid upfront</td></tr></tbody></table>
 <p><strong>One-time services</strong></p>
 <table><thead><tr><th>Service</th><th>Price</th></tr></thead><tbody><tr><td>Logo Design</td><td>$500 one-time</td></tr><tr><td>Business Card Design</td><td>$500 one-time</td></tr><tr><td>Digital Marketing Consultation</td><td>$750 one-time</td></tr><tr><td>Website file buyout (Section 8.3)</td><td>$2,500 one-time</td></tr></tbody></table>
       </div>
 
       <form id="sign-form" method="post" novalidate>
         <p class="meta">Agreement version: <span id="agree-version-2"></span>. Date signed: <span id="agree-date-2"></span>.</p>
-        <p class="meta" id="deal-note" hidden>Your 50% off deal code is applied at checkout.</p>
         <button type="button" id="print-agreement">Print or save a copy</button>
         <button type="submit">Sign and continue to payment</button>
         <p class="status" id="form-status" role="alert"></p>
@@ -281,7 +279,7 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
     </section>
   </div>
 </main>
-<footer>© 2026 Jellybean Row Marketing Inc. · St. John's, NL · <a href="mailto:Tyler@Jellybeanrowmarketing.com">Tyler@Jellybeanrowmarketing.com</a> · <a href="tel:7093156483">709-315-6483</a> · <a href="faq.html">FAQ</a></footer>
+<footer>© 2026 Jellybean Row Marketing Inc. · St. John's, NL · <a href="mailto:Tyler@Jellybeanrowmarketing.com">Tyler@Jellybeanrowmarketing.com</a> · <a href="faq.html">FAQ</a></footer>
 <script src="assets/js/services-checkout.js"></script>
 <script src="assets/js/get-started.js"></script>
 <script src="/assets/promo-banner.js" defer></script>
