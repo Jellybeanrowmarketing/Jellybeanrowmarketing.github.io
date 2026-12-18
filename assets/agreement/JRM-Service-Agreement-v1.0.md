@@ -2,7 +2,7 @@
 
 **Jellybean Row Marketing Inc.**
 495 Water Street, St. John's, Newfoundland and Labrador A1E 6B5, Canada
-Tyler@Jellybeanrowmarketing.com · 709-315-6483 · jellybeanrowmarketing.com
+Tyler@Jellybeanrowmarketing.com · jellybeanrowmarketing.com
 
 Agreement version: 1.0 · Effective November 28, 2026
 
@@ -27,14 +27,14 @@ You must accept this agreement online before you can pay for a service on our we
 
 ## 3. Fees and payment
 
-3.1 **Prices.** Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
+3.1 **Prices.** Fees are the prices shown in Schedule A. Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars. Paid ads management for a US client is $750 USD per month. Our published prices are listed in **Schedule B**. **Any service that is not listed in Schedule B is priced by a written quote, and we will only start that work once you have agreed to the quote in writing** (email is fine).
 
 3.2 **Currency.** Clients in Canada are charged in Canadian dollars. Clients in the United States are charged in US dollars.
 
 3.3 **You pay upfront, through Stripe.** You pay online through Stripe, our payment processor, when you check out. We do not start work until payment goes through. JRM never sees or stores your full card number; Stripe handles it.
 
 - **One-time projects** (for example, logo design or a consultation): the full fee is paid at checkout, unless your written quote sets out a different payment schedule.
-- **Monthly services** (for example, monthly packages, SEO, paid advertising, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.
+- **Monthly services** (for example, monthly packages, the Search Visibility Package, paid advertising, or the monthly website plan): the first month is paid at checkout. After that, Stripe charges the same card automatically on the same day each month until the service is cancelled under Section 4. By accepting this agreement, you authorize these recurring charges.
 - **Annual plans** (for example, the annual website plan): the full year is paid upfront at checkout. **The annual plan renews automatically** for another year at the end of each year, and Stripe charges the same card for the next year on the renewal date. We will email you a reminder **30 days before** each renewal. If you do not want it to renew, tell us in writing (email is fine) before the renewal date. By accepting this agreement, you authorize these annual renewal charges.
 
 3.4 **Failed or late payments.** If a payment fails, we will let you know. If it is not fixed within **14 days**, we may pause the work until it is paid. Pausing does not extend any deadline we owe you. Overdue amounts bear interest at **2% per month (26.82% per year)**, calculated and compounded monthly, from the due date until paid.
@@ -43,7 +43,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 ## 4. Monthly services: term and cancellation
 
-4.1 **Getting started (3-month minimum term).** **All of our monthly services** start with a **3-month minimum term** (the "**onboarding period**"). This includes the monthly packages (Starter, Basic, Growth, and Enterprise), the monthly website plan, Search Engine Optimization (SEO), Paid Ads Management, and any other service billed monthly. During this time we build campaigns or your site, gather real data, and tune things.
+4.1 **Getting started (3-month minimum term).** **All of our monthly services** start with a **3-month minimum term** (the "**onboarding period**"). This includes the monthly packages (Starter, Basic, Growth, and Enterprise), the monthly website plan, the Search Visibility Package, Paid Ads Management, and any other service billed monthly. During this time we build campaigns or your site, gather real data, and tune things.
 
 4.2 **After that, it's month to month.** Once the onboarding period ends, the service continues month to month until you or we cancel it.
 
@@ -58,7 +58,7 @@ You must accept this agreement online before you can pay for a service on our we
 - **How to ask.** Send change requests by email to Tyler@Jellybeanrowmarketing.com. Please batch your changes, meaning you collect them and send them together in one email, instead of sending them one at a time.
 - **When we do them.** We will complete reasonable requests within a normal timeframe, usually within **5 business days** of receiving them. Bigger requests may take longer, and we will tell you if they will.
 - **What is included.** Normal changes, such as updating text, prices, hours, photos, and contact details; adding a page or blog post using your existing design; small layout tweaks; and fixing anything on the site that is not working.
-- **What is not included.** A major redesign or new look; new features or functionality (for example, online store, booking, or AI features); building many new pages at once; or requests that are excessive or constant, well beyond normal upkeep of a small business website. For these, we may decline the request, schedule it over a longer period, or give you a separate quote first. We will not charge for any extra work unless you agree to the price in writing first (Section 2.2).
+- **What is not included.** A major redesign or new look; new features or functionality (for example, online store or booking); building many new pages at once; or requests that are excessive or constant, well beyond normal upkeep of a small business website. For these, we may decline the request, schedule it over a longer period, or give you a separate quote first. We will not charge for any extra work unless you agree to the price in writing first (Section 2.2).
 
 ## 5. One-time projects
 
@@ -82,7 +82,7 @@ You must accept this agreement online before you can pay for a service on our we
 
 6.2 **Content and information.** You will send us the content we ask for (logos, photos, product details, offers, brand guidelines, and so on) and confirm it is accurate.
 
-6.3 **Approvals and feedback.** You will review drafts and reply within 5 business days. Nothing goes live without your approval, except where you have told us in writing that we can publish without asking, for example routine scheduled posts.
+6.3 **Approvals and feedback.** You will review drafts and reply within 5 business days. Nothing goes live without your approval, except where you have told us in writing that we can publish without asking, for example a routine hours update.
 
 6.4 **Your materials.** You confirm that you own, or have permission to use, everything you give us (images, text, logos, customer lists, and so on). You also confirm that your products, offers, and claims are lawful. You are responsible for following the law on your customer data and on sending commercial email, including Canada's Anti-Spam Legislation (CASL) and privacy law, for any lists you give us.
 
@@ -227,7 +227,7 @@ Date: (date of Client acceptance)
 
 ## Schedule B: Published prices (from jellybeanrowmarketing.com as of 2026-12-06)
 
-Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). Paid ads management for a US client is $1,500 USD per month, or $750 USD per month for the first 3 months while that deal is offered. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
+Prices for clients in Canada are in CAD. Clients in the United States are charged in US dollars (see Section 3.2). Paid ads management for a US client is $750 USD per month. Any service not listed below (for example, graphic design) is priced by a written quote, and work starts only after the Client agrees to that quote in writing (see Section 3.1).
 
 **Monthly packages** (3-month minimum term, then month to month with 30 days' notice; ad spend paid separately)
 
@@ -242,8 +242,8 @@ Prices for clients in Canada are in CAD. Clients in the United States are charge
 
 | Service | Price |
 |---|---|
-| Search Engine Optimization (SEO) | Starting at $1,500 / month |
-| Paid Ads Management, first platform | $1,500 CAD / month for Canadian clients. $1,500 USD / month for US clients, or $750 USD / month for the first 3 months while that deal is offered. |
+| Search Visibility Package | $750 CAD / month |
+| Paid Ads Management, first platform | $750 CAD / month for Canadian clients. $750 USD / month for US clients. |
 | Paid Ads Management, each additional platform | + $700 / month |
 | Website Design & Development, monthly plan (hosting, maintenance, updates) | $350 / month (3-month minimum term, then month to month) |
 | Website Design & Development, annual plan | $3,360 / year, paid upfront |

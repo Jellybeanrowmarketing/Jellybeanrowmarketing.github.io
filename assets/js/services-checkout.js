@@ -5,10 +5,6 @@ window.JRM_CHECKOUT = {
   agreementFile: "assets/agreement/JRM-Service-Agreement.pdf",
   formspree: "https://formspree.io/f/xvzvandr",
   paymentPlaceholder: "STRIPE_PAYMENT_LINK_TODO",
-  /* Paid-ads deal checkouts. Used only until paidAdsDealEnds (St. John's date). */
-  canadaPaidAdsDealLink: "https://buy.stripe.com/7sYcN7fcO52K0267Cmd3i0U?prefilled_promo_code=JRM50",
-  usPaidAdsDealLink: "https://buy.stripe.com/5kQ6oJc0C52K8yCf4Od3i10?prefilled_promo_code=JRM50",
-  paidAdsDealEnds: "2027-01-01",
   services: {
     starter: {
       name: "Starter",
@@ -43,20 +39,20 @@ window.JRM_CHECKOUT = {
       paymentLink: "https://buy.stripe.com/7sYfZje8K0Mu16ae0Kd3i0Y"
     },
     seo: {
-      name: "SEO",
-      priceLabel: "$1,500 CAD/month",
-      amount: 1500,
+      name: "Search Visibility Package",
+      priceLabel: "$750 CAD/month",
+      amount: 750,
       billing: "monthly",
-      detail: "Search Engine Optimization, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
-      paymentLink: "https://buy.stripe.com/cNicN76Gi8eW6qucWGd3i0L"
+      detail: "SEO, answer-engine optimization (AEO), and generative-engine optimization (GEO) together, at the published starting price. 3-month minimum term, then month to month with 30 days' notice. A written quote wins if it sets a different fee.",
+      paymentLink: "STRIPE_PAYMENT_LINK_TODO"
     },
     "paid-ads": {
       name: "Paid ads",
-      priceLabel: "$1,500 CAD/month (first platform)",
-      amount: 1500,
+      priceLabel: "$750 CAD/month (first platform)",
+      amount: 750,
       billing: "monthly",
-      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700 CAD/month and is not part of this checkout. Ad spend is paid by you to the ad platforms.",
-      paymentLink: "https://buy.stripe.com/9B64gB4ya52K9CGe0Kd3i0M"
+      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700 CAD/month and is not part of this checkout. Ad spend is paid by you to the ad platforms. A US client pays $750 USD per month.",
+      paymentLink: "STRIPE_PAYMENT_LINK_TODO"
     },
     "web-design-monthly": {
       name: "Web design monthly",
