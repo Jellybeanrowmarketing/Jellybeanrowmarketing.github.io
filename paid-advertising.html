@@ -142,7 +142,7 @@
       "@type": "Service",
       "@id": "https://jellybeanrowmarketing.com/paid-advertising.html#service",
       "name": "Paid Advertising Management",
-      "description": "Facebook, Instagram and Google Ads management for businesses in St. John's and across Newfoundland and Labrador, also across Canada and the United States. TikTok and LinkedIn ads are available when they fit the business. Paid Ads Management is $750 CAD/month for the first platform, plus $700 a month for each additional platform. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month). Monthly management has a 3-month minimum, then it is month to month with 30 days' notice.",
+      "description": "Facebook, Instagram and Google Ads management for businesses in St. John's and across Newfoundland and Labrador, also across Canada and the United States. TikTok and LinkedIn ads are available when they fit the business. Paid Ads Management is $750 CAD/month for the first platform, plus $700 a month for each additional platform. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month). To claim it, name the business you referred when you sign up, or use promo code REFERRAL200 at checkout once that business signs up. Monthly management has a 3-month minimum, then it is month to month with 30 days' notice.",
       "provider": {
         "@id": "https://jellybeanrowmarketing.com/#business"
       },
@@ -209,7 +209,7 @@
           "name": "How much do Facebook and Google ads cost in St. John's?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month for the first platform, such as Meta (Facebook and Instagram), plus $700 a month for each additional platform. Meta plus Google is $1,450 a month. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month). Clients in the United States pay $750 USD/month, or $550 USD/month for the first 3 months after a referral. Your ad budget is paid to the platform and stays separate. Monthly management has a 3-month minimum, then it is month to month with 30 days' notice. Get a quote."
+            "text": "In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month for the first platform, such as Meta (Facebook and Instagram), plus $700 a month for each additional platform. Meta plus Google is $1,450 a month. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month, or $550 USD/month in the United States). To claim it, name the business you referred when you sign up, or use promo code REFERRAL200 at checkout once that business signs up. Your ad budget is paid to the platform and stays separate. Monthly management has a 3-month minimum, then it is month to month with 30 days' notice. Get a quote."
           }
         },
         {
@@ -303,29 +303,7 @@
 html{scroll-behavior:smooth;}
 body{background:var(--bg);color:var(--white);font-family:'Barlow',sans-serif;overflow-x:hidden;}
 
-/* ── SPLASH ── */
-#splash{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;animation:splashExit 0.9s 2.2s ease forwards;}
-@keyframes splashExit{0%{opacity:1;visibility:visible;}99%{opacity:0;visibility:visible;}100%{opacity:0;visibility:hidden;pointer-events:none;}}
-.sp-rings{position:absolute;display:flex;align-items:center;justify-content:center;}
-.sp-ring{position:absolute;border-radius:50%;border:1px solid rgba(41,184,224,0.2);animation:spRing 3s ease-in-out infinite;}
-.sp-ring:nth-child(1){width:260px;height:260px;animation-delay:0s;}
-.sp-ring:nth-child(2){width:360px;height:360px;animation-delay:0.7s;}
-.sp-ring:nth-child(3){width:460px;height:460px;animation-delay:1.4s;}
-@keyframes spRing{0%,100%{opacity:0.15;transform:scale(1);}50%{opacity:0.5;transform:scale(1.03);}}
-.sp-logo{position:relative;z-index:2;opacity:0;text-align:center;animation:spLogoIn 1s 0.2s cubic-bezier(0.16,1,0.3,1) forwards;}
-@keyframes spLogoIn{from{opacity:0;transform:scale(0.3);}to{opacity:1;transform:scale(1);}}
-.sp-name{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:32px;letter-spacing:4px;color:var(--white);display:block;animation:spPulse 1.5s 1.2s ease-in-out infinite alternate;}
-.sp-sub-text{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:6px;color:var(--cyan);display:block;margin-top:4px;}
-@keyframes spPulse{from{filter:drop-shadow(0 0 20px rgba(41,184,224,0.4));}to{filter:drop-shadow(0 0 60px rgba(41,184,224,0.9));}}
-.sp-service-label{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:rgba(41,184,224,0.7);opacity:0;animation:fadeIn 0.5s 1s ease forwards;}
-.sp-bar-wrap{width:180px;height:2px;background:rgba(255,255,255,0.08);border-radius:2px;overflow:hidden;opacity:0;animation:fadeIn 0.4s 0.5s ease forwards;}
-.sp-bar{height:100%;background:linear-gradient(90deg,var(--white),var(--cyan));border-radius:2px;animation:barFill 1.6s 0.5s ease forwards;}
-@keyframes barFill{from{width:0%}to{width:100%}}
-@keyframes fadeIn{to{opacity:1}}
 
-/* ── SITE ── */
-#site{opacity:0;animation:siteReveal 0.7s 2.4s ease forwards;}
-@keyframes siteReveal{from{opacity:0;}to{opacity:1;}}
 
 /* ── NAV ── */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 60px;display:flex;align-items:center;justify-content:space-between;background:rgba(33,40,68,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(41,184,224,0.1);}
@@ -355,6 +333,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 60px;display:fl
 .hero-h1 .c{color:var(--cyan);}
 .hero-sub{font-size:17px;font-weight:300;color:var(--grey-light);line-height:1.85;max-width:460px;margin-bottom:44px;}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.hero-offer{margin:0 0 28px;max-width:520px;}
+.hero-price{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,8vw,64px);line-height:1;color:var(--cyan);margin:0 0 8px;}
+.hero-price span{font-size:0.4em;color:var(--grey-light);letter-spacing:0;}
+.hero-offer-note{font-size:15px;font-weight:300;color:var(--grey-light);line-height:1.55;margin:0 0 14px;}
 .hero-right{display:flex;justify-content:center;align-items:center;position:relative;}
 
 /* ── PLATFORM RING ── */
@@ -557,8 +539,15 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 @media(max-width:1000px){
   nav{padding:16px 24px;}.nav-links{display:none;}
   #hero{padding:110px 24px 60px;}
-  .hero-inner{grid-template-columns:1fr;gap:48px;}
-  .hero-right{order:-1;}
+  .hero-inner{grid-template-columns:1fr;gap:28px;}
+  #hero{min-height:0;padding:88px 20px 28px;}
+  .hero-eyebrow{margin-bottom:10px;}
+  .hero-h1{font-size:42px;margin-bottom:8px;}
+  .hero-sub{font-size:15px;line-height:1.45;margin-bottom:12px !important;}
+  .hero-offer{margin-bottom:12px;}
+  .hero-price{font-size:40px;}
+  .hero-offer-note{font-size:14px;line-height:1.4;margin-bottom:10px;}
+  .hero-offer .btn-p,.hero-offer .btn-s{padding:12px 18px;}
   .hero-platform-ring{width:320px;height:320px;}
   .platform-icon{width:54px;height:54px;}.platform-icon .pi-emoji{font-size:20px;}
   .metric-badge{padding:8px 11px;}.mb-num{font-size:18px;}
@@ -586,17 +575,6 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 </head>
 <body>
 
-<!-- SPLASH -->
-<div id="splash">
-  <div class="sp-rings"><div class="sp-ring"></div><div class="sp-ring"></div><div class="sp-ring"></div></div>
-  <div class="sp-logo">
-    <span class="sp-name">JELLYBEAN ROW</span>
-    <span class="sp-sub-text">MARKETING</span>
-  </div>
-  <div class="sp-service-label">Precision Paid Advertising</div>
-  <div class="sp-bar-wrap"><div class="sp-bar"></div></div>
-</div>
-
 <div id="site">
 
 <!-- NAV -->
@@ -622,7 +600,16 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
     <div>
       <div class="hero-eyebrow">Precision Paid Advertising</div>
       <h1 class="hero-h1">Facebook &amp; Google Ads<br><span class="c">for Newfoundland</span><br>businesses.</h1>
-      <p class="hero-sub" style="margin-bottom:22px">Jellybean Row Marketing manages Facebook, Instagram and Google ads for businesses in St. John's and across Newfoundland and Labrador, and across Canada and the United States: planning, setup, targeting, tracking and monthly changes based on results.</p>
+      <p class="hero-sub" style="margin-bottom:16px">Jellybean Row Marketing manages Facebook, Instagram and Google ads for businesses in St. John's and across Newfoundland and Labrador, and across Canada and the United States: planning, setup, targeting, tracking and monthly changes based on results.</p>
+      <div class="hero-offer">
+        <p class="hero-price">$750 <span>CAD/month</span></p>
+        <p class="hero-offer-note">Canada: $750 CAD/month. United States: $750 USD/month. You choose your country when you sign, and checkout uses that currency.</p>
+        <div class="hero-btns">
+          <a href="get-started.html?service=paid-ads" class="btn-p">Get started</a>
+          <a href="#contact" class="btn-s">Get a Quote</a>
+        </div>
+        <p class="hero-offer-note" style="margin-top:14px">When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month, or $550 USD/month in the United States). To claim it, name the business you referred when you sign up, or use promo code REFERRAL200 at checkout once that business signs up.</p>
+      </div>
       <h2 style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:0.3px;line-height:1.25;color:var(--white);max-width:460px;margin:0 0 10px;">Who manages Google Ads for businesses in St. John's?</h2>
       <p class="hero-sub" style="margin-bottom:22px">Jellybean Row Marketing sets up and manages Google Ads for businesses in St. John's and across Newfoundland and Labrador, and across Canada and the United States. The work covers the keywords, the ads, conversion tracking, and monthly changes based on results. The ad spend is paid to Google.</p>
       <p class="hero-sub">We manage Meta ads on Facebook and Instagram, and Google Ads, for small businesses in St. John's, Mount Pearl, Paradise, Conception Bay South, and across Newfoundland and Labrador, and across Canada and the United States. TikTok and LinkedIn are available when they fit. Get a quote and we will tell you which mix makes sense.</p>
@@ -823,7 +810,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
       <div class="reveal" style="flex:1 1 340px;background:var(--bg);border:1px solid rgba(41,184,224,0.25);border-radius:6px;padding:48px 44px;">
         <div style="font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--grey-light);margin-bottom:10px;">Paid Ads Management</div>
         <div style="font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--cyan);line-height:1;">$750<span style="font-size:26px;color:var(--grey-light);"> CAD/month</span></div>
-        <div style="font-size:14px;color:var(--grey-light);font-weight:300;margin-top:8px;">Covers your first ad platform &#8212; strategy, campaign build, conversion tracking, ongoing optimization, and monthly reporting. In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month). Clients in the United States pay $750 USD/month, or $550 USD/month for the first 3 months after a referral.</div>
+        <div style="font-size:14px;color:var(--grey-light);font-weight:300;margin-top:8px;">Covers your first ad platform &#8212; strategy, campaign build, conversion tracking, ongoing optimization, and monthly reporting. In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month, or $550 USD/month in the United States). To claim it, name the business you referred when you sign up, or use promo code REFERRAL200 at checkout once that business signs up. Clients in the United States pay $750 USD/month.</div>
         <div style="margin-top:24px;padding-top:22px;border-top:1px solid rgba(41,184,224,0.12);display:flex;align-items:baseline;gap:12px;">
           <span style="font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--cyan);line-height:1;">+ $700</span>
           <span style="font-size:13px;color:var(--grey-light);font-weight:300;">per additional platform / month &#8212; Meta, Google, TikTok, LinkedIn &amp; more</span>
@@ -863,7 +850,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   <h2>Facebook, Instagram, and Google ads</h2>
   <details open>
     <summary>How much do Facebook and Google ads cost in St. John's?</summary>
-    <p>In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month for the first platform, such as Meta (Facebook and Instagram), plus $700 a month for each additional platform. Meta plus Google is $1,450 a month. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month). Clients in the United States pay $750 USD/month, or $550 USD/month for the first 3 months after a referral. Your ad budget is paid to the platform and stays separate. Monthly management has a 3-month minimum, then it is month to month with 30 days' notice. <a href="#contact">Get a quote</a>.</p>
+    <p>In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month for the first platform, such as Meta (Facebook and Instagram), plus $700 a month for each additional platform. Meta plus Google is $1,450 a month. When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month, or $550 USD/month in the United States). To claim it, name the business you referred when you sign up, or use promo code REFERRAL200 at checkout once that business signs up. Your ad budget is paid to the platform and stays separate. Monthly management has a 3-month minimum, then it is month to month with 30 days' notice. <a href="#contact">Get a quote</a>.</p>
   </details>
   <details>
     <summary>Who runs Facebook and Google ads for businesses in St. John's and Newfoundland?</summary>

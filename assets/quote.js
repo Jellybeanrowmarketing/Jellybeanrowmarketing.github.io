@@ -11,14 +11,6 @@
     });
   });
 
-  document.querySelectorAll("#splash").forEach(function (splash) {
-    splash.addEventListener("click", function () {
-      splash.classList.add("splash-done");
-      var site = document.getElementById("site");
-      if (site) site.classList.add("site-shown");
-    });
-  });
-
   document.querySelectorAll("form.jbr-quote").forEach(function (form) {
     form.setAttribute("action", ENDPOINT);
     form.setAttribute("method", "POST");

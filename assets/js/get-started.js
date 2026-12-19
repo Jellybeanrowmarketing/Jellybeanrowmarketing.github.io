@@ -174,7 +174,7 @@
 
     document.title = "Sign and pay: " + item.name + " | Jellybean Row Marketing";
     document.getElementById("svc-name").textContent = item.name;
-    document.getElementById("svc-price").textContent = item.priceLabel;
+    document.getElementById("svc-price").textContent = displayPrice(item);
     document.getElementById("svc-detail").textContent = item.detail;
     document.getElementById("svc-billing").textContent = billingLabel(item.billing);
     document.getElementById("order-service").textContent = item.name;
@@ -206,8 +206,22 @@
     fillSchedule(item, stamp);
   }
 
+  function displayPrice(item) {
+    var countryEl = document.getElementById("client-country");
+    var country = countryEl ? countryEl.value : "";
+    if (item && currentSlug() === "paid-ads" && country === "United States") {
+      return "$750 USD/month (first platform)";
+    }
+    return item ? item.priceLabel : "";
+  }
+
   function checkoutUrl(item, email) {
     var link = item && item.paymentLink;
+    var countryEl = document.getElementById("client-country");
+    var country = countryEl ? countryEl.value : "";
+    if (item && currentSlug() === "paid-ads" && country === "United States" && item.usPaymentLink) {
+      link = item.usPaymentLink;
+    }
     if (!link || link === cfg.paymentPlaceholder) return "";
     try {
       var url = new URL(link);
@@ -229,6 +243,13 @@
   var startInput = document.getElementById("start-date");
   if (startInput && !startInput.value) startInput.value = stJohnsISODate();
   showService(cfg.services[currentSlug()] || null);
+
+  var countrySelect = document.getElementById("client-country");
+  if (countrySelect) {
+    countrySelect.addEventListener("change", function () {
+      showService(cfg.services[currentSlug()] || null);
+    });
+  }
 
   var choice = document.getElementById("service-choice");
   if (choice) {
@@ -328,7 +349,7 @@
     stepSign.hidden = true;
     stepPay.hidden = false;
     document.getElementById("pay-service").textContent = service.name;
-    document.getElementById("pay-price").textContent = service.priceLabel;
+    document.getElementById("pay-price").textContent = displayPrice(service);
     document.getElementById("pay-email").textContent = email;
 
     var paySlot = document.getElementById("pay-slot");
@@ -346,7 +367,7 @@
       payLink.className = "pay-btn";
       payLink.id = "pay-link";
       payLink.href = href;
-      payLink.textContent = "Pay " + service.priceLabel;
+      payLink.textContent = "Pay " + displayPrice(service);
       paySlot.appendChild(payLink);
     }
 
