@@ -159,11 +159,13 @@
 
     var minimumWrap = document.getElementById("minimum-wrap");
     var minimumBox = document.getElementById("minimum-term");
+    var holdNote = document.getElementById("paid-ads-hold");
     if (!item) {
       document.getElementById("svc-name").textContent = "Choose a service";
       document.getElementById("svc-price").textContent = "";
       document.getElementById("svc-detail").textContent = "Pick the service and package in the agreement. If you opened this page from a service, it is already filled in.";
       document.getElementById("svc-billing").textContent = "Service";
+      if (holdNote) holdNote.hidden = true;
       if (minimumWrap) minimumWrap.hidden = true;
       if (minimumBox) {
         minimumBox.required = false;
@@ -177,6 +179,7 @@
     document.getElementById("svc-price").textContent = displayPrice(item);
     document.getElementById("svc-detail").textContent = item.detail;
     document.getElementById("svc-billing").textContent = billingLabel(item.billing);
+    if (holdNote) holdNote.hidden = currentSlug() !== "paid-ads";
     document.getElementById("order-service").textContent = item.name;
     document.getElementById("order-type").textContent = billingLabel(item.billing);
     document.getElementById("order-fee").textContent = money(item.amount) + " CAD for a Canadian client";
