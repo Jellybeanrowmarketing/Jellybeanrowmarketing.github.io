@@ -64,7 +64,7 @@
     var recurring = "None.";
     var minimum = "None.";
     if (item.billing === "monthly") {
-      recurring = money(item.amount) + " CAD per month for a Canadian client, starting " + plusOneMonth(startDateObj()) + ".";
+      recurring = feeLabel(item) + " per month, starting " + plusOneMonth(startDateObj()) + ".";
       minimum = "3 months, then month to month with 30 days' written notice.";
     } else if (item.billing === "annual") {
       recurring = "Not a monthly charge. Renews at " + money(item.amount) + " CAD for a Canadian client, on each anniversary unless cancelled in writing before the renewal date.";
@@ -72,14 +72,14 @@
     setScheduleCell("Order / Stripe reference", "Shown on your Stripe receipt after payment.");
     setScheduleCell("Service selected", item.name);
     setScheduleCell("Type", billingLabel(item.billing));
-    var feeLine = money(item.amount) + " CAD for a Canadian client";
-    if (currentSlug() === "paid-ads") {
+    var feeLine = feeLabel(item);
+    if (currentSlug() === "paid-ads" && !isUsPaidAds()) {
       feeLine += ". A US client pays $750 USD per month.";
-    } else {
+    } else if (currentSlug() !== "paid-ads") {
       feeLine += ". A US client is charged in US dollars.";
     }
     setScheduleCell("Fee", feeLine);
-    setScheduleCell("Total charged today", money(item.amount) + " CAD for a Canadian client, in the same currency as the fee");
+    setScheduleCell("Total charged today", feeLabel(item) + ", in the same currency as the fee");
     setScheduleCell("Recurring charge (if monthly)", recurring);
     setScheduleCell("Minimum term (if any)", minimum);
     setScheduleCell("Ad platforms (if paid ads)", platforms);
@@ -182,13 +182,14 @@
     if (holdNote) holdNote.hidden = currentSlug() !== "paid-ads";
     document.getElementById("order-service").textContent = item.name;
     document.getElementById("order-type").textContent = billingLabel(item.billing);
-    document.getElementById("order-fee").textContent = money(item.amount) + " CAD for a Canadian client";
-    document.getElementById("order-total").textContent = money(item.amount) + " CAD for a Canadian client";
+    document.getElementById("order-fee").textContent = feeLabel(item);
+    document.getElementById("order-total").textContent = feeLabel(item);
+    refreshPaidAdsOption();
 
     var recurring = document.getElementById("order-recurring");
     var minimum = document.getElementById("order-minimum");
     if (item.billing === "monthly") {
-      recurring.textContent = money(item.amount) + " CAD per month for a Canadian client, after the first month.";
+      recurring.textContent = feeLabel(item) + " per month, after the first month.";
       minimum.textContent = "3 months, then month to month with 30 days' written notice.";
       minimumWrap.hidden = false;
       minimumBox.required = true;
@@ -209,10 +210,30 @@
     fillSchedule(item, stamp);
   }
 
-  function displayPrice(item) {
+  function isUsPaidAds() {
     var countryEl = document.getElementById("client-country");
-    var country = countryEl ? countryEl.value : "";
-    if (item && currentSlug() === "paid-ads" && country === "United States") {
+    return currentSlug() === "paid-ads" && countryEl && countryEl.value === "United States";
+  }
+
+  function feeLabel(item) {
+    if (isUsPaidAds()) return "$750.00 USD for a US client";
+    return money(item.amount) + " CAD for a Canadian client";
+  }
+
+  function refreshPaidAdsOption() {
+    var choice = document.getElementById("service-choice");
+    if (!choice) return;
+    for (var i = 0; i < choice.options.length; i++) {
+      if (choice.options[i].value === "paid-ads") {
+        choice.options[i].textContent = isUsPaidAds()
+          ? "Paid ads - $750 USD/month (first platform)"
+          : "Paid ads - $750 CAD/month (first platform)";
+      }
+    }
+  }
+
+  function displayPrice(item) {
+    if (item && isUsPaidAds()) {
       return "$750 USD/month (first platform)";
     }
     return item ? item.priceLabel : "";
@@ -245,9 +266,16 @@
 
   var startInput = document.getElementById("start-date");
   if (startInput && !startInput.value) startInput.value = stJohnsISODate();
-  showService(cfg.services[currentSlug()] || null);
 
   var countrySelect = document.getElementById("client-country");
+  var currencyParam = (params.get("currency") || "").trim().toLowerCase();
+  if (countrySelect) {
+    if (currencyParam === "usd") countrySelect.value = "United States";
+    else if (currencyParam === "cad") countrySelect.value = "Canada";
+  }
+
+  showService(cfg.services[currentSlug()] || null);
+
   if (countrySelect) {
     countrySelect.addEventListener("change", function () {
       showService(cfg.services[currentSlug()] || null);
