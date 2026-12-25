@@ -51,8 +51,9 @@ window.JRM_CHECKOUT = {
       priceLabel: "$750 CAD/month (first platform)",
       amount: 750,
       billing: "monthly",
-      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700 CAD/month and is not part of this checkout. Ad spend is paid by you to the ad platforms. A US client pays $750 USD per month.",
-      paymentLink: "STRIPE_PAYMENT_LINK_TODO"
+      detail: "Paid Ads Management for the first platform. 3-month minimum term, then month to month with 30 days' notice. Each added platform is + $700 CAD/month and is not part of this checkout. Ad spend is paid by you to the ad platforms. Clients in Canada pay $750 CAD per month. Clients in the United States pay $750 USD per month.",
+      paymentLink: "https://buy.stripe.com/bJe5kFe8KcvcdSWf4Od3i16",
+      usPaymentLink: "https://buy.stripe.com/3cI28tc0Can42ae5ued3i17"
     },
     "web-design-monthly": {
       name: "Web design monthly",

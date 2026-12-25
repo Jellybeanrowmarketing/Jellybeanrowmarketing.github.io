@@ -239,30 +239,7 @@ article .faq h3{color:var(--white);font-size:clamp(18px,2.6vw,22px);margin-top:2
   .article-wrap{padding:130px 20px 64px;}
 }
 
-/* ── INTRO SPLASH ── */
-#splash{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;animation:splashExit 0.9s 2.2s ease forwards;}
-@keyframes splashExit{0%{opacity:1;visibility:visible;}99%{opacity:0;visibility:visible;}100%{opacity:0;visibility:hidden;pointer-events:none;}}
-.sp-rings{position:absolute;display:flex;align-items:center;justify-content:center;}
-.sp-ring{position:absolute;border-radius:50%;border:1px solid rgba(41,184,224,0.2);animation:spRing 3s ease-in-out infinite;}
-.sp-ring:nth-child(1){width:260px;height:260px;animation-delay:0s;}
-.sp-ring:nth-child(2){width:360px;height:360px;animation-delay:0.7s;}
-.sp-ring:nth-child(3){width:460px;height:460px;animation-delay:1.4s;}
-@keyframes spRing{0%,100%{opacity:0.15;transform:scale(1);}50%{opacity:0.5;transform:scale(1.03);}}
-.sp-logo{position:relative;z-index:2;opacity:0;text-align:center;animation:spLogoIn 1s 0.2s cubic-bezier(0.16,1,0.3,1) forwards;}
-@keyframes spLogoIn{from{opacity:0;transform:scale(0.3);}to{opacity:1;transform:scale(1);}}
-.sp-name{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:32px;letter-spacing:4px;color:var(--white);display:block;animation:spPulse 1.5s 1.2s ease-in-out infinite alternate;}
-.sp-sub-text{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:13px;letter-spacing:6px;color:var(--cyan);display:block;margin-top:4px;}
-@keyframes spPulse{from{filter:drop-shadow(0 0 20px rgba(41,184,224,0.4));}to{filter:drop-shadow(0 0 60px rgba(41,184,224,0.9));}}
-.sp-service-label{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:11px;letter-spacing:5px;text-transform:uppercase;color:rgba(41,184,224,0.7);opacity:0;animation:fadeIn 0.5s 1s ease forwards;}
-.sp-bar-wrap{width:180px;height:2px;background:rgba(255,255,255,0.08);border-radius:2px;overflow:hidden;opacity:0;animation:fadeIn 0.4s 0.5s ease forwards;}
-.sp-bar{height:100%;background:linear-gradient(90deg,var(--white),var(--cyan));border-radius:2px;animation:barFill 1.6s 0.5s ease forwards;}
-@keyframes barFill{from{width:0%}to{width:100%}}
-@keyframes fadeIn{to{opacity:1}}
-@media (max-width:600px){.sp-ring:nth-child(1){width:200px;height:200px;}.sp-ring:nth-child(2){width:280px;height:280px;}.sp-ring:nth-child(3){width:360px;height:360px;}.sp-name{font-size:26px;}}
 
-/* ── SITE REVEAL ── */
-#site{opacity:0;animation:siteReveal 0.7s 2.4s ease forwards;}
-@keyframes siteReveal{from{opacity:0;}to{opacity:1;}}
 
 </style>
 <style>
@@ -301,17 +278,6 @@ a.cs-card p{font-size:15px;line-height:1.65;color:var(--grey);margin:0;font-weig
 </style>
 </head>
 <body>
-
-<!-- INTRO SPLASH -->
-<div id="splash">
-  <div class="sp-rings"><div class="sp-ring"></div><div class="sp-ring"></div><div class="sp-ring"></div></div>
-  <div class="sp-logo">
-    <span class="sp-name">JELLYBEAN ROW</span>
-    <span class="sp-sub-text">MARKETING</span>
-  </div>
-  <div class="sp-service-label">SEO</div>
-  <div class="sp-bar-wrap"><div class="sp-bar"></div></div>
-</div>
 
 <div id="site">
 
