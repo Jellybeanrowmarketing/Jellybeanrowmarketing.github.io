@@ -73,6 +73,15 @@ button:disabled{opacity:.7;cursor:wait;}
 footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);font-size:13px;text-align:center;}
 .chooser{padding-left:1.2em;}
 .chooser a{font-weight:600;}
+.card h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:1px;margin:0 0 10px;}
+.card p{color:var(--grey-light);font-size:15px;margin:0 0 14px;}
+.field select,.field textarea{font:400 16px/1.4 'Barlow',sans-serif;color:var(--white);background:var(--bg);border:1px solid rgba(176,190,216,.45);border-radius:2px;padding:12px 12px;min-height:48px;width:100%;}
+.field textarea{min-height:96px;resize:vertical;}
+.field select option{background:var(--bg);}
+.jbr-form-status{min-height:1.2em;color:var(--grey-light);font-size:14px;margin:0;}
+.jbr-form-status.is-error{color:#ffd2d2;}
+.referral-note{width:100%;min-height:190px;font:400 15px/1.55 'Barlow',sans-serif;color:var(--white);background:var(--bg);border:1px solid rgba(176,190,216,.45);border-radius:2px;padding:12px;resize:vertical;}
+#copy-referral-note{margin-top:12px;}
 @media(max-width:640px){
   .row2{grid-template-columns:1fr;}
   .top{align-items:flex-start;}
@@ -94,8 +103,51 @@ footer{border-top:1px solid rgba(41,184,224,.18);padding:22px;color:var(--grey);
   <h1>Work starts now.</h1>
   <p class="lede">Thank you. Your payment is in, and work starts now. We'll email you within 1 business day.</p>
   <p class="meta">Questions before then: <a href="mailto:Tyler@Jellybeanrowmarketing.com">Tyler@Jellybeanrowmarketing.com</a>.</p>
+
+  <article class="card" id="onboarding-intake">
+    <p class="kicker">Next step</p>
+    <h2>Fast Onboarding Intake Form</h2>
+    <p>Send these four details so setup can start right away. Paid Ads Management is $750 CAD/month in Canada and $750 USD/month in the United States.</p>
+    <form class="jbr-onboard" action="https://formspree.io/f/xvzvandr" method="POST">
+      <input type="hidden" name="_subject" value="New Paid Ads Client Onboarding">
+      <input type="hidden" name="page" value="thank-you-purchase.html">
+      <label class="field">Website URL
+        <input type="url" name="website" placeholder="https://yourbusiness.com" required autocomplete="url">
+      </label>
+      <label class="field">Google/Meta ad account status
+        <select name="ad_account_status" required>
+          <option value="">Choose one</option>
+          <option value="No ad account yet">No ad account yet</option>
+          <option value="Google Ads account already open">Google Ads account already open</option>
+          <option value="Meta ads account already open">Meta ads account already open</option>
+          <option value="Both Google and Meta accounts already open">Both Google and Meta accounts already open</option>
+          <option value="Not sure">Not sure</option>
+        </select>
+      </label>
+      <label class="field">Target cities/regions
+        <input type="text" name="target_cities" placeholder="St. John's, Mount Pearl, or your service area" required>
+      </label>
+      <label class="field">Primary goal
+        <textarea name="primary_goal" placeholder="Calls, bookings, quote requests, or another goal" required></textarea>
+      </label>
+      <button type="submit">Send onboarding details</button>
+      <p class="jbr-form-status" role="status"></p>
+    </form>
+  </article>
+
+  <article class="card" id="referral-offer">
+    <p class="kicker">Referral offer</p>
+    <h2>Refer a Business, Save $200/month for 3 Months ($550/month)</h2>
+    <p>When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month, or $550 USD/month in the United States). To claim it, name the business you referred when they sign up, or use promo code REFERRAL200 at checkout once that business signs up.</p>
+    <label class="field" for="referral-note">Ready-to-forward note
+      <textarea class="referral-note" id="referral-note" readonly>Hi, I just started Paid Ads Management with Jellybean Row Marketing. They manage Google and Meta ads at a flat $750 a month, and you keep ownership of the ad accounts. If you want to look, here is the page: https://jellybeanrowmarketing.com/paid-advertising.html If you sign up, mention my business name so I can use promo code REFERRAL200. That gives me $200 off each month for 3 months.</textarea>
+    </label>
+    <button type="button" id="copy-referral-note">Copy referral note</button>
+    <p class="jbr-form-status" id="copy-referral-status" role="status"></p>
+  </article>
 </main>
 <footer>© 2026 Jellybean Row Marketing Inc. · St. John's, NL · <a href="faq.html">FAQ</a></footer>
+<script src="assets/js/paid-ads-landing.js" defer></script>
 <script src="/assets/promo-banner.js" defer></script>
 </body>
 </html>
