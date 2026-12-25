@@ -1,4 +1,4 @@
-/* Shared quote form, mobile menu, and splash skip. Brand colours only. */
+/* Shared quote form and mobile menu. Brand colours only. */
 #contact{scroll-margin-top:88px;}
 .nav-toggle{
   display:none;
@@ -31,10 +31,6 @@
   }
   nav.nav-open .nav-links a{color:#fff;}
 }
-#splash{cursor:pointer;}
-#splash.splash-done{animation:none !important;opacity:0 !important;visibility:hidden !important;pointer-events:none !important;}
-#site.site-shown{animation:none !important;opacity:1 !important;}
-
 .jbr-quote-sec{
   background:#2a3355;
   color:#fff;

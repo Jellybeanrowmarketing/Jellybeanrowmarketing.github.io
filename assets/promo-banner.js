@@ -1,11 +1,11 @@
-/* Sitewide banner for the Christmas Paid Ads Management price.
+/* Sitewide banner for Paid Ads Management pricing.
    No deadline, no spot count, and no promo code. */
 (function () {
   "use strict";
 
   var HREF = "paid-advertising.html#pricing";
   var PRICE_LINE =
-    "In the spirit of Christmas, we're changing our Paid Ads Management pricing to $750 CAD/month.";
+    "Starting the New Year off right, Paid Ads Management is $750 CAD/month.";
   var REFERRAL_LINE =
     "When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month).";
   var US_LINE =
