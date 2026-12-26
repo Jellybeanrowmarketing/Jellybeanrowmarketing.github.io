@@ -145,17 +145,30 @@
         "@id": "https://jellybeanrowmarketing.com/#business"
       },
       "serviceType": "Paid Advertising / PPC Management",
-      "offers": {
-        "@type": "Offer",
-        "price": "750",
-        "priceCurrency": "CAD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
+      "offers": [
+        {
+          "@type": "Offer",
           "price": "750",
           "priceCurrency": "CAD",
-          "unitText": "MONTH"
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "750",
+            "priceCurrency": "CAD",
+            "unitText": "MONTH"
+          }
+        },
+        {
+          "@type": "Offer",
+          "price": "750",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "750",
+            "priceCurrency": "USD",
+            "unitText": "MONTH"
+          }
         }
-      },
+      ],
       "areaServed": [
         {
           "@type": "City",
