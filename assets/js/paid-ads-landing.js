@@ -46,7 +46,7 @@
     if (currencyField) currencyField.value = currency;
   }
 
-  document.querySelectorAll("form.jbr-site-check, form.jbr-onboard").forEach(function (form) {
+  document.querySelectorAll("form.jbr-site-check, form.jbr-onboard, form.jbr-referral-intro").forEach(function (form) {
     form.setAttribute("action", ENDPOINT);
     form.setAttribute("method", "POST");
     fillHidden(form);
@@ -79,13 +79,19 @@
       }).then(function (res) {
         if (!res.ok) throw new Error("Formspree " + res.status);
         if (btn) {
-          btn.textContent = form.classList.contains("jbr-onboard") ? "Intake sent" : "Request sent";
+          btn.textContent = form.classList.contains("jbr-onboard")
+            ? "Intake sent"
+            : form.classList.contains("jbr-referral-intro")
+              ? "Referral sent"
+              : "Request sent";
           btn.style.background = "#1a9c2a";
         }
         if (note) {
           note.textContent = form.classList.contains("jbr-onboard")
             ? "Thanks. We have your setup details and will follow up by email."
-            : "Thanks. Tyler will reply at the email you entered.";
+            : form.classList.contains("jbr-referral-intro")
+              ? "Thanks. Tyler will follow up at the email you entered."
+              : "Thanks. Tyler will reply at the email you entered.";
         }
         form.reset();
         fillHidden(form);
