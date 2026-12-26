@@ -149,7 +149,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 60px;display:fl
 .btn-p:hover{background:var(--cyan-bright);transform:translateY(-2px);box-shadow:0 12px 36px rgba(41,184,224,0.4);}
 .btn-s{display:inline-block;border:1px solid rgba(255,255,255,0.2);color:var(--white);padding:15px 34px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:14px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:all 0.3s;}
 .btn-s:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px);}
-#hero{min-height:70vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:130px 60px 80px;}
+#hero{min-height:70vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:112px 60px 56px;}
 .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 65% 40%,rgba(41,184,224,0.07) 0%,transparent 70%),radial-gradient(ellipse 50% 50% at 5% 80%,rgba(41,184,224,0.04) 0%,transparent 60%);}
 .hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(41,184,224,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(41,184,224,0.03) 1px,transparent 1px);background-size:60px 60px;}
 .hero-inner{position:relative;z-index:2;max-width:1280px;width:100%;margin:0 auto;}
@@ -157,7 +157,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 60px;display:fl
 .hero-eyebrow::before{content:'';width:28px;height:2px;background:var(--cyan);}
 .hero-h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,7vw,96px);line-height:0.93;letter-spacing:1px;margin-bottom:28px;}
 .hero-h1 .c{color:var(--cyan);}
-.hero-sub{font-size:17px;font-weight:300;color:var(--grey-light);line-height:1.85;max-width:680px;margin-bottom:28px;}
+.hero-sub{font-size:17px;font-weight:300;color:var(--grey-light);line-height:1.7;max-width:680px;margin-bottom:18px;}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
 .hero-price{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,8vw,64px);line-height:1;color:var(--cyan);margin:0 0 8px;}
 .hero-price span{font-size:0.4em;color:var(--grey-light);letter-spacing:0;}
@@ -184,7 +184,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 60px;display:fl
 .trust-list{list-style:none;margin:18px 0 0;}
 .trust-list li{font-size:15px;color:var(--grey-light);padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.05);display:flex;align-items:flex-start;gap:10px;}
 .trust-list li::before{content:"✓";color:var(--cyan);font-weight:700;flex-shrink:0;}
-.site-check{margin-top:28px;padding-top:24px;border-top:1px solid rgba(41,184,224,0.12);}
+.site-check{margin-top:28px;padding-top:24px;border-top:1px solid rgba(41,184,224,0.12);scroll-margin-top:160px;}
 .site-check h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;letter-spacing:1px;text-transform:uppercase;margin:0 0 8px;}
 .site-check p{font-size:14px;color:var(--grey-light);font-weight:300;line-height:1.7;margin:0 0 16px;}
 .fg{margin-bottom:18px;}
@@ -210,8 +210,10 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 .ft-leg{font-size:11px;color:rgba(138,155,191,0.4);letter-spacing:1px;}
 @media(max-width:1000px){
   nav{padding:16px 24px;}.nav-links{display:none;}
-  #hero{padding:110px 24px 60px;min-height:0;}
-  .hero-h1{font-size:42px;}
+  #hero{padding:96px 24px 40px;min-height:0;}
+  .hero-h1{font-size:38px;margin-bottom:16px;}
+  .hero-sub{font-size:15px;line-height:1.5;margin-bottom:12px;}
+  .hero-price{margin-bottom:10px;}
   .sec{padding:80px 24px;}.sec-in{padding:0 24px;}.sec-full{padding:80px 0;}
   .who-grid,.ads-callouts{grid-template-columns:1fr;}
   .ads-callout,.trust-block{padding:32px 24px;}
@@ -240,6 +242,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
     <li><a href="#already-running-ads">Already running ads</a></li>
     <li><a href="#pricing">Pricing</a></li>
     <li><a href="paid-ads-clinics.html">Clinics</a></li>
+    <li><a href="paid-ads-legal-property.html">Legal and property</a></li>
     <li><a href="get-started.html?service=paid-ads" class="nav-cta js-paid-ads-checkout">Start Paid Ads</a></li>
   </ul>
 </nav>
@@ -252,13 +255,13 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
     <h1 class="hero-h1">Google and Meta ads<br><span class="c">for booked service calls</span><br>and higher-value jobs.</h1>
     <p class="hero-sub">Jellybean Row Marketing manages Google and Meta ads for HVAC, plumbing, electrical, and indoor renovation businesses across Canada and the United States. The work is aimed at people already looking for a service call or a larger job, not at empty clicks.</p>
     <p class="hero-price">$750 <span>CAD/month</span></p>
-    <p class="hero-offer-note">Canada: $750 CAD/month. United States: $750 USD/month. You choose your country when you sign, and checkout uses that currency.</p>
+    <div class="hero-btns">
+      <a href="get-started.html?service=paid-ads" class="btn-p js-paid-ads-checkout">Start Paid Ads ($750/mo)</a>
+      <a href="#site-check" class="btn-s">Get a Quick Site Check</a>
+    </div>
+    <p class="hero-offer-note" style="margin-top:16px">Canada: $750 CAD/month. United States: $750 USD/month. You choose your country when you sign, and checkout uses that currency.</p>
     <p class="hero-offer-note">When a paying Paid Ads client refers another business that signs up, the referring client gets $200 off each month for their first 3 months ($550 CAD/month, or $550 USD/month in the United States). To claim it, name the business you referred when you sign up, or use promo code REFERRAL200 at checkout once that business signs up.</p>
     <p class="hero-offer-note">If you would like to hold your spot, you can put a downpayment down. It is credited toward your first month, and the remaining balance is due before we get started and ads go live.</p>
-    <div class="hero-btns">
-      <a href="get-started.html?service=paid-ads" class="btn-p js-paid-ads-checkout">Start Paid Ads</a>
-      <a href="#site-check" class="btn-s">Send my site for a check</a>
-    </div>
   </div>
 </section>
 
@@ -354,13 +357,13 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
     <summary>Can I put a downpayment down to hold my spot?</summary>
     <p>Yes. A hold-your-spot downpayment is available. It is credited toward month one, and the remaining balance is due before ads go live.</p>
   </details>
-  <p class="jbr-related">Related: <a href="paid-advertising.html">Paid Advertising</a> · <a href="paid-ads-clinics.html">Paid Ads for clinics</a> · <a href="google-ads-st-johns-trades.html">Google Ads for St. John's trades</a></p>
+  <p class="jbr-related">Related: <a href="paid-advertising.html">Paid Advertising</a> · <a href="paid-ads-clinics.html">Paid Ads for clinics</a> · <a href="paid-ads-legal-property.html">Paid Ads for law, tax, and property</a> · <a href="google-ads-st-johns-trades.html">Google Ads for St. John's trades</a> · <a href="referrals.html">Referrals</a></p>
 </section>
 
 <footer>
   <div class="ft-top">
     <div><div class="ft-name">JELLYBEAN ROW</div><div class="ft-sub">MARKETING</div><p class="ft-tag">A St. John's digital marketing agency. Inspired by the colourful charm of St. John's iconic Jellybean Row: vibrant, creative, and delivering real results for businesses across NL, Canada, and the United States.</p></div>
-    <div><div class="ft-ct">Services</div><ul class="ft-links"><li><a href="paid-advertising.html">Paid Advertising</a></li><li><a href="paid-ads-trades.html">Paid Ads for trades</a></li><li><a href="paid-ads-clinics.html">Paid Ads for clinics</a></li><li><a href="seo.html">Search Visibility Package</a></li><li><a href="webdesign.html">Web Design</a></li></ul></div>
+    <div><div class="ft-ct">Services</div><ul class="ft-links"><li><a href="paid-advertising.html">Paid Advertising</a></li><li><a href="paid-ads-trades.html">Paid Ads for trades</a></li><li><a href="paid-ads-clinics.html">Paid Ads for clinics</a></li><li><a href="paid-ads-legal-property.html">Paid Ads for law, tax, and property</a></li><li><a href="referrals.html">Referrals</a></li><li><a href="seo.html">Search Visibility Package</a></li><li><a href="webdesign.html">Web Design</a></li></ul></div>
     <div><div class="ft-ct">Company</div><ul class="ft-links"><li><a href="index.html#about">About Us</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="index.html#results">Results</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
     <div><div class="ft-ct">Contact</div><ul class="ft-links"><li><a href="mailto:tyler@jellybeanrowmarketing.com">tyler@jellybeanrowmarketing.com</a></li><li><a href="https://www.jellybeanrowmarketing.com" target="_blank">jellybeanrowmarketing.com</a></li><li style="color:rgba(138,155,191,0.5);font-size:13px;margin-top:8px">St. John's, NL</li></ul></div>
   </div>
