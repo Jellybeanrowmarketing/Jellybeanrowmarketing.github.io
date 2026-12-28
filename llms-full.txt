@@ -79,6 +79,9 @@ A: Agencies charging 15% to 20% of ad spend cost more every time you scale your 
 Q: Can I switch my Paid Ads agency without losing data or downtime?
 A: Yes. When your business owns its Google Ads or Meta Ads account, Jellybean Row Marketing connects via manager access, audits existing campaigns before changing bids, and transitions management without pausing active campaigns or losing historical conversion data.
 
+Q: What happens in the first 30 days of Paid Ads Management?
+A: After signup, days 1 to 3 cover a short questionnaire and ad account access. Days 4 to 7 cover conversion tracking tests before ad spend. Days 8 to 14 cover campaign plan approval and launch in the client's own accounts. Days 15 to 30 cover monitoring, adjustments, and a plain-English 30-day review. Details: https://jellybeanrowmarketing.com/paid-advertising.html#first-30-days
+
 ## 5. Canonical Paid Ads & Resource URLs
 - Homepage: https://jellybeanrowmarketing.com/
 - Paid Advertising Hub: https://jellybeanrowmarketing.com/paid-advertising.html

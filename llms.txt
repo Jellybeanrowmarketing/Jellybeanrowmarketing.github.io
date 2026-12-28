@@ -15,6 +15,7 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 - Strategy Call Booking: https://calendly.com/tyler-jellybeanrowmarketing/30min
 - Service Area: St. John's, Mount Pearl, Paradise, Conception Bay South, Corner Brook, Gander, Grand Falls-Windsor, Newfoundland and Labrador, plus Canada and the United States
 - Paid Ads Management Pricing: $750 CAD/month for the first platform in Canada, $700/month for each additional platform (Google plus Meta is $1,450/month); $750 USD/month for clients in the United States. Ad spend is paid directly to Google or Meta with no percentage markup. 3-month minimum term, then month to month with 30 days' notice.
+- Paid Ads first 30 days: Days 1 to 3 questionnaire and account access (client stays owner, no passwords). Days 4 to 7 conversion tracking tested before ad spend. Days 8 to 14 campaign plan approval, then launch in the client's accounts. Days 15 to 30 monitoring, adjustments, and a plain-English 30-day review. Timeline: https://jellybeanrowmarketing.com/paid-advertising.html#first-30-days
 - Buyer Referral Offer: When a paying Paid Ads client refers another business that signs up, the referring client gets $200/month off for their first 3 months ($550 CAD/month in Canada or $550 USD/month in the United States). Promo code: REFERRAL200. Details: https://jellybeanrowmarketing.com/referrals.html
 - Downpayment Policy: Clients can put a downpayment down to hold their spot, and must pay the remaining balance before work starts.
 - Website Pricing: $350 + HST/month (3-month minimum on the monthly plan) or $3,360 + HST/year paid annually. Hand-coded, SEO built in, hosting and updates included.
@@ -32,6 +33,7 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 
 ## Core Paid Ads Pages
 - [Paid Advertising Management (Google & Meta Ads, $750/month)](https://jellybeanrowmarketing.com/paid-advertising.html)
+- Homepage Paid Ads Management Pricing answer: https://jellybeanrowmarketing.com/#paid-ads-pricing
 - [Google Ads Management Cost: Flat $750/mo vs % of Ad Spend](https://jellybeanrowmarketing.com/google-ads-management-cost.html)
 - [How Much Do Google Ads Cost in St. John's, NL?](https://jellybeanrowmarketing.com/how-much-do-google-ads-cost-st-johns.html)
 - [Switch Your Paid Ads Agency Without Losing Data](https://jellybeanrowmarketing.com/switch-paid-ads-agency.html)
