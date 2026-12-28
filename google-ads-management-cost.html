@@ -316,6 +316,27 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   .two-col,.vert-grid{grid-template-columns:1fr;}
   .quick-box{padding:24px;}
 }
+
+/* CRO Dec 28: trust strip, what-happens-next, mobile buttons */
+.cro-trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px;margin:18px 0 0;padding:0;}
+.cro-trust li{font-size:13px;line-height:1.4;color:var(--grey-light);border:1px solid rgba(41,184,224,0.3);border-radius:999px;padding:7px 12px;background:rgba(41,184,224,0.05);}
+.cro-next{margin:18px 0 0;padding:16px 18px;border:1px solid rgba(41,184,224,0.2);border-radius:6px;background:rgba(41,184,224,0.05);text-align:left;}
+.cro-next h4{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:15px;letter-spacing:1.5px;text-transform:uppercase;color:var(--white);margin:0 0 8px;}
+.cro-next ol{margin:0;padding-left:20px;}
+.cro-next li{font-size:14px;line-height:1.6;color:var(--grey-light);font-weight:300;margin:0 0 6px;}
+.cro-price-line{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:0.3px;color:var(--white);margin:0 0 16px;}
+.cro-price-line span{color:var(--cyan);}
+.cro-check-sec{padding:56px 24px;background:var(--bg);}
+.cro-check-wrap{max-width:720px;margin:0 auto;background:var(--bg-mid);border:1px solid rgba(41,184,224,0.25);border-radius:6px;padding:36px 32px;scroll-margin-top:120px;}
+.cro-check-wrap h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:30px;line-height:1.15;margin:0 0 10px;color:var(--white);}
+.cro-check-wrap h2 span{color:var(--cyan);}
+.cro-check-wrap > p{font-size:15px;color:var(--grey-light);font-weight:300;line-height:1.7;margin:0 0 18px;}
+.cro-cost-form{flex:1 1 100%;margin-top:6px;}
+@media(max-width:640px){
+  .hero-btns .btn-p,.hero-btns .btn-s{display:block;width:100%;text-align:center;box-sizing:border-box;}
+  .cro-trust li{font-size:12px;}
+  .cro-check-wrap{padding:28px 20px;}
+}
 </style>
 <link rel="stylesheet" href="assets/quote.css">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -352,8 +373,14 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
     <p class="hero-price">$750 <span>CAD/month &middot; $750 USD/month US</span></p>
     <div class="hero-btns">
       <a href="get-started.html?service=paid-ads" class="btn-p js-paid-ads-checkout">Start Paid Ads ($750/mo)</a>
-      <a href="paid-advertising.html#site-check" class="btn-s">Get a Quick Site Check</a>
+      <a href="#site-check" class="btn-s">Get a Quick Paid Ads Check</a>
     </div>
+        <ul class="cro-trust" aria-label="Paid Ads Management at a glance">
+          <li>Flat $750 CAD/month ($750 USD/month for US clients)</li>
+          <li>No percentage-of-ad-spend fees</li>
+          <li>3-month minimum, then month to month</li>
+          <li>St. John's, NL agency serving Newfoundland, Canada and the US</li>
+        </ul>
     <p class="hero-offer-note" style="margin-top:16px">Canada: $750 CAD/month. United States: $750 USD/month. Adding a second platform (such as Meta alongside Google) is $700/month. You choose your country when you sign, and checkout uses that currency.</p>
     <p class="hero-offer-note">Want to hold your spot before launching? A downpayment is available, credited toward month one, with the remaining balance due before we start and ads go live.</p>
   </div>
@@ -497,9 +524,28 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
         <h3>Not sure if flat $750/month fits your account?</h3>
         <p>Send your website URL and email on our 2-field Quick Paid Ads Check form. We will take a quick look at your current setup and reply with plain-language notes.</p>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;">
-        <a href="paid-advertising.html#site-check" class="btn-p">Get a Quick Site Check</a>
-        <a href="paid-advertising.html" class="btn-s">Full Paid Ads Page</a>
+      <div class="site-check cro-cost-form">
+        <h3>Send my site for a quick Paid Ads check</h3>
+        <form class="jbr-site-check" action="https://formspree.io/f/xvzvandr" method="POST">
+          <input type="hidden" name="_subject" value="Quick Paid Ads Site Check Request">
+          <input type="hidden" name="page" value="google-ads-management-cost.html">
+          <input type="hidden" name="vertical" value="">
+          <input type="hidden" name="ad_status" value="">
+          <input type="hidden" name="currency" value="">
+          <div class="fg"><label for="site-check-url">Website URL</label><input id="site-check-url" type="url" name="website" placeholder="https://yourbusiness.com" required autocomplete="url"></div>
+          <div class="fg"><label for="site-check-email">Email</label><input id="site-check-email" type="email" name="email" placeholder="jane@yourcompany.com" required autocomplete="email"></div>
+          <button type="submit" class="fsub">Send my site for a quick Paid Ads check</button>
+          <p class="jbr-form-status" role="status"></p>
+        </form>
+        <div class="cro-next">
+          <h4>What happens next</h4>
+          <ol>
+            <li>Send your website and email.</li>
+            <li>Get a plain-English Paid Ads check by email.</li>
+            <li>Decide if you want Jellybean Row Marketing to manage your Google or Meta Ads for $750 CAD/month ($750 USD/month for US clients). Monthly management has a 3-month minimum, then it is month to month with 30 days' notice. A downpayment is available to hold your spot, and the remaining balance is due before we start.</li>
+          </ol>
+        </div>
+        <p style="margin-top:14px"><a href="paid-advertising.html" style="color:var(--cyan);">See the full Paid Ads Management page</a></p>
       </div>
     </div>
   </div>
