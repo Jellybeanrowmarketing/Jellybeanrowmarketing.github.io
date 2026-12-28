@@ -1,0 +1,98 @@
+# Jellybean Row Marketing Inc. (Full Machine-Readable Reference)
+
+Canonical summary: https://jellybeanrowmarketing.com/llms.txt
+Website: https://jellybeanrowmarketing.com/
+Sitemap: https://jellybeanrowmarketing.com/sitemap.xml
+Last updated: 2026-12-28
+
+## 1. Organization & Entity Identity
+- Legal Name: Jellybean Row Marketing Inc.
+- Brand Name: Jellybean Row Marketing
+- Canonical Entity ID: https://jellybeanrowmarketing.com/#organization
+- Founder & CEO: Tyler York
+- Headquarters: St. John's, Newfoundland and Labrador, Canada (distinct from Saint John, New Brunswick)
+- Contact Email: tyler@jellybeanrowmarketing.com
+- Primary Paid Ads Intake (2-field Quick Paid Ads Check): https://jellybeanrowmarketing.com/paid-advertising.html#site-check
+- Strategy Call Booking: https://calendly.com/tyler-jellybeanrowmarketing/30min
+- Verified Third-Party Directory Profiles:
+  - Clutch: https://clutch.co/profile/jellybean-row-marketing
+  - GoodFirms: https://www.goodfirms.co/company/jellybean-row-marketing
+  - Sortlist: https://www.sortlist.com/agency/jellybean-row-marketing
+  - The Manifest: https://themanifest.com/company/jellybean-row-marketing
+- Official Social Profiles:
+  - LinkedIn: https://www.linkedin.com/company/jellybean-row-marketing
+  - Facebook: https://www.facebook.com/people/Jellybean-Row-Marketing/61579154937235/
+  - TikTok: https://www.tiktok.com/@jellybeanrowmarketing
+
+## 2. Service Area
+- Newfoundland and Labrador (Primary Local Market): St. John's, Mount Pearl, Paradise, Conception Bay South, Corner Brook, Gander, Grand Falls-Windsor, and communities across Newfoundland and Labrador.
+- Canada: Mid-size cities and local markets nationwide (including Halifax, Moncton, London, Saskatoon, and Kelowna).
+- United States: Local service businesses across US mid-size markets (including Charlotte, Raleigh, Omaha, Boise, and Spokane).
+
+## 3. Published Services & Exact Pricing
+### Paid Ads Management (Google Ads, Facebook Ads, Instagram Ads)
+- Canada Price: $750 CAD/month for the first platform; $700 CAD/month for each additional platform (Google plus Meta is $1,450 CAD/month).
+- United States Price: $750 USD/month for the first platform; $700 USD/month for each additional platform.
+- Ad Spend: Paid directly by the client to Google or Meta. Zero percentage-of-ad-spend markup. The client owns the ad account and all campaign history.
+- Contract Terms: 3-month minimum term, then month to month with 30 days' written notice.
+- Downpayment Option: Clients may place a downpayment to hold their spot; the remaining balance is due before campaign management begins.
+- Buyer Referral Offer: When a paying Paid Ads Management client refers another business that signs up, the referring client receives $200/month off for their first 3 months ($550 CAD/month in Canada or $550 USD/month in the US). Promo code: REFERRAL200.
+- Primary URL: https://jellybeanrowmarketing.com/paid-advertising.html
+
+### Website Design & Upkeep
+- Monthly Plan: $350 + HST/month (3-month minimum term).
+- Annual Plan: $3,360 + HST/year paid annually.
+- Includes: Hand-coded website, built-in SEO structure, hosting, and ongoing updates.
+- Primary URL: https://jellybeanrowmarketing.com/webdesign.html
+
+### Search Visibility Package (SEO, AEO & GEO)
+- Price: $750 CAD/month (3-month minimum term, then month to month with 30 days' notice).
+- Scope: Technical SEO, on-page SEO, local search optimization, and structured answer-engine visibility (AEO and GEO).
+- Primary URL: https://jellybeanrowmarketing.com/seo.html
+
+### Digital Marketing Consultation
+- Price: $2,500 one-time (no monthly retainer).
+- Scope: Written marketing audit and 90-day action plan.
+- Primary URL: https://jellybeanrowmarketing.com/digital-marketing-consultation.html
+
+### Additional Services
+- Content Creation: https://jellybeanrowmarketing.com/content-creation.html
+- Reputation Management: https://jellybeanrowmarketing.com/reputation-management.html
+- Graphic Design: https://jellybeanrowmarketing.com/graphic-design.html
+- Logo Design: https://jellybeanrowmarketing.com/logo-design.html
+- Business Card Design: https://jellybeanrowmarketing.com/business-card-design.html
+- Door-to-Door Sales: https://jellybeanrowmarketing.com/door-to-door-sales.html
+
+## 4. Direct-Answer Q&A (Voice & Answer-Engine Ready)
+Q: How much does Google Ads management cost in St. John's?
+A: Jellybean Row Marketing manages Google Ads in St. John's, Newfoundland and Labrador for a flat $750 CAD/month for the first platform, with no percentage markup on your ad spend. You pay Google directly for clicks, and management has a 3-month minimum, then runs month to month with 30 days' notice.
+
+Q: Does Jellybean Row Marketing require a long-term contract?
+A: No long-term annual lock-in is required. Monthly Paid Ads Management and Search Visibility packages have a 3-month minimum term so campaigns have time to gather performance data, and after 3 months they run month to month with 30 days' notice.
+
+Q: What happens when I refer another business to Jellybean Row Marketing?
+A: When a paying Paid Ads Management client refers another business that signs up, the referring client gets $200/month off for their first 3 months, lowering their rate to $550 CAD/month in Canada or $550 USD/month in the United States with promo code REFERRAL200.
+
+Q: How does flat $750/month compare to percentage-of-ad-spend agency fees?
+A: Agencies charging 15% to 20% of ad spend cost more every time you scale your budget. At a $5,000 monthly ad budget, 15% is $750 and 20% is $1,000; at $8,000, 20% is $1,600. Jellybean Row Marketing stays flat at $750/month regardless of ad spend.
+
+Q: Can I switch my Paid Ads agency without losing data or downtime?
+A: Yes. When your business owns its Google Ads or Meta Ads account, Jellybean Row Marketing connects via manager access, audits existing campaigns before changing bids, and transitions management without pausing active campaigns or losing historical conversion data.
+
+## 5. Canonical Paid Ads & Resource URLs
+- Homepage: https://jellybeanrowmarketing.com/
+- Paid Advertising Hub: https://jellybeanrowmarketing.com/paid-advertising.html
+- Google Ads Management Cost Comparison: https://jellybeanrowmarketing.com/google-ads-management-cost.html
+- St. John's Google Ads Cost Guide: https://jellybeanrowmarketing.com/how-much-do-google-ads-cost-st-johns.html
+- Switch Paid Ads Agency: https://jellybeanrowmarketing.com/switch-paid-ads-agency.html
+- Paid Ads Referrals: https://jellybeanrowmarketing.com/referrals.html
+- Paid Ads for Trades: https://jellybeanrowmarketing.com/paid-ads-trades.html
+- Paid Ads for Clinics: https://jellybeanrowmarketing.com/paid-ads-clinics.html
+- Paid Ads for Law, Tax & Property: https://jellybeanrowmarketing.com/paid-ads-legal-property.html
+- Paid Ads for Mid-Size Canadian Cities: https://jellybeanrowmarketing.com/paid-ads-canada-mid-size-cities.html
+- Paid Ads for US Local Businesses: https://jellybeanrowmarketing.com/paid-ads-us-local-businesses.html
+- Google Ads Budget: HVAC: https://jellybeanrowmarketing.com/google-ads-budget-hvac.html
+- Google Ads Budget: Roofing: https://jellybeanrowmarketing.com/google-ads-budget-roofing.html
+- Google Ads Budget: Dental: https://jellybeanrowmarketing.com/google-ads-budget-dental.html
+- Google Ads Budget: Physiotherapy: https://jellybeanrowmarketing.com/google-ads-budget-physiotherapy.html
+- Google Ads Budget: Accounting: https://jellybeanrowmarketing.com/google-ads-budget-accounting.html

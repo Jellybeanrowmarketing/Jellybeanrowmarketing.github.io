@@ -1,8 +1,20 @@
 User-agent: *
 Allow: /
 
-# Answer-engine crawlers are welcome (explicit for clarity)
+# Major search and answer-engine crawlers explicitly allowed
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: GPTBot
@@ -18,9 +30,6 @@ User-agent: ClaudeBot
 Allow: /
 
 User-agent: Google-Extended
-Allow: /
-
-User-agent: Bingbot
 Allow: /
 
 Sitemap: https://jellybeanrowmarketing.com/sitemap.xml
