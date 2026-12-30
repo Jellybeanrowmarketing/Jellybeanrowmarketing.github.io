@@ -40,7 +40,7 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 - [Paid Ads Referral Offer ($200/month off, REFERRAL200)](https://jellybeanrowmarketing.com/referrals.html)
 - [Paid Ads for Trades (HVAC, Plumbing, Electrical, Renovations)](https://jellybeanrowmarketing.com/paid-ads-trades.html)
 - [Paid Ads for Clinics (Dental, Physio, Chiropractic, Optometry)](https://jellybeanrowmarketing.com/paid-ads-clinics.html)
-- [Paid Ads for Law, Tax & Property Management](https://jellybeanrowmarketing.com/paid-ads-legal-property.html)
+- [Paid Ads for Law, Accounting and Property Management](https://jellybeanrowmarketing.com/paid-ads-legal-property.html)
 - [Paid Ads for Mid-Size Canadian Cities ($750 CAD/month)](https://jellybeanrowmarketing.com/paid-ads-canada-mid-size-cities.html)
 - [Paid Ads for US Local Businesses ($750 USD/month)](https://jellybeanrowmarketing.com/paid-ads-us-local-businesses.html)
 
@@ -88,3 +88,13 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 - [Case Studies](https://jellybeanrowmarketing.com/case-studies.html)
 - [Frequently Asked Questions](https://jellybeanrowmarketing.com/faq.html)
 - [Articles](https://jellybeanrowmarketing.com/articles.html)
+
+## Niche Paid Ads pages added 2026-12-30
+- [Paid Ads for Plumbers](https://jellybeanrowmarketing.com/paid-ads-plumbing.html): Paid Ads Management for plumbing companies, covering urgent repairs, installations, seasonal demand, and location targeting, at $750/month.
+- [Paid Ads for Electricians](https://jellybeanrowmarketing.com/paid-ads-electrical.html): Paid Ads Management for electrical contractors, covering panel upgrades, EV charger installation, lighting, and troubleshooting, at $750/month.
+- [Google Ads vs Facebook Ads for Local Business](https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-local-business.html): Comparison of Google Ads and Facebook or Meta Ads for local businesses. The restaurant comparison stays on its own page.
+- [Paid Ads for Law Firms and Accountants](https://jellybeanrowmarketing.com/paid-ads-law-firms-accountants.html): Paid Ads Management for law firms and accounting or bookkeeping firms, at $750/month. Firms should review ads with their professional regulator.
+- [Paid Ads for Property Management](https://jellybeanrowmarketing.com/paid-ads-property-management.html): Paid Ads Management for property management companies seeking rental-property owners and local services, at $750/month.
+- [Paid Ads for Home Services](https://jellybeanrowmarketing.com/paid-ads-home-services.html): Hub for plumbing, electrical, HVAC, and roofing Paid Ads in Newfoundland, Canada, and the United States.
+- [Google Ads Budget for Plumbing](https://jellybeanrowmarketing.com/google-ads-budget-plumbing.html): Plan plumbing Google Ads spend from the business's own job value and conversion data.
+- [Google Ads Budget for Electrical](https://jellybeanrowmarketing.com/google-ads-budget-electrical.html): Plan electrical Google Ads spend from the business's own job value and conversion data.

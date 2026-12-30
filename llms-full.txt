@@ -3,7 +3,7 @@
 Canonical summary: https://jellybeanrowmarketing.com/llms.txt
 Website: https://jellybeanrowmarketing.com/
 Sitemap: https://jellybeanrowmarketing.com/sitemap.xml
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## 1. Organization & Entity Identity
 - Legal Name: Jellybean Row Marketing Inc.
@@ -91,7 +91,7 @@ A: After signup, days 1 to 3 cover a short questionnaire and ad account access. 
 - Paid Ads Referrals: https://jellybeanrowmarketing.com/referrals.html
 - Paid Ads for Trades: https://jellybeanrowmarketing.com/paid-ads-trades.html
 - Paid Ads for Clinics: https://jellybeanrowmarketing.com/paid-ads-clinics.html
-- Paid Ads for Law, Tax & Property: https://jellybeanrowmarketing.com/paid-ads-legal-property.html
+- Paid Ads for Law, Accounting & Property: https://jellybeanrowmarketing.com/paid-ads-legal-property.html
 - Paid Ads for Mid-Size Canadian Cities: https://jellybeanrowmarketing.com/paid-ads-canada-mid-size-cities.html
 - Paid Ads for US Local Businesses: https://jellybeanrowmarketing.com/paid-ads-us-local-businesses.html
 - Google Ads Budget: HVAC: https://jellybeanrowmarketing.com/google-ads-budget-hvac.html
@@ -107,3 +107,12 @@ A: After signup, days 1 to 3 cover a short questionnaire and ad account access. 
 - Paid Ads Corner Brook and Gander: https://jellybeanrowmarketing.com/paid-ads-corner-brook-gander.html. Paid Ads Management for Corner Brook and Gander, managed from St. John's, NL, at $750 CAD/month.
 - Google Ads Management Newfoundland: https://jellybeanrowmarketing.com/google-ads-management-newfoundland.html. Answer-first Google Ads management for Newfoundland and Labrador at a flat $750 CAD/month.
 - Paid Ads for St. John's Small Business: https://jellybeanrowmarketing.com/paid-ads-st-johns-small-business.html. Answer-first Paid Ads Management for small businesses in St. John's, NL, at $750 CAD/month.
+
+- Paid Ads for Plumbers: https://jellybeanrowmarketing.com/paid-ads-plumbing.html. Paid Ads Management for plumbing companies at $750/month.
+- Paid Ads for Electricians: https://jellybeanrowmarketing.com/paid-ads-electrical.html. Paid Ads Management for electrical contractors at $750/month.
+- Google Ads vs Facebook Ads for Local Business: https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-local-business.html. Local-business comparison of Google Ads and Meta Ads.
+- Paid Ads for Law Firms and Accountants: https://jellybeanrowmarketing.com/paid-ads-law-firms-accountants.html. Paid Ads Management for law firms and accounting or bookkeeping firms at $750/month.
+- Paid Ads for Property Management: https://jellybeanrowmarketing.com/paid-ads-property-management.html. Paid Ads Management for property management companies at $750/month.
+- Paid Ads for Home Services: https://jellybeanrowmarketing.com/paid-ads-home-services.html. Hub for plumbing, electrical, HVAC, and roofing.
+- Google Ads Budget: Plumbing: https://jellybeanrowmarketing.com/google-ads-budget-plumbing.html
+- Google Ads Budget: Electrical: https://jellybeanrowmarketing.com/google-ads-budget-electrical.html
