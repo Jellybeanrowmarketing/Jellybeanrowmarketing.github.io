@@ -388,6 +388,78 @@ body{
 
 
 /* ==============================
+   SPLASH: short branded intro, then fades away
+   ============================== */
+#splash{
+  position:fixed;inset:0;z-index:9999;
+  background:var(--bg);
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  gap:28px;overflow:hidden;
+  pointer-events:none;
+  /* safety net: always clears itself, even if scripts fail */
+  animation:splashExit 0.5s 1.9s ease forwards;
+}
+#splash.done{animation:splashExit 0.45s ease forwards;}
+@keyframes splashExit{
+  0%{opacity:1;visibility:visible;}
+  99%{opacity:0;visibility:visible;}
+  100%{opacity:0;visibility:hidden;pointer-events:none;}
+}
+.sp-rings{
+  position:absolute;inset:0;width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;
+}
+.sp-ring{
+  position:absolute;border-radius:50%;
+  border:1px solid rgba(41,184,224,0.2);
+  animation:spRing 3s ease-in-out infinite;
+}
+.sp-ring:nth-child(1){width:260px;height:260px;animation-delay:0s;}
+.sp-ring:nth-child(2){width:360px;height:360px;animation-delay:0.7s;}
+.sp-ring:nth-child(3){width:460px;height:460px;animation-delay:1.4s;}
+@keyframes spRing{
+  0%,100%{opacity:0.15;transform:scale(1);}
+  50%{opacity:0.5;transform:scale(1.03);}
+}
+.sp-logo{
+  position:relative;z-index:2;
+  opacity:0;
+  flex:0 0 auto;
+  animation:spLogoIn 0.8s 0.1s cubic-bezier(0.16,1,0.3,1) forwards;
+}
+@keyframes spLogoIn{
+  from{opacity:0;transform:scale(0.3);}
+  to{opacity:1;transform:scale(1);}
+}
+.sp-logo img{
+  display:block;
+  width:min(240px, 72vw);
+  height:auto;
+  aspect-ratio:408 / 409;
+  object-fit:contain;
+  animation:spLogoPulse 1.5s 0.9s ease-in-out infinite alternate;
+}
+@keyframes spLogoPulse{
+  from{filter:drop-shadow(0 0 20px rgba(41,184,224,0.4));}
+  to{filter:drop-shadow(0 0 60px rgba(41,184,224,0.9));}
+}
+.sp-bar-wrap{
+  width:180px;height:2px;
+  background:rgba(255,255,255,0.08);border-radius:2px;overflow:hidden;
+  opacity:0;animation:fadeIn 0.3s 0.3s ease forwards;
+}
+.sp-bar{
+  height:100%;
+  background:linear-gradient(90deg,var(--white),var(--cyan));
+  border-radius:2px;
+  animation:barFill 1.1s 0.3s ease forwards;
+}
+@keyframes barFill{from{width:0%}to{width:100%}}
+@keyframes fadeIn{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#splash{display:none;}}
+
+/* ==============================
    NAV
    ============================== */
 nav{
@@ -587,58 +659,6 @@ nav{
 
 /* CLIENTS */
 #clients{scroll-margin-top:90px;}
-.client-grid{
-  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
-  grid-template-rows:172px auto auto auto auto auto auto auto;
-  column-gap:20px;row-gap:0;margin-top:56px;align-items:stretch;justify-items:stretch;
-}
-.client-card{display:contents;}
-.client-card > *{min-width:0;}
-.client-card:nth-child(1) > *{grid-column:1;}
-.client-card:nth-child(2) > *{grid-column:2;}
-.client-bg{grid-row:1 / span 8;z-index:0;background:var(--bg-mid);border-bottom:2px solid transparent;pointer-events:none;}
-.client-card:hover > .client-bg,.client-card:focus-within > .client-bg{background:var(--bg-light);border-bottom-color:var(--cyan);}
-.client-logo,.client-shot-link,.client-name,.client-intro,.client-svc,.client-link{position:relative;z-index:1;align-self:stretch;}
-.client-logo{grid-row:1;display:flex;align-items:center;justify-content:center;box-sizing:border-box;height:172px;min-height:172px;max-height:172px;margin:0;padding:22px 28px;overflow:hidden;text-decoration:none;}
-.client-logo-reshape{background:#F3EFE7;}
-.client-logo-ph{background:#ffffff;}
-.client-logo img{display:block;width:auto;height:auto;max-width:100%;object-fit:contain;}
-.client-logo-reshape img{width:min(280px, 86%);height:auto;}
-.client-logo-ph img{width:min(300px, 88%);height:auto;}
-.client-shot-link{grid-row:2;position:relative;display:block;width:100%;height:100%;aspect-ratio:16 / 10;margin:0;padding:0;border:0;overflow:visible;background:transparent;line-height:0;font-size:0;z-index:1;}
-.client-shot{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;padding:0;border:0;object-fit:cover;object-position:top center;}
-.client-name{grid-row:3;position:relative;z-index:2;margin:-12px 0 0;padding:0 26px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;letter-spacing:1px;text-transform:uppercase;line-height:1;background:transparent;}
-.client-intro{grid-row:4;margin:0;padding:6px 26px 0;font-size:14px;font-weight:400;color:var(--grey-light);line-height:1.6;}
-.client-svc{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;margin:0;padding:14px 26px 0;height:100%;}
-.client-svc-logo{grid-row:5;}
-.client-svc-web{grid-row:6;}
-.client-svc-seo{grid-row:7;}
-.client-tag{
-  display:inline-block;
-  background:var(--cyan);
-  color:var(--bg);
-  border:1px solid var(--cyan);
-  border-radius:100px;
-  padding:5px 12px;
-  font-family:'Barlow Condensed',sans-serif;
-  font-weight:800;
-  font-size:13px;
-  letter-spacing:1.2px;
-  line-height:1.2;
-  text-transform:uppercase;
-}
-.client-svc p{margin:0;font-size:14px;font-weight:400;color:var(--grey-light);line-height:1.6;}
-a.client-tag{text-decoration:none;cursor:pointer;}
-a.client-tag:hover,a.client-tag:focus-visible{background:var(--cyan-bright);color:var(--bg);outline:2px solid var(--white);outline-offset:3px;}
-.client-link{grid-row:8;display:inline-block;align-self:start;margin:0;padding:18px 26px 26px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);text-decoration:none;}
-.client-link:hover,.client-link:focus-visible{color:var(--cyan-bright);}
-@media(max-width:899px){
-  .client-grid{display:flex;flex-direction:column;gap:20px;}
-  .client-card{display:flex;flex-direction:column;background:var(--bg-mid);border-bottom:2px solid transparent;overflow:hidden;}
-  .client-card:hover{background:var(--bg-light);border-bottom-color:var(--cyan);}
-  .client-bg{display:none;}
-  .client-shot-link{aspect-ratio:16 / 10;}
-}
 
 /* ROI */
 .roi-wrap{background:var(--bg-mid);}
@@ -783,6 +803,168 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 @media(max-width:900px){.team-grid{grid-template-columns:1fr 1fr;}}
 @media(max-width:560px){.team-grid{grid-template-columns:1fr;}}
 
+/* HOMEPAGE POLISH: banner, hero, pricing, clients */
+body.jrm-has-promo #jrm-promo{background:linear-gradient(90deg,#26304f,#2c3760,#26304f);border-bottom:1px solid rgba(240,165,0,0.4);}
+body.jrm-has-promo #jrm-promo a{display:block;max-width:1300px;padding:7px 28px;text-align:center;font-size:13px;line-height:1.45;text-wrap:balance;}
+body.jrm-has-promo #jrm-promo .jrm-promo-text{display:inline;font-size:13px;line-height:1.45;color:var(--grey-light);}
+body.jrm-has-promo #jrm-promo .jrm-promo-text strong{color:var(--white);margin-right:6px;}
+body.jrm-has-promo #jrm-promo .jrm-promo-outside{display:inline;font-size:13px;line-height:1.45;color:var(--grey-light);margin-left:6px;}
+
+#hero{min-height:auto;padding:112px 60px 64px;}
+#hero .hero-inner{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:64px;}
+#hero .hero-badge{font-size:11px;letter-spacing:2.2px;margin-bottom:20px;}
+#hero .hero-title{font-size:clamp(52px,6.4vw,88px);line-height:0.95;margin-bottom:20px;}
+#hero .hero-sub{font-size:17px;font-weight:400;line-height:1.65;max-width:620px;margin-bottom:20px;}
+.hero-svcs{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;}
+.hero-svcs a{display:inline-block;padding:6px 13px;border:1px solid rgba(255,255,255,0.14);border-radius:999px;background:rgba(255,255,255,0.03);color:var(--grey-light);font-size:13px;font-weight:500;text-decoration:none;transition:all 0.25s;}
+.hero-svcs a:hover,.hero-svcs a:focus-visible{border-color:var(--cyan);color:var(--white);background:rgba(41,184,224,0.1);}
+#hero .hero-btns .btn-p,#hero .hero-btns .btn-s{border-radius:6px;padding:14px 26px;justify-content:center;}
+#hero .hero-loc{margin:22px 0 0;font-size:11px;}
+#hero .hero-right{flex-direction:column;gap:18px;}
+#hero .hero-logo-wrap{width:230px;height:230px;}
+#hero .hero-logo-img{width:200px;}
+#hero .hr:nth-child(2){width:210px;height:210px;}
+#hero .hr:nth-child(3){width:260px;height:260px;}
+#hero .hr:nth-child(4){width:310px;height:310px;}
+.hero-offer{position:relative;z-index:3;width:100%;max-width:400px;padding:20px 24px;border-radius:14px;background:linear-gradient(160deg,rgba(48,61,101,0.95),rgba(42,51,85,0.95));border:1px solid rgba(41,184,224,0.3);box-shadow:0 18px 50px rgba(10,14,30,0.35);}
+#hero .cro-price-line{margin:0 0 10px;display:flex;flex-direction:column;gap:4px;}
+#hero .hero-offer-k{font-size:13px;letter-spacing:2.4px;text-transform:uppercase;color:var(--grey-light);}
+#hero .hero-offer-p{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:46px;line-height:1;letter-spacing:1px;color:var(--cyan);}
+#hero .hero-offer-p small{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:1px;color:var(--white);}
+.hero-offer-d{font-size:14px;line-height:1.55;color:var(--grey-light);margin:0 0 12px;}
+.hero-offer-l{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:14px;letter-spacing:1.4px;text-transform:uppercase;color:var(--cyan);text-decoration:none;}
+.hero-offer-l:hover,.hero-offer-l:focus-visible{color:var(--cyan-bright);text-decoration:underline;}
+
+.stats{padding:32px 60px;}
+.stat-n{font-size:46px;}
+
+#site-check{padding:64px 60px 24px;scroll-margin-top:140px;}
+#site-check .cro-check-wrap{max-width:1180px;border-radius:16px;padding:40px 44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;align-items:start;background:linear-gradient(160deg,var(--bg-mid),#262e4e);}
+#site-check .cro-check-wrap h2,#site-check .cro-check-wrap > p,#site-check .cro-next{grid-column:1;}
+#site-check .jbr-site-check{grid-column:2;grid-row:1 / span 3;align-self:center;}
+#site-check .cro-next{margin-top:0;border-radius:10px;}
+#site-check .fsub{border-radius:6px;}
+
+#services{padding-top:80px;}
+#services .svc-grid{gap:16px;}
+#services .svc{border-radius:12px;border:1px solid rgba(255,255,255,0.06);padding:32px 26px;}
+#services .svc-d{color:var(--grey-light);font-weight:400;line-height:1.7;}
+
+#pricing{padding-top:80px;scroll-margin-top:80px;}
+#pricing #paid-ads-pricing{max-width:none;margin:12px 0 20px;padding:28px 32px;border-radius:14px;background:linear-gradient(150deg,rgba(41,184,224,0.12),rgba(42,51,85,0.9) 60%);border:1px solid rgba(41,184,224,0.35);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:40px;align-items:center;scroll-margin-top:160px;}
+#pricing #paid-ads-pricing h2{font-size:22px;grid-column:1;}
+#pricing #paid-ads-pricing p{font-weight:400;max-width:820px;grid-column:1;}
+#pricing #paid-ads-pricing .cro-trust{grid-column:1;}
+#pricing #paid-ads-pricing .cro-trust li{border-radius:6px;}
+.price-answer-btns{grid-column:2;grid-row:1 / span 3;}
+#pricing #paid-ads-pricing .btn-p{color:var(--bg);font-weight:800;border-radius:6px;white-space:nowrap;}
+#pricing .pkg-note{border-radius:12px;padding:16px 24px;margin-bottom:36px;}
+#pricing .pkg-grid{gap:16px;}
+#pricing .pkg{border-radius:14px;padding:34px 26px 26px;border:1px solid rgba(255,255,255,0.07);}
+#pricing .pkg.pop{border:1px solid var(--cyan);box-shadow:0 18px 44px rgba(10,14,30,0.35);}
+#pricing .pkg-for{min-height:36px;margin-bottom:20px;color:var(--grey-light);}
+#pricing .pkg-psub{margin-bottom:20px;}
+#pricing .pkg-res{border-radius:0 6px 6px 0;}
+#pricing .pkg-spend{color:var(--grey);margin-bottom:18px;}
+#pricing .pkg-start{border-top:0;border-radius:6px;}
+#pricing .add-grid{gap:16px;margin-top:36px;}
+#pricing .add{border-radius:12px;border:1px solid rgba(255,255,255,0.06);padding:28px 26px;}
+#pricing .add:hover{border-color:rgba(41,184,224,0.5);}
+#pricing .add-d{color:var(--grey-light);margin-bottom:0;}
+
+.client-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:48px;}
+.client-card{display:grid;grid-row:span 7;grid-template-rows:subgrid;row-gap:0;min-width:0;padding:20px 20px 24px;border-radius:18px;background:var(--bg-mid);border:1px solid rgba(255,255,255,0.08);box-shadow:0 16px 40px rgba(10,14,30,0.25);transition:transform 0.35s ease,border-color 0.35s ease,box-shadow 0.35s ease,background 0.35s ease;}
+.client-card:hover,.client-card:focus-within{transform:translateY(-6px);border-color:rgba(41,184,224,0.55);background:#2d375b;box-shadow:0 26px 60px rgba(10,14,30,0.45);}
+.client-shot-link{display:block;border-radius:12px;overflow:hidden;background:#1a2038;border:1px solid rgba(255,255,255,0.12);text-decoration:none;box-shadow:0 10px 28px rgba(10,14,30,0.35);}
+.client-chrome{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:#1a2038;}
+.client-chrome i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,0.22);flex:0 0 auto;}
+.client-chrome i:first-child{background:var(--cyan);}
+.client-chrome b{margin:0 auto;transform:translateX(-22px);padding:2px 14px;border-radius:999px;background:rgba(255,255,255,0.07);color:var(--grey-light);font-size:11px;font-weight:500;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.client-shot{display:block;width:100%;height:auto;aspect-ratio:16 / 10;object-fit:cover;object-position:top center;transition:transform 0.6s ease;}
+.client-card:hover .client-shot{transform:scale(1.02);}
+.client-head{display:flex;align-items:center;gap:16px;padding:24px 6px 0;}
+.client-logo{flex:0 0 150px;height:66px;display:flex;align-items:center;justify-content:center;padding:6px 10px;border-radius:10px;overflow:hidden;}
+.client-logo-reshape{background:#F3EFE7;}
+.client-logo-ph{background:#ffffff;}
+.client-logo img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;}
+.client-logo-reshape{padding:0;}
+.client-logo-reshape img{width:100%;max-height:none;transform:scale(1.18);}
+.client-name{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:26px;letter-spacing:0.8px;text-transform:uppercase;line-height:1.1;}
+.client-intro{margin:0;padding:14px 6px 18px;font-size:15px;color:var(--white);line-height:1.6;}
+.client-svc{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0 6px;padding:14px 0;border-top:1px solid rgba(255,255,255,0.08);}
+.client-svc p{margin:0;font-size:14px;color:var(--grey-light);line-height:1.6;}
+.client-tag{display:inline-block;background:rgba(41,184,224,0.12);color:var(--cyan-bright);border:1px solid rgba(41,184,224,0.4);border-radius:999px;padding:4px 12px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:13px;letter-spacing:1.2px;line-height:1.2;text-transform:uppercase;text-decoration:none;transition:all 0.25s;}
+a.client-tag:hover,a.client-tag:focus-visible{background:var(--cyan);color:var(--bg);}
+.client-link{justify-self:start;align-self:end;margin:10px 6px 0;padding:10px 18px;border:1px solid rgba(41,184,224,0.5);border-radius:6px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;color:var(--cyan);text-decoration:none;transition:all 0.25s;}
+.client-link:hover,.client-link:focus-visible{background:var(--cyan);color:var(--bg);}
+
+@media(max-width:1180px) and (min-width:1001px){
+  #pricing .pkg-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:1000px){
+  #hero{padding:84px 20px 44px;}
+  nav{padding:10px 20px;}
+  #hero .hero-inner{grid-template-columns:1fr;gap:28px;}
+  #hero .hero-right{order:0;}
+  #hero .hero-logo-wrap{display:none;}
+  #hero .hero-inner{display:flex;flex-direction:column;align-items:stretch;gap:0;}
+  #hero .hero-copy,#hero .hero-right{display:contents;}
+  #hero .hero-badge{align-self:flex-start;justify-content:flex-start;}
+  .hero-offer{max-width:none;order:1;margin:0 0 14px;padding:14px 16px;}
+  #hero .cro-price-line{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin-bottom:6px;}
+  #hero .hero-offer-k{font-size:12px;letter-spacing:1.6px;}
+  #hero .hero-offer-p{font-size:32px;}
+  #hero .hero-offer-p small{font-size:14px;}
+  .hero-offer-d{font-size:13px;line-height:1.45;margin-bottom:8px;}
+  #hero .hero-btns{order:2;justify-content:flex-start;}
+  #hero .hero-loc{order:3;}
+  .stats{padding:24px 16px;}
+  #site-check{padding:40px 20px 8px;}
+  #site-check .cro-check-wrap{display:block;padding:28px 22px;}
+  #site-check .cro-next{margin-top:20px;}
+  #pricing{padding-top:72px;}
+  #pricing #paid-ads-pricing{display:block;padding:22px 20px;}
+  .price-answer-btns{margin-top:20px;}
+  #pricing .pkg-for{min-height:0;}
+}
+@media(min-width:640px) and (max-width:1000px){
+  #pricing .pkg-grid,#pricing .add-grid,#services .svc-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:899px){
+  .client-grid{grid-template-columns:1fr;gap:24px;margin-top:32px;}
+  .client-card{display:flex;flex-direction:column;grid-row:auto;padding:14px 14px 20px;}
+  .client-head{flex-wrap:wrap;gap:12px;padding-top:20px;}
+  .client-logo{flex-basis:128px;height:56px;}
+  .client-name{font-size:23px;}
+  .client-link{align-self:flex-start;}
+}
+@media(max-width:720px){
+  body.jrm-has-promo #jrm-promo a{padding:6px 14px;font-size:11.5px;line-height:1.35;}
+  body.jrm-has-promo #jrm-promo .jrm-promo-text,body.jrm-has-promo #jrm-promo .jrm-promo-outside{font-size:11.5px;line-height:1.35;}
+  #hero .hero-badge{font-size:10px;letter-spacing:1.2px;padding:6px 12px;margin-bottom:12px;}
+  #hero .hero-title{font-size:48px;margin-bottom:12px;}
+  #hero .hero-sub{font-size:15px;line-height:1.55;margin-bottom:12px;}
+  .hero-svcs{margin-bottom:14px;gap:6px;}
+  .hero-svcs a{font-size:12px;padding:5px 10px;}
+  #hero .hero-btns{gap:10px;}
+  #hero .hero-btns .btn-p,#hero .hero-btns .btn-s{padding:12px 20px;}
+  #hero .hero-loc{margin-top:16px;}
+  .stats .stat{padding:8px 14px;}
+  .stat-n{font-size:38px;}
+  .stat-l{letter-spacing:1.5px;}
+}
+@media (prefers-reduced-motion:reduce){
+  .client-card,.client-shot{transition:none;}
+  .client-card:hover{transform:none;}
+}
+@media(min-width:1001px) and (max-width:1320px){
+  nav{padding:14px 20px;gap:12px;}
+  .nav-brand-name{white-space:nowrap;}
+  .nav-links{gap:10px;}
+  .nav-links a{font-size:10.5px;letter-spacing:0.4px;}
+  .nav-cta{padding:8px 12px;}
+}
+
 /* CRO Dec 28: trust strip, what-happens-next, mobile buttons */
 .cro-trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px;margin:18px 0 0;padding:0;}
 .cro-trust li{font-size:13px;line-height:1.4;color:var(--grey-light);border:1px solid rgba(41,184,224,0.3);border-radius:999px;padding:7px 12px;background:rgba(41,184,224,0.05);}
@@ -792,6 +974,10 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 .cro-next li{font-size:14px;line-height:1.6;color:var(--grey-light);font-weight:300;margin:0 0 6px;}
 .cro-price-line{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:0.3px;color:var(--white);margin:14px 0 12px;}
 .cro-price-line span{color:var(--cyan);}
+.cro-answer{margin:18px 0 0;padding:16px 18px;border:1px solid rgba(41,184,224,0.25);border-radius:6px;background:rgba(41,184,224,0.05);max-width:560px;}
+.cro-answer h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;letter-spacing:1px;text-transform:uppercase;color:var(--white);margin:0 0 8px;}
+.cro-answer p{font-size:15px;line-height:1.65;color:var(--grey-light);font-weight:300;margin:0;}
+.cro-answer a{color:var(--cyan);font-weight:600;}
 .cro-check-sec{padding:56px 24px;background:var(--bg);}
 .cro-check-wrap{max-width:720px;margin:0 auto;background:var(--bg-mid);border:1px solid rgba(41,184,224,0.25);border-radius:6px;padding:36px 32px;scroll-margin-top:120px;}
 .cro-check-wrap h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:30px;line-height:1.15;margin:0 0 10px;color:var(--white);}
@@ -803,10 +989,41 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   .cro-trust li{font-size:12px;}
   .cro-check-wrap{padding:28px 20px;}
 }
+.nl-paid-hub{padding:28px 24px;background:var(--bg-mid);border-top:1px solid rgba(41,184,224,0.12);border-bottom:1px solid rgba(41,184,224,0.12);}
+.nl-paid-hub-in{max-width:1100px;margin:0 auto;}
+.nl-paid-hub-kicker{font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);font-size:13px;margin:0 0 10px;}
+.nl-paid-hub-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0;}
+.nl-paid-hub-links a{color:var(--grey-light);text-decoration:none;font-size:14px;min-height:44px;display:inline-flex;align-items:center;}
+.nl-paid-hub-links a:hover{color:var(--cyan);}
 </style>
 <link rel="stylesheet" href="assets/quote.css">
 </head>
 <body>
+
+<!-- ==================== SPLASH ==================== -->
+<div id="splash" aria-hidden="true">
+  <div class="sp-rings">
+    <div class="sp-ring"></div>
+    <div class="sp-ring"></div>
+    <div class="sp-ring"></div>
+  </div>
+  <div class="sp-logo">
+    <img src="assets/logo.svg" alt="" width="408" height="409">
+  </div>
+  <div class="sp-bar-wrap"><div class="sp-bar"></div></div>
+</div>
+<script>
+(function(){
+  var sp=document.getElementById('splash');
+  if(!sp)return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){sp.remove();return;}
+  var t0=Date.now(),gone=false;
+  function hide(){if(gone)return;gone=true;sp.classList.add('done');setTimeout(function(){sp.remove();},600);}
+  function onLoad(){setTimeout(hide,Math.max(0,1300-(Date.now()-t0)));}
+  if(document.readyState==='complete')onLoad();else window.addEventListener('load',onLoad);
+  setTimeout(hide,1800);
+})();
+</script>
 
 <!-- ==================== MAIN SITE ==================== -->
 <div id="site">
@@ -840,31 +1057,33 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-inner">
-    <div>
+    <div class="hero-copy">
       <div class="hero-badge"><span class="badge-dot"></span>Newfoundland Marketing Agency · St. John's, NL</div>
-      <p class="cro-price-line">Paid Ads Management: <span>$750 CAD/month</span> ($750 USD/month for US clients)</p>
+      <h1 class="hero-title">Full-Service Marketing<br><span class="c">in St. John's.</span></h1>
+      <p class="hero-sub">Paid ads management, websites, search visibility and branding, all with one team. We help small businesses in St. John's, Mount Pearl, Paradise, Conception Bay South and across Newfoundland and Labrador, Canada and the United States.</p>
+      <ul class="hero-svcs" aria-label="Our services">
+        <li><a href="paid-advertising.html">Paid Ads Management</a></li>
+        <li><a href="webdesign.html">Website Design</a></li>
+        <li><a href="seo.html">Search Visibility</a></li>
+        <li><a href="logo-design.html">Logo Design</a></li>
+        <li><a href="graphic-design.html">Graphic Design</a></li>
+      </ul>
       <div class="hero-btns">
         <a href="get-started.html?service=paid-ads" class="btn-p">Start Paid Ads ($750/mo)</a>
-        <a href="#site-check" class="btn-s">Get a Quick Paid Ads Check</a>
         <a href="#contact" class="btn-s">Get a Quote</a>
       </div>
-        <ul class="cro-trust" aria-label="Paid Ads Management at a glance">
-          <li>Flat $750 CAD/month ($750 USD/month for US clients)</li>
-          <li>No percentage-of-ad-spend fees</li>
-          <li>3-month minimum, then month to month</li>
-          <li>St. John's, NL agency serving Newfoundland, Canada and the US</li>
-        </ul>
-
-      <h1 class="hero-title">Marketing<br>in St. John's<br>for <span class="c">Paid Ads<br>and Search Visibility.</span></h1>
-      <p class="hero-sub">Marketing for small businesses in St. John's, Mount Pearl, Paradise, Conception Bay South, and across Newfoundland and Labrador. We also work with businesses across Canada and the United States.</p>
-      <p class="hero-loc">📍 St. John's, Newfoundland & Labrador</p>
-
+      <p class="hero-loc">St. John's, Newfoundland and Labrador</p>
     </div>
     <div class="hero-right">
       <div class="hero-logo-wrap">
         <div class="hero-glow"></div>
         <div class="hr"></div><div class="hr"></div><div class="hr"></div>
         <img src="assets/logo.svg" alt="Jellybean Row Marketing" class="hero-logo-img" width="408" height="409" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-offer">
+        <p class="cro-price-line"><span class="hero-offer-k">Paid Ads Management</span><span class="hero-offer-p">$750 <small>CAD/month</small></span></p>
+        <p class="hero-offer-d">$750 USD/month for US clients. No percentage-of-ad-spend fees. 3-month minimum, then month to month.</p>
+        <a class="hero-offer-l" href="#site-check">Get a Quick Paid Ads Check →</a>
       </div>
     </div>
   </div>
@@ -921,6 +1140,22 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   </div>
   <p style="margin-top:18px;font-size:14px;line-height:1.7;color:var(--grey-light);">Also in St. John's: <a href="logo-design.html" style="color:var(--cyan);">logo design</a>, <a href="graphic-design.html" style="color:var(--cyan);">graphic design</a>, <a href="business-card-design.html" style="color:var(--cyan);">business cards</a>, <a href="door-to-door-sales.html" style="color:var(--cyan);">door-to-door sales</a>, and a <a href="digital-marketing-consultation.html" style="color:var(--cyan);">marketing consultation</a>. <a href="faq.html" style="color:var(--cyan);">FAQ</a></p>
   <p style="text-align:center;margin-top:28px;font-size:15px;color:var(--grey-light);line-height:1.6;">Comparing agencies on Paid Ads? See <a href="google-ads-management-cost.html" style="color:var(--cyan);">flat $750/month vs percentage-of-spend pricing</a>, browse <a href="paid-ads-trades.html" style="color:var(--cyan);">trades</a>, <a href="paid-ads-clinics.html" style="color:var(--cyan);">clinics</a>, and <a href="paid-ads-legal-property.html" style="color:var(--cyan);">law/tax/property</a>, or send your URL for a <a href="paid-advertising.html#site-check" style="color:var(--cyan);">Quick Paid Ads Check</a>.</p>
+</section>
+
+<section class="nl-paid-hub" id="nl-paid-ads" aria-label="Newfoundland Paid Ads">
+  <div class="nl-paid-hub-in">
+    <p class="nl-paid-hub-kicker">Newfoundland Paid Ads</p>
+    <p class="nl-paid-hub-links">
+      <a href="google-ads-management-st-johns.html">Google Ads St. John's</a>
+      <a href="meta-ads-management-st-johns.html">Meta Ads St. John's</a>
+      <a href="marketing-agency-pricing-newfoundland.html">Agency pricing Newfoundland</a>
+      <a href="paid-ads-mount-pearl.html">Paid Ads Mount Pearl</a>
+      <a href="paid-ads-paradise-cbs.html">Paid Ads Paradise and CBS</a>
+      <a href="paid-ads-corner-brook-gander.html">Paid Ads Corner Brook and Gander</a>
+      <a href="google-ads-management-newfoundland.html">Google Ads Newfoundland</a>
+      <a href="paid-ads-st-johns-small-business.html">St. John's small business</a>
+    </p>
+  </div>
 </section>
 
 <!-- ABOUT -->
@@ -1084,6 +1319,17 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 <!-- PRICING -->
 <section class="sec" id="pricing">
   <div class="reveal"><div class="lbl">Investment</div><h2 class="ttl">Four Frameworks.<br><span class="c">One Goal: Your Growth.</span></h2></div>
+  <div class="cro-answer" id="paid-ads-pricing">
+        <h2>Paid Ads Management Pricing</h2>
+        <p>Paid Ads Management Pricing is $750 CAD/month in Canada or $750 USD/month in the United States for the first platform. Jellybean Row Marketing manages Google and Meta ads. Ad spend is paid to the platform. Management has a 3-month minimum. Start <a href="paid-advertising.html#site-check">Quick Paid Ads Check</a>.</p>
+        <ul class="cro-trust" aria-label="Paid Ads Management at a glance">
+          <li>Flat $750 CAD/month ($750 USD/month for US clients)</li>
+          <li>No percentage-of-ad-spend fees</li>
+          <li>3-month minimum, then month to month</li>
+          <li>St. John's, Newfoundland and Labrador agency serving Newfoundland, Canada and the US</li>
+        </ul>
+        <div class="price-answer-btns"><a href="get-started.html?service=paid-ads" class="btn-p">Start Paid Ads ($750/mo)</a></div>
+      </div>
   <div class="pkg-note reveal"><strong>All monthly packages have a 3-month minimum</strong>: the time it takes to build campaigns, gather real performance data, and start generating consistent results. After that, it's <strong>month to month with 30 days' notice to cancel</strong>. Plain terms, no jargon.</div>
   <div class="pkg-grid">
     <div class="pkg reveal"><div class="pkg-name">Starter</div><div class="pkg-for">Small businesses & startups seeking initial visibility</div><div class="pkg-price">$1,795</div><div class="pkg-psub">CAD / month</div><hr class="pkg-div"><div class="pkg-res">More calls and leads from Google</div><ul class="pkg-feats"><li>Local SEO setup</li><li>Google Business Profile optimization</li><li>Review request system (link, QR card, templates)</li><li>Conversion tracking setup</li><li>Paid ads (1 platform)</li><li>Lead capture setup</li><li>Written monthly report</li></ul><div class="pkg-spend">Est. client ad spend: $1,000 – $4,000</div><a class="pkg-start" href="get-started.html?service=starter" aria-label="Get started with the Starter package">Get started</a></div>
@@ -1124,14 +1370,16 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   </div>
   <div class="client-grid">
     <article class="client-card">
-      <div class="client-bg" aria-hidden="true"></div>
-      <a class="client-logo client-logo-reshape" href="https://reshapeconsulting.ca/" target="_blank" rel="noopener noreferrer" aria-label="Reshape Consulting website">
-        <img src="assets/clients/reshape-logo.png" alt="" width="518" height="216" loading="lazy" decoding="async">
-      </a>
       <a class="client-shot-link" href="https://reshapeconsulting.ca/" target="_blank" rel="noopener noreferrer" aria-label="Reshape Consulting homepage">
+        <span class="client-chrome" aria-hidden="true"><i></i><i></i><i></i><b>reshapeconsulting.ca</b></span>
         <img class="client-shot" src="assets/clients/reshape-home.jpg" alt="Reshape Consulting homepage" width="1200" height="741" loading="lazy" decoding="async">
       </a>
-      <h3 class="client-name">Reshape Consulting</h3>
+      <div class="client-head">
+        <a class="client-logo client-logo-reshape" href="https://reshapeconsulting.ca/" target="_blank" rel="noopener noreferrer" aria-label="Reshape Consulting website">
+          <img src="assets/clients/reshape-logo.png" alt="" width="518" height="216" loading="lazy" decoding="async">
+        </a>
+        <h3 class="client-name">Reshape Consulting</h3>
+      </div>
       <p class="client-intro">A bathroom and kitchen renovation firm in St. John's, with a new logo and website.</p>
       <div class="client-svc client-svc-logo">
         <a class="client-tag" href="logo-design.html" aria-label="Logo Design service">Logo Design</a>
@@ -1148,14 +1396,16 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
       <a class="client-link" href="https://reshapeconsulting.ca/" target="_blank" rel="noopener noreferrer">Visit site →</a>
     </article>
     <article class="client-card">
-      <div class="client-bg" aria-hidden="true"></div>
-      <a class="client-logo client-logo-ph" href="https://pamphlethousepublishing.com/" target="_blank" rel="noopener noreferrer" aria-label="Pamphlet House Publishing website">
-        <img src="assets/clients/ph-logo.png" alt="" width="400" height="96" loading="lazy" decoding="async">
-      </a>
       <a class="client-shot-link" href="https://pamphlethousepublishing.com/" target="_blank" rel="noopener noreferrer" aria-label="Pamphlet House Publishing homepage">
+        <span class="client-chrome" aria-hidden="true"><i></i><i></i><i></i><b>pamphlethousepublishing.com</b></span>
         <img class="client-shot" src="assets/clients/ph-home.jpg" alt="Pamphlet House Publishing homepage" width="1200" height="750" loading="lazy" decoding="async">
       </a>
-      <h3 class="client-name">Pamphlet House Publishing</h3>
+      <div class="client-head">
+        <a class="client-logo client-logo-ph" href="https://pamphlethousepublishing.com/" target="_blank" rel="noopener noreferrer" aria-label="Pamphlet House Publishing website">
+          <img src="assets/clients/ph-logo.png" alt="" width="400" height="96" loading="lazy" decoding="async">
+        </a>
+        <h3 class="client-name">Pamphlet House Publishing</h3>
+      </div>
       <p class="client-intro">A St. John's publisher of annotated classics, with a new logo and bookstore.</p>
       <div class="client-svc client-svc-logo">
         <a class="client-tag" href="logo-design.html" aria-label="Logo Design service">Logo Design</a>
@@ -1286,7 +1536,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
         <div class="c-det"><div class="c-icon">👤</div><div><strong>Contact</strong><span>Tyler York, CEO</span></div></div>
         <div class="c-det"><div class="c-icon">✉️</div><div><strong>Email</strong><span><a href="mailto:Tyler@Jellybeanrowmarketing.com">Tyler@Jellybeanrowmarketing.com</a></span></div></div>
         <div class="c-det"><div class="c-icon">🌐</div><div><strong>Website</strong><span>www.jellybeanrowmarketing.com</span></div></div>
-        <div class="c-det"><div class="c-icon">📍</div><div><strong>Location</strong><span>St. John's, Newfoundland & Labrador, Canada</span></div></div>
+        <div class="c-det"><div class="c-icon">📍</div><div><strong>Location</strong><span>St. John's, Newfoundland and Labrador, Canada</span></div></div>
       </div>
       <div class="reveal">
         <form class="jbr-quote" action="https://formspree.io/f/xvzvandr" method="POST">
@@ -1315,7 +1565,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
     <div><div class="ft-name">JELLYBEAN ROW</div><div class="ft-sub">MARKETING</div><p class="ft-tag">Inspired by the colourful charm of St. John's iconic Jellybean Row: vibrant, creative, and built to deliver real results.</p></div>
     <div><div class="ft-ct">Services</div><ul class="ft-links"><li><a href="paid-advertising.html">Paid Advertising</a></li><li><a href="seo.html">Search Visibility Package</a></li><li><a href="webdesign.html">Web Design</a></li></ul></div>
     <div><div class="ft-ct">Company</div><ul class="ft-links"><li><a href="#about">About Us</a></li><li><a href="case-studies.html">Case Studies</a></li><li><a href="#clients">Clients</a></li><li><a href="#results">Results</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#process">How It Works</a></li><li><a href="#contact">Contact</a></li><li><a href="articles.html">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
-    <div><div class="ft-ct">Contact</div><ul class="ft-links"><li><a href="mailto:Tyler@Jellybeanrowmarketing.com">Tyler@Jellybeanrowmarketing.com</a></li><li style="color:rgba(138,155,191,0.7);font-size:13px;">jellybeanrowmarketing.com</li><li style="color:rgba(138,155,191,0.5);font-size:13px;margin-top:8px">St. John's, NL</li></ul></div>
+    <div><div class="ft-ct">Contact</div><ul class="ft-links"><li><a href="mailto:Tyler@Jellybeanrowmarketing.com">Tyler@Jellybeanrowmarketing.com</a></li><li style="color:rgba(138,155,191,0.7);font-size:13px;">jellybeanrowmarketing.com</li><li style="color:rgba(138,155,191,0.5);font-size:13px;margin-top:8px">St. John's, Newfoundland and Labrador</li></ul></div>
   </div>
   <div class="ft-bot">
     <div class="ft-copy">© 2026 Jellybean Row Marketing. All rights reserved. Tyler York, CEO.</div>

@@ -15,6 +15,7 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 - Strategy Call Booking: https://calendly.com/tyler-jellybeanrowmarketing/30min
 - Service Area: St. John's, Mount Pearl, Paradise, Conception Bay South, Corner Brook, Gander, Grand Falls-Windsor, Newfoundland and Labrador, plus Canada and the United States
 - Paid Ads Management Pricing: $750 CAD/month for the first platform in Canada, $700/month for each additional platform (Google plus Meta is $1,450/month); $750 USD/month for clients in the United States. Ad spend is paid directly to Google or Meta with no percentage markup. 3-month minimum term, then month to month with 30 days' notice.
+- Paid Ads first 30 days: Days 1 to 3 questionnaire and account access (client stays owner, no passwords). Days 4 to 7 conversion tracking tested before ad spend. Days 8 to 14 campaign plan approval, then launch in the client's accounts. Days 15 to 30 monitoring, adjustments, and a plain-English 30-day review. Timeline: https://jellybeanrowmarketing.com/paid-advertising.html#first-30-days
 - Buyer Referral Offer: When a paying Paid Ads client refers another business that signs up, the referring client gets $200/month off for their first 3 months ($550 CAD/month in Canada or $550 USD/month in the United States). Promo code: REFERRAL200. Details: https://jellybeanrowmarketing.com/referrals.html
 - Downpayment Policy: Clients can put a downpayment down to hold their spot, and must pay the remaining balance before work starts.
 - Website Pricing: $350 + HST/month (3-month minimum on the monthly plan) or $3,360 + HST/year paid annually. Hand-coded, SEO built in, hosting and updates included.
@@ -32,15 +33,26 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 
 ## Core Paid Ads Pages
 - [Paid Advertising Management (Google & Meta Ads, $750/month)](https://jellybeanrowmarketing.com/paid-advertising.html)
+- Homepage Paid Ads Management Pricing answer: https://jellybeanrowmarketing.com/#paid-ads-pricing
 - [Google Ads Management Cost: Flat $750/mo vs % of Ad Spend](https://jellybeanrowmarketing.com/google-ads-management-cost.html)
 - [How Much Do Google Ads Cost in St. John's, NL?](https://jellybeanrowmarketing.com/how-much-do-google-ads-cost-st-johns.html)
 - [Switch Your Paid Ads Agency Without Losing Data](https://jellybeanrowmarketing.com/switch-paid-ads-agency.html)
 - [Paid Ads Referral Offer ($200/month off, REFERRAL200)](https://jellybeanrowmarketing.com/referrals.html)
 - [Paid Ads for Trades (HVAC, Plumbing, Electrical, Renovations)](https://jellybeanrowmarketing.com/paid-ads-trades.html)
 - [Paid Ads for Clinics (Dental, Physio, Chiropractic, Optometry)](https://jellybeanrowmarketing.com/paid-ads-clinics.html)
-- [Paid Ads for Law, Tax & Property Management](https://jellybeanrowmarketing.com/paid-ads-legal-property.html)
+- [Paid Ads for Law, Accounting and Property Management](https://jellybeanrowmarketing.com/paid-ads-legal-property.html)
 - [Paid Ads for Mid-Size Canadian Cities ($750 CAD/month)](https://jellybeanrowmarketing.com/paid-ads-canada-mid-size-cities.html)
 - [Paid Ads for US Local Businesses ($750 USD/month)](https://jellybeanrowmarketing.com/paid-ads-us-local-businesses.html)
+
+## Newfoundland Paid Ads
+- [Google Ads Management St. John's](https://jellybeanrowmarketing.com/google-ads-management-st-johns.html): Google Ads agency and management in St. John's, Newfoundland and Labrador, at a flat $750 CAD/month.
+- [Meta Ads Management St. John's](https://jellybeanrowmarketing.com/meta-ads-management-st-johns.html): Facebook Ads and Meta Ads management for Newfoundland businesses, based in St. John's, NL, at $750 CAD/month.
+- [Marketing Agency Pricing Newfoundland](https://jellybeanrowmarketing.com/marketing-agency-pricing-newfoundland.html): Direct answer on marketing agency cost in Newfoundland, with flat $750/month Paid Ads Management compared with retainer, percent-of-spend, and setup-fee models.
+- [Paid Ads Mount Pearl](https://jellybeanrowmarketing.com/paid-ads-mount-pearl.html): Paid Ads Management for Mount Pearl businesses from the St. John's, NL agency, at $750 CAD/month.
+- [Paid Ads Paradise and CBS](https://jellybeanrowmarketing.com/paid-ads-paradise-cbs.html): Paid Ads Management for Paradise and Conception Bay South businesses, based in St. John's, NL, at $750 CAD/month.
+- [Paid Ads Corner Brook and Gander](https://jellybeanrowmarketing.com/paid-ads-corner-brook-gander.html): Paid Ads Management for Corner Brook and Gander businesses, managed from St. John's, NL, at $750 CAD/month.
+- [Google Ads Management Newfoundland](https://jellybeanrowmarketing.com/google-ads-management-newfoundland.html): Answer-first Google Ads management guide for Newfoundland and Labrador, with flat $750 CAD/month pricing.
+- [Paid Ads for St. John's Small Business](https://jellybeanrowmarketing.com/paid-ads-st-johns-small-business.html): Answer-first Paid Ads Management for small businesses in St. John's, NL, at $750 CAD/month.
 
 ## Niche Google Ads Budget Guides
 - [Google Ads Budget for HVAC Companies](https://jellybeanrowmarketing.com/google-ads-budget-hvac.html)
@@ -76,3 +88,13 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 - [Case Studies](https://jellybeanrowmarketing.com/case-studies.html)
 - [Frequently Asked Questions](https://jellybeanrowmarketing.com/faq.html)
 - [Articles](https://jellybeanrowmarketing.com/articles.html)
+
+## Niche Paid Ads pages added 2026-12-30
+- [Paid Ads for Plumbers](https://jellybeanrowmarketing.com/paid-ads-plumbing.html): Paid Ads Management for plumbing companies, covering urgent repairs, installations, seasonal demand, and location targeting, at $750/month.
+- [Paid Ads for Electricians](https://jellybeanrowmarketing.com/paid-ads-electrical.html): Paid Ads Management for electrical contractors, covering panel upgrades, EV charger installation, lighting, and troubleshooting, at $750/month.
+- [Google Ads vs Facebook Ads for Local Business](https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-local-business.html): Comparison of Google Ads and Facebook or Meta Ads for local businesses. The restaurant comparison stays on its own page.
+- [Paid Ads for Law Firms and Accountants](https://jellybeanrowmarketing.com/paid-ads-law-firms-accountants.html): Paid Ads Management for law firms and accounting or bookkeeping firms, at $750/month. Firms should review ads with their professional regulator.
+- [Paid Ads for Property Management](https://jellybeanrowmarketing.com/paid-ads-property-management.html): Paid Ads Management for property management companies seeking rental-property owners and local services, at $750/month.
+- [Paid Ads for Home Services](https://jellybeanrowmarketing.com/paid-ads-home-services.html): Hub for plumbing, electrical, HVAC, and roofing Paid Ads in Newfoundland, Canada, and the United States.
+- [Google Ads Budget for Plumbing](https://jellybeanrowmarketing.com/google-ads-budget-plumbing.html): Plan plumbing Google Ads spend from the business's own job value and conversion data.
+- [Google Ads Budget for Electrical](https://jellybeanrowmarketing.com/google-ads-budget-electrical.html): Plan electrical Google Ads spend from the business's own job value and conversion data.
