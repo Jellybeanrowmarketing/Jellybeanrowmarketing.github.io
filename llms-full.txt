@@ -133,3 +133,29 @@ A: After signup, days 1 to 3 cover a short questionnaire and ad account access. 
 - URL: https://jellybeanrowmarketing.com/is-google-ads-worth-it-local-business.html
 - Summary: Google Ads can be worth it for a local business when people already search for what you sell and the profit from new customers covers your ad spend and management fees. It is less likely to pay off if few people search locally, you cannot track enquiries, or you cannot take on more customers.
 - Next step: Ask for a complimentary Paid Ads Check-Up at https://jellybeanrowmarketing.com/paid-ads-check-up.html
+
+## Canada, US, Meta, pricing comparison, and audit checklist added 2026-12-31
+### Flat fee vs percentage Google Ads agency fees
+- URL: https://jellybeanrowmarketing.com/flat-fee-vs-percentage-google-ads-agency.html
+- Summary: A percentage fee grows when ad spend grows. Jellybean Row Marketing charges a flat $750/month for Paid Ads Management of the first platform. The comparison table is illustrative arithmetic only, not a client result.
+- Next step: https://jellybeanrowmarketing.com/paid-advertising.html#site-check
+
+### Google Ads management for small business in Canada
+- URL: https://jellybeanrowmarketing.com/google-ads-management-small-business-canada.html
+- Summary: Jellybean Row Marketing manages Google Ads for small businesses in Canada at a flat $750 CAD/month for the first platform. Ad spend is paid separately to Google. Home base: St. John's, Newfoundland and Labrador.
+
+### Google Ads management for Atlantic Canada
+- URL: https://jellybeanrowmarketing.com/google-ads-management-atlantic-canada.html
+- Summary: Google Ads Management for Newfoundland and Labrador, Nova Scotia, New Brunswick, and Prince Edward Island. Home base: St. John's, NL. Fee: $750 CAD/month.
+
+### Google Ads management for US local businesses
+- URL: https://jellybeanrowmarketing.com/google-ads-management-small-business-usa.html
+- Summary: Google Ads Management for local service businesses in the United States at $750 USD/month. Ad spend is paid separately to Google.
+
+### Meta ads management for small business
+- URL: https://jellybeanrowmarketing.com/meta-ads-management-small-business.html
+- Summary: Facebook and Instagram ad management for small businesses. $750 CAD/month in Canada and $750 USD/month in the United States. Ad spend is paid separately to Meta.
+
+### Paid ads audit checklist
+- URL: https://jellybeanrowmarketing.com/paid-ads-audit-checklist.html
+- Summary: 10 common ways local businesses waste Google and Meta ad spend. Use the checklist, then ask for a complimentary Paid Ads Check-Up or send the Quick Paid Ads Check form.
