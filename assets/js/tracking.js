@@ -4,7 +4,9 @@
    - Loads the Meta Pixel base code and sends PageView only when metaPixelId is set.
    - Sends a lead when a lead form is sent successfully to Formspree:
        GA4 "generate_lead" and Meta "Lead".
-     Lead forms: form.jbr-quote, form.jbr-site-check, form.jbr-referral-intro, form.jbr-onboard.
+     Lead forms: form.jbr-quote, form.jbr-site-check, form.jbr-referral-intro, form.jbr-onboard,
+     and any other form whose action posts to Formspree.
+     The Check-Up form (hidden page field "paid-ads-check-up.html") reports form_name "paid-ads-check-up".
      The signed service agreement on get-started.html (#sign-form) is not counted as a lead.
    - On a thank-you page (thank-you*.html) sends GA4 "generate_lead" with thank_you: true
      and Meta "Lead", at most once per browser session.
@@ -87,14 +89,20 @@
   }
 
   function formLabel(form) {
+    var pageField = form.querySelector('input[name="page"]');
+    if (pageField && pageField.value === "paid-ads-check-up.html") return "paid-ads-check-up";
     if (form.classList.contains("jbr-site-check")) return "site_check";
     if (form.classList.contains("jbr-referral-intro")) return "referral_intro";
     if (form.classList.contains("jbr-onboard")) return "purchase_intake";
-    return "quote";
+    if (form.classList.contains("jbr-quote")) return "quote";
+    return form.id || "formspree";
   }
 
   function isLeadForm(form) {
-    return !!(form && form.matches && form.matches(LEAD_FORMS));
+    if (!form || !form.matches) return false;
+    if (form.id === "sign-form") return false;
+    if (form.matches(LEAD_FORMS)) return true;
+    return form.tagName === "FORM" && (form.getAttribute("action") || "").indexOf(FORMSPREE) !== -1;
   }
 
   /* Successful sends are detected by wrapping window.fetch. The site's form scripts
