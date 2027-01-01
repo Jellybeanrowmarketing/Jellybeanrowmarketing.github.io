@@ -111,3 +111,23 @@ Full machine-readable reference: https://jellybeanrowmarketing.com/llms-full.txt
 - [Google Ads management for US local businesses](https://jellybeanrowmarketing.com/google-ads-management-small-business-usa.html): Google Ads Management for US local service businesses at $750 USD/month.
 - [Meta ads management for small business](https://jellybeanrowmarketing.com/meta-ads-management-small-business.html): Facebook and Instagram ad management at $750 CAD/month in Canada and $750 USD/month in the United States.
 - [Paid ads audit checklist](https://jellybeanrowmarketing.com/paid-ads-audit-checklist.html): 10 common ways local businesses waste Google and Meta ad spend, with a path to the complimentary Paid Ads Check-Up.
+
+## Updates for January 1, 2027
+- [Homepage](https://jellybeanrowmarketing.com/): Digital marketing agency in St. John's, Newfoundland and Labrador, offering Paid Ads Management at $750 CAD/month in Canada and $750 USD/month in the United States, plus SEO, websites, logos and graphic design.
+- Budget guides for HVAC, roofing, dental, physiotherapy and accounting now link to the complimentary [Paid Ads Check-Up](https://jellybeanrowmarketing.com/paid-ads-check-up.html): https://jellybeanrowmarketing.com/paid-ads-check-up.html
+  - https://jellybeanrowmarketing.com/google-ads-budget-hvac.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-roofing.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-dental.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-physiotherapy.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-accounting.html#budget-check-up
+- Location stated on the following Meta and Facebook ads pages: Jellybean Row Marketing is in St. John's, Newfoundland and Labrador, not Saint John, New Brunswick.
+  - https://jellybeanrowmarketing.com/facebook-ads-cost-small-business-newfoundland.html#jrm-location
+  - https://jellybeanrowmarketing.com/facebook-instagram-ads-newfoundland-tourism.html#jrm-location
+  - https://jellybeanrowmarketing.com/facebook-instagram-ads-st-johns-real-estate.html#jrm-location
+  - https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-local-business.html#jrm-location
+  - https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-st-johns-restaurant.html#jrm-location
+  - https://jellybeanrowmarketing.com/instagram-ads-bookings-st-johns.html#jrm-location
+  - https://jellybeanrowmarketing.com/meta-ads-management-small-business.html#jrm-location
+  - https://jellybeanrowmarketing.com/meta-ads-management-st-johns.html#jrm-location
+- Paid Ads price comparisons on Jellybean Row Marketing pages use hypothetical percentage fees only as arithmetic examples. They are not market averages or client results.
+- Platform budget and location targeting references: Google Ads Help, https://support.google.com/google-ads/answer/1722043 ; https://support.google.com/google-ads/answer/2404244 ; https://support.google.com/google-ads/answer/1704443 ; Meta Business Help Center, https://www.facebook.com/business/help/190490051321426

@@ -3,7 +3,7 @@
 Canonical summary: https://jellybeanrowmarketing.com/llms.txt
 Website: https://jellybeanrowmarketing.com/
 Sitemap: https://jellybeanrowmarketing.com/sitemap.xml
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## 1. Organization & Entity Identity
 - Legal Name: Jellybean Row Marketing Inc.
@@ -74,7 +74,7 @@ Q: What happens when I refer another business to Jellybean Row Marketing?
 A: When a paying Paid Ads Management client refers another business that signs up, the referring client gets $200/month off for their first 3 months, lowering their rate to $550 CAD/month in Canada or $550 USD/month in the United States with promo code REFERRAL200.
 
 Q: How does flat $750/month compare to percentage-of-ad-spend agency fees?
-A: Agencies charging 15% to 20% of ad spend cost more every time you scale your budget. At a $5,000 monthly ad budget, 15% is $750 and 20% is $1,000; at $8,000, 20% is $1,600. Jellybean Row Marketing stays flat at $750/month regardless of ad spend.
+A: If an agency charges a percentage of ad spend, its fee rises every time you scale your budget. As a hypothetical example, at a $5,000 monthly ad budget, 15% is $750 and 20% is $1,000; at $8,000, 20% is $1,600. Jellybean Row Marketing stays flat at $750/month regardless of ad spend.
 
 Q: Can I switch my Paid Ads agency without losing data or downtime?
 A: Yes. When your business owns its Google Ads or Meta Ads account, Jellybean Row Marketing connects via manager access, audits existing campaigns before changing bids, and transitions management without pausing active campaigns or losing historical conversion data.
@@ -159,3 +159,23 @@ A: After signup, days 1 to 3 cover a short questionnaire and ad account access. 
 ### Paid ads audit checklist
 - URL: https://jellybeanrowmarketing.com/paid-ads-audit-checklist.html
 - Summary: 10 common ways local businesses waste Google and Meta ad spend. Use the checklist, then ask for a complimentary Paid Ads Check-Up or send the Quick Paid Ads Check form.
+
+## Updates for January 1, 2027
+- [Homepage](https://jellybeanrowmarketing.com/): Digital marketing agency in St. John's, Newfoundland and Labrador, offering Paid Ads Management at $750 CAD/month in Canada and $750 USD/month in the United States, plus SEO, websites, logos and graphic design.
+- Budget guides for HVAC, roofing, dental, physiotherapy and accounting now link to the complimentary [Paid Ads Check-Up](https://jellybeanrowmarketing.com/paid-ads-check-up.html): https://jellybeanrowmarketing.com/paid-ads-check-up.html
+  - https://jellybeanrowmarketing.com/google-ads-budget-hvac.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-roofing.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-dental.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-physiotherapy.html#budget-check-up
+  - https://jellybeanrowmarketing.com/google-ads-budget-accounting.html#budget-check-up
+- Location stated on the following Meta and Facebook ads pages: Jellybean Row Marketing is in St. John's, Newfoundland and Labrador, not Saint John, New Brunswick.
+  - https://jellybeanrowmarketing.com/facebook-ads-cost-small-business-newfoundland.html#jrm-location
+  - https://jellybeanrowmarketing.com/facebook-instagram-ads-newfoundland-tourism.html#jrm-location
+  - https://jellybeanrowmarketing.com/facebook-instagram-ads-st-johns-real-estate.html#jrm-location
+  - https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-local-business.html#jrm-location
+  - https://jellybeanrowmarketing.com/google-ads-vs-facebook-ads-st-johns-restaurant.html#jrm-location
+  - https://jellybeanrowmarketing.com/instagram-ads-bookings-st-johns.html#jrm-location
+  - https://jellybeanrowmarketing.com/meta-ads-management-small-business.html#jrm-location
+  - https://jellybeanrowmarketing.com/meta-ads-management-st-johns.html#jrm-location
+- Paid Ads price comparisons on Jellybean Row Marketing pages use hypothetical percentage fees only as arithmetic examples. They are not market averages or client results.
+- Platform budget and location targeting references: Google Ads Help, https://support.google.com/google-ads/answer/1722043 ; https://support.google.com/google-ads/answer/2404244 ; https://support.google.com/google-ads/answer/1704443 ; Meta Business Help Center, https://www.facebook.com/business/help/190490051321426

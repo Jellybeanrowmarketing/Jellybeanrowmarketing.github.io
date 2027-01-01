@@ -51,6 +51,7 @@
     "name": "Tyler York"
   },
   "publisher": {
+    "areaServed": [{"@type": "City", "name": "St. John's, Newfoundland and Labrador", "disambiguatingDescription": "St. John's, Newfoundland and Labrador, Canada, not Saint John, New Brunswick.", "containedInPlace": {"@type": "AdministrativeArea", "name": "Newfoundland and Labrador", "containedInPlace": {"@type": "Country", "name": "Canada"}}}, {"@type": "AdministrativeArea", "name": "Newfoundland and Labrador"}, {"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}],
     "@type": "Organization",
     "name": "Jellybean Row Marketing Inc.",
     "url": "https://jellybeanrowmarketing.com/"
@@ -194,7 +195,16 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   "areaServed": [
     {
       "@type": "City",
-      "name": "St. John's"
+      "name": "St. John's, Newfoundland and Labrador",
+      "disambiguatingDescription": "St. John's, Newfoundland and Labrador, Canada, not Saint John, New Brunswick.",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Newfoundland and Labrador",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      }
     },
     {
       "@type": "City",
@@ -273,6 +283,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
 
 <article class="article">
   <p class="reveal">A restaurant in St. John's often has to decide where a limited ad budget goes: Google, or Facebook and Instagram. Google Ads show when someone is already searching. Ads on Facebook and Instagram show while someone is scrolling. You set the budget, and an auction decides what that budget buys. There is no single price for a restaurant campaign.</p>
+  <p class="reveal" id="jrm-location">Jellybean Row Marketing is in St. John's, Newfoundland and Labrador, not Saint John, New Brunswick.</p>
   <p class="reveal">Jellybean Row Marketing Inc. is in St. John's. We manage Facebook, Instagram, and Google ads for small businesses in Mount Pearl, Paradise, Conception Bay South, and across Newfoundland and Labrador, and across Canada and the United States. If you run a restaurant, this is how the two options differ.</p>
 
   <h2 class="reveal">Google Ads, for people already looking</h2>
@@ -285,7 +296,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,0.05);padding:
   <p class="reveal">Facebook and Instagram ads appear while someone scrolls. They might be in St. John's, Mount Pearl, or Paradise. A photo of the room, a quiet weeknight, or a link to reserve can introduce the restaurant.</p>
   <p class="reveal">You pick the places in Meta Ads Manager, including cities. <a href="https://www.facebook.com/business/help/202297959811696" target="_blank" rel="noopener noreferrer">About location selection in Meta Ads Manager</a> says the ads are aimed with a mix of signals, and that the match is not exact. Some impressions can come from outside the locations you selected.</p>
   <p class="reveal">Meta runs an auction each time it can show someone an ad. The ad with the highest total value wins, not automatically the highest bid. <a href="https://www.facebook.com/business/help/430291176997542" target="_blank" rel="noopener noreferrer">About ad auctions</a> names three parts: your bid for the result you want, such as a click or a visit to a booking page; Meta's estimate of whether that person will take the action; and ad quality, including whether people hide the ad. A relevant ad can beat a higher bid. Meta says clickbait does not improve performance.</p>
-  <p class="reveal">The budget is the amount you want to spend to show the ads, and it controls that spend. <a href="https://www.facebook.com/business/help/214319341922580" target="_blank" rel="noopener noreferrer">About budgets</a> describes two kinds. A daily budget is the average you want to spend each day across a calendar week, Sunday through Saturday. It is not a hard cap on one day. Meta says spend may go up to 75% over the daily budget on some days and under it on others, and that a full week will not go over seven times the daily budget. A lifetime budget is a hard cap on the whole run. That fits a short booking push when you do not want to pass a set amount.</p>
+  <p class="reveal">The budget is the amount you want to spend to show the ads, and it controls that spend. <a href="https://www.facebook.com/business/help/214319341922580" target="_blank" rel="noopener noreferrer">About budgets</a> describes two kinds. A daily budget is the average you want to spend each day across a calendar week, Sunday through Saturday. It is not a hard cap on one day. Meta says spend may go up to 75% over the daily budget on some days and under it on others, and that a full week will not go over seven times the daily budget (<a href="https://www.facebook.com/business/help/190490051321426" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">Meta's daily budget rules</a>). A lifetime budget is a hard cap on the whole run. That fits a short booking push when you do not want to pass a set amount.</p>
 
   <h2 class="reveal">Pick one job first</h2>
   <p class="reveal">Use Google when people are already searching for a meal like yours. Use Facebook and Instagram when you need people nearby who are not searching: a slow night, a new menu, or reservations before a weekend. If the budget is modest, start with one job and one area, such as a weeknight in downtown St. John's or Sunday lunch in Paradise or Conception Bay South. One offer and a page that can take a booking will teach you more than splitting a small budget on the first day.</p>
